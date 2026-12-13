@@ -1,1 +1,75 @@
-[]
+[
+  {
+    "id": "isabella-furnaces",
+    "name_1879": "Isabella Furnaces",
+    "list": "blast_furnaces",
+    "list_number": null,
+    "type": "blast_furnace",
+    "owner_1879": "Isabella Furnace Company",
+    "later_names": ["Isabella Furnaces, Etna"],
+    "location": [-79.943, 40.496],
+    "location_confidence": "approximate",
+    "opened": null,
+    "closed": null,
+    "fate": "redeveloped",
+    "today_name": "Etna riverfront (Allegheny)",
+    "today_summary": "The Etna riverfront has been redeveloped; exact parcel use varies by block.",
+    "story": "Named on the 1879 Iron Age sheet among Pittsburgh-area blast furnaces, on the Allegheny at Etna. Marker placement is approximate from the historic sheet. Full years and narrative await Stage 3 research.",
+    "photos": [],
+    "sources": [
+      "https://hgl.harvard.edu/catalog/harvard-g3824-p6h1-1879-m3",
+      "https://geodata.libraries.mit.edu/record/gisogm:edu.harvard:c54ec7c6f2de"
+    ],
+    "journey": { "chapter": 1, "order": 1 },
+    "camera": { "zoom": 14.8, "bearing": -50, "pitch": 42 }
+  },
+  {
+    "id": "american-iron-works",
+    "name_1879": "American Iron Works",
+    "list": "rolling_mills",
+    "list_number": null,
+    "type": "rolling_mill",
+    "owner_1879": "Jones & Laughlins",
+    "later_names": ["J&L Pittsburgh Works", "LTV South Side Works"],
+    "location": [-79.965, 40.428],
+    "location_confidence": "approximate",
+    "opened": null,
+    "closed": 1985,
+    "fate": "redeveloped",
+    "today_name": "SouthSide Works",
+    "today_summary": "A mixed-use riverfront district on the former mill site.",
+    "story": "Jones & Laughlins' American Iron Works appears on the 1879 sheet on the south bank of the Monongahela. The works later formed part of the J&L South Side plant. After steelmaking ended, the site became SouthSide Works. Location on this map is approximate.",
+    "photos": [],
+    "sources": [
+      "https://www.ura.org/pages/southside-works",
+      "https://hgl.harvard.edu/catalog/harvard-g3824-p6h1-1879-m3",
+      "https://geodata.libraries.mit.edu/record/gisogm:edu.harvard:c54ec7c6f2de"
+    ],
+    "journey": { "chapter": 2, "order": 1 },
+    "camera": { "zoom": 15.5, "bearing": -30, "pitch": 45 }
+  },
+  {
+    "id": "union-iron-mills",
+    "name_1879": "Union Iron Mills",
+    "list": "rolling_mills",
+    "list_number": null,
+    "type": "rolling_mill",
+    "owner_1879": "Carnegie Brothers & Co.",
+    "later_names": ["Carnegie Steel, Lawrenceville"],
+    "location": [-79.9645, 40.4665],
+    "location_confidence": "approximate",
+    "opened": null,
+    "closed": null,
+    "fate": "redeveloped",
+    "today_name": "Lawrenceville riverfront",
+    "today_summary": "Residential and commercial blocks along the Allegheny in Lawrenceville.",
+    "story": "Union Iron Mills, associated with Carnegie Brothers, is listed among rolling mills on the 1879 map along the Allegheny at Lawrenceville. Marker position is approximate from the sheet. Opening and closure years are left empty until primary sources are attached.",
+    "photos": [],
+    "sources": [
+      "https://hgl.harvard.edu/catalog/harvard-g3824-p6h1-1879-m3",
+      "https://geodata.libraries.mit.edu/record/gisogm:edu.harvard:c54ec7c6f2de"
+    ],
+    "journey": { "chapter": 1, "order": 2 },
+    "camera": { "zoom": 15.2, "bearing": -55, "pitch": 40 }
+  }
+]

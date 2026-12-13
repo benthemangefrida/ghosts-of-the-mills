@@ -2,6 +2,8 @@
   import { onDestroy, onMount } from 'svelte';
   import maplibregl from 'maplibre-gl';
   import 'maplibre-gl/dist/maplibre-gl.css';
+  import type { Site } from '../types/site';
+  import { flyDurationMs } from './motion';
 
   /** Approx extent of the 1879 sheet (from GeoTIFF / spec). */
   const BOUNDS: [[number, number], [number, number]] = [
@@ -9,22 +11,31 @@
     [-79.913, 40.523],
   ];
 
-  /** Alignment check markers (modern positions). */
-  const CHECKPOINTS = [
-    { id: 'point', name: 'The Point', lng: -80.0121, lat: 40.4417 },
-    { id: 'smithfield', name: 'Smithfield St Bridge area', lng: -80.0022, lat: 40.4345 },
-    { id: 'sixteenth', name: '16th St Bridge area', lng: -79.9856, lat: 40.4495 },
-  ] as const;
+  const DEFAULT_CAMERA = { zoom: 15, bearing: -35, pitch: 40 };
+
+  interface Props {
+    sites?: Site[];
+    activeId?: string | null;
+    /** Historic raster opacity 0–1 (S5 will drive this from scroll). */
+    historicOpacity?: number;
+  }
+
+  let {
+    sites = [],
+    activeId = null,
+    historicOpacity = 0.72,
+  }: Props = $props();
 
   let container: HTMLDivElement;
   let map: maplibregl.Map | undefined;
-  let opacity = $state(0.7);
   let ready = $state(false);
   let error = $state<string | null>(null);
+  let lastFlownId: string | null = null;
+  const markers = new Map<string, maplibregl.Marker>();
 
   function setHistoricOpacity(value: number) {
-    opacity = value;
-    map?.setPaintProperty('historic-1879', 'raster-opacity', value);
+    if (!map?.getLayer('historic-1879')) return;
+    map.setPaintProperty('historic-1879', 'raster-opacity', value);
   }
 
   function addHistoricOverlay(m: maplibregl.Map) {
@@ -46,15 +57,68 @@
       type: 'raster',
       source: 'historic',
       paint: {
-        'raster-opacity': opacity,
+        'raster-opacity': historicOpacity,
         'raster-fade-duration': 0,
       },
     });
   }
 
+  function clearMarkers() {
+    for (const marker of markers.values()) marker.remove();
+    markers.clear();
+  }
+
+  function syncMarkers(list: Site[]) {
+    if (!map) return;
+    clearMarkers();
+    for (const site of list) {
+      const el = document.createElement('div');
+      el.className = 'site-marker';
+      if (site.location_confidence !== 'exact') {
+        el.classList.add('site-marker--soft');
+      }
+      el.title = site.name_1879;
+      el.setAttribute('data-site-id', site.id);
+      const marker = new maplibregl.Marker({ element: el, anchor: 'center' })
+        .setLngLat(site.location)
+        .addTo(map);
+      markers.set(site.id, marker);
+    }
+  }
+
+  function markActive(id: string | null) {
+    for (const [siteId, marker] of markers) {
+      const el = marker.getElement();
+      el.classList.toggle('is-active', siteId === id);
+    }
+  }
+
+  /** Fly (or cut) to a site camera. Returns false if map not ready / unknown. */
+  export function flyToSite(site: Site, opts?: { instant?: boolean }): boolean {
+    if (!map || !ready) return false;
+    const cam = site.camera ?? DEFAULT_CAMERA;
+    const duration = opts?.instant ? 0 : flyDurationMs();
+    map.flyTo({
+      center: site.location,
+      zoom: cam.zoom,
+      bearing: cam.bearing,
+      pitch: cam.pitch,
+      duration,
+      essential: true,
+      curve: 1.2,
+      speed: 0.8,
+      easing: (t) => 1 - Math.pow(1 - t, 3),
+    });
+    lastFlownId = site.id;
+    return true;
+  }
+
+  export function isReady(): boolean {
+    return ready;
+  }
+
   onMount(() => {
     try {
-      // OpenFreeMap: free vector basemap, no API key (CARTO raster now requires a key).
       map = new maplibregl.Map({
         container,
         style: 'https://tiles.openfreemap.org/styles/positron',
@@ -64,26 +128,25 @@
           [-80.2, 40.3],
           [-79.75, 40.6],
         ],
-      });
+              });
 
       map.addControl(new maplibregl.NavigationControl({ visualizePitch: false }), 'top-right');
-      map.fitBounds(BOUNDS, { padding: 40, duration: 0 });
-
-      for (const cp of CHECKPOINTS) {
-        const el = document.createElement('div');
-        el.className = 'checkpoint';
-        el.title = cp.name;
-        new maplibregl.Marker({ element: el }).setLngLat([cp.lng, cp.lat]).addTo(map);
-      }
+      map.fitBounds(BOUNDS, { padding: 48, duration: 0 });
 
       map.on('load', () => {
         if (!map) return;
         addHistoricOverlay(map);
+        syncMarkers(sites);
         ready = true;
+        markActive(activeId);
       });
       map.on('error', (e) => {
         console.error(e);
-        error = e.error?.message ?? 'Map error';
+        // Tile 404s are expected until `npm run tiles`; don't surface every miss.
+        const msg = e.error?.message ?? '';
+        if (msg && !/ajax|failed to fetch|404/i.test(msg)) {
+          error = msg;
+        }
       });
     } catch (e) {
       error = e instanceof Error ? e.message : String(e);
@@ -91,48 +154,46 @@
   });
 
   onDestroy(() => {
+    clearMarkers();
     map?.remove();
     map = undefined;
   });
+
+  $effect(() => {
+    setHistoricOpacity(historicOpacity);
+  });
+
+  $effect(() => {
+    if (!ready) return;
+    syncMarkers(sites);
+  });
+
+  $effect(() => {
+    if (!ready) return;
+    markActive(activeId);
+  });
+
+  $effect(() => {
+    if (!ready || !activeId) return;
+    if (activeId === lastFlownId) return;
+    const site = sites.find((s) => s.id === activeId);
+    if (site) flyToSite(site);
+  });
 </script>
 
-<div class="wrap">
+<div class="map-root">
   <div class="map" bind:this={container}></div>
-
-  <div class="panel" aria-label="Map controls">
-    <h1>Ghosts of the Mills</h1>
-    <p class="meta">Stage 1 spike — 1879 overlay on a free basemap</p>
-
-    <label class="slider">
-      <span>Historic opacity {Math.round(opacity * 100)}%</span>
-      <input
-        type="range"
-        min="0"
-        max="1"
-        step="0.01"
-        value={opacity}
-        oninput={(e) => setHistoricOpacity(Number(e.currentTarget.value))}
-        disabled={!ready}
-      />
-    </label>
-
-    <p class="hint">
-      Slide to compare. Cyan dots mark modern checkpoints (Point, Smithfield bridge area, 16th St
-      bridge area) for the ±30&nbsp;m alignment check.
-    </p>
-
-    {#if error}
-      <p class="err" role="alert">{error}</p>
-    {/if}
-  </div>
+  {#if error}
+    <p class="err" role="alert">{error}</p>
+  {/if}
 </div>
 
 <style>
-  .wrap {
-    position: relative;
+  .map-root {
+    position: absolute;
+    inset: 0;
     width: 100%;
-    height: 100vh;
-    overflow: hidden;
+    height: 100%;
   }
 
   .map {
@@ -140,66 +201,60 @@
     inset: 0;
   }
 
-  .panel {
+  .err {
     position: absolute;
     z-index: 2;
     left: 1rem;
-    top: 1rem;
+    bottom: 2.5rem;
+    margin: 0;
     max-width: 20rem;
-    padding: 1rem 1.1rem;
-    border-radius: 10px;
-    background: rgba(26, 26, 24, 0.92);
-    color: #e8e2d6;
-    font-family: system-ui, -apple-system, sans-serif;
-    box-shadow: 0 8px 28px rgba(0, 0, 0, 0.35);
-  }
-
-  h1 {
-    margin: 0 0 0.25rem;
-    font-size: 1.15rem;
-    font-weight: 600;
-    letter-spacing: 0.01em;
-  }
-
-  .meta {
-    margin: 0 0 0.9rem;
-    font-size: 0.8rem;
-    color: #a8a090;
-  }
-
-  .slider {
-    display: grid;
-    gap: 0.4rem;
-    font-size: 0.85rem;
-  }
-
-  .slider input {
-    width: 100%;
-  }
-
-  .hint {
-    margin: 0.85rem 0 0;
-    font-size: 0.75rem;
-    line-height: 1.4;
-    color: #9a9286;
-  }
-
-  .err {
-    margin: 0.75rem 0 0;
+    padding: 0.5rem 0.75rem;
+    border-radius: 6px;
+    background: rgba(40, 16, 16, 0.9);
     color: #f0a0a0;
     font-size: 0.8rem;
+    font-family: system-ui, sans-serif;
   }
 
-  :global(.checkpoint) {
-    width: 12px;
-    height: 12px;
+  :global(.site-marker) {
+    width: 14px;
+    height: 14px;
     border-radius: 50%;
+    background: #c4a35a;
+    border: 2px solid #1a1a18;
+    box-shadow: 0 0 0 2px rgba(196, 163, 90, 0.35);
+    transition:
+      transform 0.2s ease,
+      background 0.2s ease,
+      box-shadow 0.2s ease;
+  }
+
+  :global(.site-marker--soft) {
+    width: 22px;
+    height: 22px;
+    background: rgba(196, 163, 90, 0.35);
+    border: 2px solid rgba(196, 163, 90, 0.85);
+    box-shadow: none;
+  }
+
+  :global(.site-marker.is-active) {
     background: #2ee6d6;
-    border: 2px solid #0a2a28;
-    box-shadow: 0 0 0 2px rgba(46, 230, 214, 0.45);
+    border-color: #0a2a28;
+    box-shadow: 0 0 0 3px rgba(46, 230, 214, 0.45);
+    transform: scale(1.15);
+  }
+
+  :global(.site-marker--soft.is-active) {
+    background: rgba(46, 230, 214, 0.4);
+    border-color: #2ee6d6;
   }
 
   :global(.maplibregl-ctrl-attrib) {
     font-size: 10px;
+  }
+
+  :global(.maplibregl-ctrl-top-right) {
+    top: 0.5rem;
+    right: 0.5rem;
   }
 </style>
