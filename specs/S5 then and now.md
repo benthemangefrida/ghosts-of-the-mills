@@ -5,7 +5,7 @@
 Implement [BMA-53](https://linear.app/bmangefr-dev/issue/BMA-53/s5-then-and-now-scroll-cross-fade-swipe-divider):
 reversible scroll-driven historic-map fading and a mouse, touch, and keyboard
 swipe divider. Manual comparison owns the display until the reader selects
-**Resume story**. This document needs owner approval before implementation.
+**Resume story**. The owner approved the original spec revision `0cccd38`.
 Implementation reuses this spec's branch and PR.
 
 ## Preconditions and agreed decisions
@@ -19,6 +19,9 @@ Implementation reuses this spec's branch and PR.
   right. The divider starts at 50%.
 - Reduced motion replaces automatic fading with an immediate Then/Now
   toggle. Manual comparison remains available.
+- The owner authorized the recommended handle-layer correction with
+  **“follow your recommendations.”** Only the 48px handle may overlap a
+  scrolling card; the divider line stays below cards.
 
 ## Product behavior
 
@@ -112,10 +115,11 @@ Implementation reuses this spec's branch and PR.
   and divider under `src/lib/swipe/`; update `index.ts` and the journey chrome.
 - Use Svelte props/callbacks for state changes, not a new global store or a
   comparison plugin dependency.
-- Place the full-height visual divider over the map, not over card text.
-  Cards keep their existing stacking order. Put its draggable, keyboard
-  focusable handle in the clear lower map area, above attribution and below
-  the card region; the line remains pointer-transparent elsewhere.
+- Place the full-height visual divider over the map and below card text.
+  Cards keep their existing stacking order. Keep the draggable, keyboard
+  focusable 48px handle above cards in the lower viewport, above attribution.
+  It may cover a small part of a scrolling card so that its full hit target
+  remains usable. Only the handle captures pointer input.
 - Convert captured pointer `clientX` relative to the map rectangle into a
   clamped fraction. Disable browser touch gestures only on the handle.
   Release capture and transient drag state on pointerup, pointercancel, and
@@ -133,6 +137,9 @@ Implementation reuses this spec's branch and PR.
   physical-device performance from a desktop viewport.
 - Keep the established active-card observer and native scrolling. S5 does
   not replace the story engine to implement the fade.
+- A small handle-over-card exception keeps the control reachable without
+  reserving a comparison strip or changing the whole-page card layout.
+  The line remains under card text to limit the visual obstruction.
 
 ## Assumptions
 
@@ -165,8 +172,9 @@ Implementation reuses this spec's branch and PR.
    opacity decreases forward and increases backward; comparison freezes
    that opacity across a card change; Resume story uses current progress.
 2. In the same suite, prove divider endpoints and keyboard operation,
-   pointer-cancel cleanup, resize behavior, and reduced-motion toggles that
-   do not fade while scrolling. Include touch-pointer coverage. Reuse the
+   pointer-cancel cleanup, resize behavior, dragging over a scrolling card,
+   and reduced-motion toggles that do not fade while scrolling. Include
+   touch-pointer coverage. Reuse the
    existing deterministic basemap for state/gesture tests; do not claim it
    verifies imagery. Assert rendered behavior, not a new production test API.
 3. Run `npm run check`, `npm run validate`, and `npm run build`; typecheck

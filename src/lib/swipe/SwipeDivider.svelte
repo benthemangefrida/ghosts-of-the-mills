@@ -99,14 +99,14 @@
 
 <style>
   .swipe-divider {
-    position: fixed;
+    position: absolute;
     inset: 0;
-    z-index: 1;
     pointer-events: none;
   }
 
   .line {
-    position: absolute;
+    position: fixed;
+    z-index: 1;
     top: 0;
     bottom: 0;
     left: var(--divider-position);
@@ -116,7 +116,8 @@
   }
 
   .handle {
-    position: absolute;
+    position: fixed;
+    z-index: 3;
     left: clamp(24px, var(--divider-position), calc(100% - 24px));
     bottom: 7.5rem;
     transform: translateX(-50%);

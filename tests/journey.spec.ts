@@ -161,6 +161,17 @@ test('divider keyboard and mouse input reach endpoints and cancel without trappi
   expect(bounds.width).toBeGreaterThanOrEqual(44);
   expect(bounds.height).toBeGreaterThanOrEqual(44);
   expect(await page.evaluate(() => window.scrollY)).toBe(0);
+
+  await page.locator('.card[data-site-id="american-iron-works"]').evaluate((card) => {
+    window.scrollBy({ top: card.getBoundingClientRect().top - 460, behavior: 'instant' });
+  });
+  bounds = (await divider.boundingBox())!;
+  const mapWidth = (await page.locator('.map-root').boundingBox())!.width;
+  await page.mouse.move(bounds.x + bounds.width / 2, bounds.y + bounds.height / 2);
+  await page.mouse.down();
+  await page.mouse.move(mapWidth * 0.75, bounds.y + bounds.height / 2);
+  await page.mouse.up();
+  await expect(divider).toHaveAttribute('aria-valuenow', '75');
 });
 
 test('motion preference changes use persistent immediate toggles without interrupting comparison', async ({ page }) => {
