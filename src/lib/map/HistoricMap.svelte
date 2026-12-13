@@ -1,5 +1,5 @@
 <script lang="ts">
-  import { onDestroy, onMount } from 'svelte';
+  import { onDestroy, onMount, untrack } from 'svelte';
   import maplibregl from 'maplibre-gl';
   import 'maplibre-gl/dist/maplibre-gl.css';
   import type { Site } from '../types/site';
@@ -166,6 +166,8 @@
   $effect(() => {
     if (!ready) return;
     syncMarkers(sites);
+    // Re-apply active class after rebuild without depending on activeId here.
+    untrack(() => markActive(activeId));
   });
 
   $effect(() => {
