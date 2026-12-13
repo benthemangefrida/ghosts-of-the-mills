@@ -30,11 +30,13 @@
     if (opts?.scroll && scroller) {
       const el = scroller.querySelector<HTMLElement>(`[data-site-id="${CSS.escape(id)}"]`);
       if (el) {
-        suppressObserver = true;
+        if (!opts?.instantScroll) {
+          suppressObserver = true;
+          window.setTimeout(() => {
+            suppressObserver = false;
+          }, 600);
+        }
         el.scrollIntoView({ behavior: opts?.instantScroll ? 'instant' : 'smooth', block: 'center' });
-        window.setTimeout(() => {
-          suppressObserver = false;
-        }, 600);
       }
     }
   }

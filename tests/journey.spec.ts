@@ -52,7 +52,7 @@ test('wheel input over the map advances the journey in both directions', async (
   }
 });
 
-test('a deep link positions its card and camera before a delayed map becomes ready', async ({
+test('a deep link initializes before map readiness and accepts immediate scrolling', async ({
   page,
 }) => {
   const styleGate = Promise.withResolvers<void>();
@@ -78,4 +78,9 @@ test('a deep link positions its card and camera before a delayed map becomes rea
   expect(bounds).not.toBeNull();
   expect(Math.abs(bounds!.x + bounds!.width / 2 - 720)).toBeLessThan(10);
   expect(Math.abs(bounds!.y + bounds!.height / 2 - 450)).toBeLessThan(10);
+
+  await page.mouse.move(1000, 450);
+  await page.mouse.wheel(0, -900);
+  await expect(page.locator('.card[data-site-id="union-iron-mills"]')).toHaveClass(/is-active/);
+  expect(new URL(page.url()).hash).toBe('#union-iron-mills');
 });
