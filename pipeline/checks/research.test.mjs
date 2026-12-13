@@ -160,3 +160,65 @@ test('apply leaves records without a ledger untouched and is idempotent', () => 
   assert.deepEqual(once, twice);
   assert.equal(once[1].today_name, 'Kept');
 });
+
+// --- Journey stop placements (content/research/locations.json) ---
+
+function placement(overrides = {}) {
+  return {
+    id: 'alpha-works',
+    location: [-79.97, 40.46],
+    confidence: 'approximate',
+    basis: 'Centre of the symbol printed on the 1879 sheet.',
+    sources: [MAP],
+    ...overrides,
+  };
+}
+
+function placedSite(overrides = {}) {
+  return site({ location: [-79.97, 40.46], location_confidence: 'approximate', ...overrides });
+}
+
+test('a placement that matches sites.json passes', () => {
+  const r = checkResearch([placedSite()], [], { locations: [placement()] });
+  assert.deepEqual(r.errors, []);
+  assert.equal(r.stats.placed, 1);
+});
+
+test('a placement whose coordinates or confidence differ from sites.json is an error', () => {
+  const moved = checkResearch([placedSite({ location: [-79.9, 40.4] })], [], { locations: [placement()] });
+  assert.ok(moved.errors.some((e) => /alpha-works: location/.test(e)));
+  const conf = checkResearch([placedSite({ location_confidence: 'uncertain' })], [], { locations: [placement()] });
+  assert.ok(conf.errors.some((e) => /alpha-works: location_confidence/.test(e)));
+});
+
+test('a placement needs a basis, a source and a known record, and is never exact', () => {
+  const r = checkResearch([placedSite()], [], {
+    locations: [
+      placement({ basis: '', sources: [], confidence: 'exact' }),
+      placement({ id: 'no-such-works' }),
+    ],
+  });
+  assert.ok(r.errors.some((e) => /basis/.test(e)));
+  assert.ok(r.errors.some((e) => /source/.test(e)));
+  assert.ok(r.errors.some((e) => /exact/.test(e)));
+  assert.ok(r.errors.some((e) => /no-such-works/.test(e)));
+});
+
+test('a journey stop must have a placement that is not uncertain', () => {
+  const stop = placedSite({ journey: { chapter: 1, order: 1 } });
+  const none = checkResearch([stop], [], { locations: [] });
+  assert.ok(none.errors.some((e) => /alpha-works: journey stop has no placement/.test(e)));
+  const unsure = checkResearch([{ ...stop, location_confidence: 'uncertain' }], [], {
+    locations: [placement({ confidence: 'uncertain' })],
+  });
+  assert.ok(unsure.errors.some((e) => /alpha-works: journey stop .* uncertain/.test(e)));
+});
+
+test('apply copies placement coordinates and confidence into sites', () => {
+  const before = [site({ location: [-79.9, 40.4], location_confidence: 'uncertain' })];
+  const after = applyResearch(before, [], [placement()]);
+  assert.deepEqual(after[0].location, [-79.97, 40.46]);
+  assert.equal(after[0].location_confidence, 'approximate');
+  assert.deepEqual(before[0].location, [-79.9, 40.4], 'input is not mutated');
+  assert.deepEqual(checkResearch(after, [], { locations: [placement()] }).errors, []);
+});

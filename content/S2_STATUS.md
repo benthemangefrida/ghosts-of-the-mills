@@ -66,3 +66,13 @@ All markers are **`approximate`** (sheet scale ~1:33,800; RMS georef ~85 ft), ex
 - Pin locations from GeoTIFF symbols → raise confidence where justified.
 - Add omitted Edgar Thomson / McKeesport as epilogue or explore-only with extent exception.
 - S3: closed/fate/today/story/photos still empty for most records (by design). `opened` now carries the printed "When Built" year.
+
+## Marker positions (updated 2026-12-13, BMA-68)
+
+The 13 journey stops on the main map were re-read from the georeferenced sheet at the centre of
+their printed symbols (`content/research/locations.json`). The stage 2 positions for those 13 were
+between 0.1 km and 2.2 km from the printed symbol. **The other 41 markers still carry stage 2
+positions and have not been checked against the sheet**; expect similar errors.
+
+Steel works no. 13 (Glenwood) is printed only on the sheet's small inset, beside Glenwood station,
+beyond the edge of the main map. Its marker is a placeholder and its confidence is `uncertain`.

@@ -6,13 +6,14 @@
  * had just run (useful while writing ledgers, before applying).
  */
 
-import { applyResearch, checkResearch, loadLedgers, loadSites } from './research-lib.mjs';
+import { applyResearch, checkResearch, loadLedgers, loadLocations, loadSites } from './research-lib.mjs';
 
 const requireAll = process.argv.includes('--require-all');
 const ledgerOnly = process.argv.includes('--ledger-only');
 const ledgers = loadLedgers();
-const sites = ledgerOnly ? applyResearch(loadSites(), ledgers) : loadSites();
-const { errors, warnings, stats } = checkResearch(sites, ledgers, { requireAll });
+const locations = loadLocations();
+const sites = ledgerOnly ? applyResearch(loadSites(), ledgers, locations) : loadSites();
+const { errors, warnings, stats } = checkResearch(sites, ledgers, { requireAll, locations });
 
 console.log(
   `Research ledger: ${stats.audited} of ${stats.records} records audited, ${stats.notAudited} not yet audited`,
@@ -20,6 +21,7 @@ console.log(
 console.log(
   `  fields: ${stats.supported} supported, ${stats.unresolved} unresolved, ${stats.conflicting} conflicting`,
 );
+console.log(`  journey placements: ${stats.placed} recorded in content/research/locations.json`);
 if (warnings.length && !requireAll) {
   console.log(`  ${warnings.length} record(s) have no ledger file yet (warning until S3 review)`);
 }

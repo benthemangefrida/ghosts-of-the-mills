@@ -30,6 +30,14 @@ export function loadSites() {
   return JSON.parse(readFileSync(SITES_PATH, 'utf8'));
 }
 
+export const LOCATIONS_PATH = join(RESEARCH_DIR, 'locations.json');
+
+/** Journey stop placements: [{ id, location, confidence, basis, sources }]. */
+export function loadLocations() {
+  if (!existsSync(LOCATIONS_PATH)) return [];
+  return JSON.parse(readFileSync(LOCATIONS_PATH, 'utf8')).placements ?? [];
+}
+
 export function loadLedgers() {
   if (!existsSync(RESEARCH_DIR)) return [];
   return readdirSync(RESEARCH_DIR)
@@ -53,10 +61,10 @@ function valueProblem(field, value) {
  * Compare ledgers with sites. Pure: no file access.
  * @returns {{ errors: string[], warnings: string[], stats: Record<string, number> }}
  */
-export function checkResearch(sites, ledgers, { requireAll = false } = {}) {
+export function checkResearch(sites, ledgers, { requireAll = false, locations = null } = {}) {
   const errors = [];
   const warnings = [];
-  const stats = { records: sites.length, audited: 0, notAudited: 0, supported: 0, unresolved: 0, conflicting: 0 };
+  const stats = { records: sites.length, audited: 0, notAudited: 0, supported: 0, unresolved: 0, conflicting: 0, placed: 0 };
   const byId = new Map(sites.map((s) => [s.id, s]));
   const ledgerById = new Map();
 
@@ -147,16 +155,56 @@ export function checkResearch(sites, ledgers, { requireAll = false } = {}) {
     else seen.set(key, site.id);
   }
 
+  if (locations) {
+    const placedById = new Map();
+    for (const p of locations) {
+      const site = byId.get(p.id);
+      if (!site) {
+        errors.push(`${p.id}: placement has no matching record in sites.json`);
+        continue;
+      }
+      placedById.set(p.id, p);
+      stats.placed += 1;
+      if (!isText(p.basis)) errors.push(`${p.id}: placement needs a basis`);
+      if (!Array.isArray(p.sources) || p.sources.length === 0 || !p.sources.every(isUrl)) {
+        errors.push(`${p.id}: placement needs at least one source URL`);
+      }
+      if (p.confidence === 'exact') {
+        errors.push(`${p.id}: placement confidence cannot be exact (the sheet is not survey-grade)`);
+      } else if (!['approximate', 'uncertain'].includes(p.confidence)) {
+        errors.push(`${p.id}: placement confidence must be approximate or uncertain`);
+      }
+      if (JSON.stringify(site.location) !== JSON.stringify(p.location)) {
+        errors.push(`${p.id}: location in sites.json differs from locations.json; run npm run research:apply`);
+      }
+      if (site.location_confidence !== p.confidence) {
+        errors.push(`${p.id}: location_confidence in sites.json differs from locations.json; run npm run research:apply`);
+      }
+    }
+    for (const site of sites) {
+      if (site.journey == null) continue;
+      const p = placedById.get(site.id);
+      if (!p) errors.push(`${site.id}: journey stop has no placement in locations.json`);
+      else if (p.confidence === 'uncertain') errors.push(`${site.id}: journey stop placement is uncertain`);
+    }
+  }
+
   return { errors, warnings, stats };
 }
 
 /**
- * Copy supported ledger values into sites and null unsupported ones.
- * Records without a ledger are left alone. Returns a new array.
+ * Copy supported ledger values into sites and null unsupported ones, and copy
+ * placement coordinates. Records without a ledger or placement are left alone.
+ * Returns a new array.
  */
-export function applyResearch(sites, ledgers) {
+export function applyResearch(sites, ledgers, locations = []) {
   const ledgerById = new Map(ledgers.map((l) => [l.id, l]));
-  return sites.map((site) => {
+  const placedById = new Map(locations.map((p) => [p.id, p]));
+  return sites.map((original) => {
+    const placement = placedById.get(original.id);
+    const site = placement
+      ? { ...original, location: [...placement.location], location_confidence: placement.confidence }
+      : original;
     const ledger = ledgerById.get(site.id);
     if (!ledger) return site;
     const next = { ...site, sources: [...(site.sources ?? [])] };

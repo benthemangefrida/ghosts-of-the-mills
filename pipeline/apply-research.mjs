@@ -6,14 +6,14 @@
  */
 
 import { writeFileSync } from 'node:fs';
-import { RESEARCH_FIELDS, SITES_PATH, applyResearch, loadLedgers, loadSites } from './research-lib.mjs';
+import { RESEARCH_FIELDS, SITES_PATH, applyResearch, loadLedgers, loadLocations, loadSites } from './research-lib.mjs';
 
 const before = loadSites();
-const after = applyResearch(before, loadLedgers());
+const after = applyResearch(before, loadLedgers(), loadLocations());
 
 let changed = 0;
 for (const [i, site] of after.entries()) {
-  const fields = RESEARCH_FIELDS.filter(
+  const fields = [...RESEARCH_FIELDS, 'location', 'location_confidence'].filter(
     (f) => JSON.stringify(site[f]) !== JSON.stringify(before[i][f]),
   );
   const addedSources = site.sources.length - before[i].sources.length;

@@ -1,0 +1,231 @@
+{
+  "about": "Where each guided-journey stop sits and why. Coordinates are read from the georeferenced 1879 sheet (Harvard Geospatial Library layer harvard-g3824-p6h1-1879-m3, reprojected to Web Mercator), at the centre of the printed symbol. The sheet is a schematic at about 1:33,800, so every reading is approximate: it matches the printed map, and can be a few hundred metres from the true site.",
+  "read": "2026-12-13",
+  "placements": [
+    {
+      "id": "isabella-furnaces",
+      "location": [
+        -79.9489,
+        40.4899
+      ],
+      "confidence": "approximate",
+      "basis": "Centre of the two filled dots symbol printed with the number 1 on the main map of the 1879 sheet (north bank of the Allegheny at the top of the sheet), read from the georeferenced scan.",
+      "sheet": {
+        "symbol": "two filled dots",
+        "number": "1"
+      },
+      "sources": [
+        "https://mps.lib.harvard.edu/assets/images/drs:11138734/full/1400,/0/default.jpg"
+      ]
+    },
+    {
+      "id": "lucy-furnace",
+      "location": [
+        -79.9576,
+        40.4818
+      ],
+      "confidence": "approximate",
+      "basis": "Centre of the two filled dots symbol printed with the number 2 on the main map of the 1879 sheet (south bank of the Allegheny, upstream of Allegheny Cemetery), read from the georeferenced scan.",
+      "sheet": {
+        "symbol": "two filled dots",
+        "number": "2"
+      },
+      "sources": [
+        "https://mps.lib.harvard.edu/assets/images/drs:11138734/full/1400,/0/default.jpg"
+      ]
+    },
+    {
+      "id": "union-iron-mills",
+      "location": [
+        -79.9708,
+        40.4635
+      ],
+      "confidence": "approximate",
+      "basis": "Centre of the cross symbol printed with the number 6 on the main map of the 1879 sheet (south bank of the Allegheny beside the 33rd St label; middle of three crosses numbered 5, 6, 7), read from the georeferenced scan.",
+      "sheet": {
+        "symbol": "cross",
+        "number": "6"
+      },
+      "sources": [
+        "https://mps.lib.harvard.edu/assets/images/drs:11138734/full/1400,/0/default.jpg"
+      ]
+    },
+    {
+      "id": "black-diamond-steel-works",
+      "location": [
+        -79.9744,
+        40.461
+      ],
+      "confidence": "approximate",
+      "basis": "Centre of the ringed dot symbol printed with the number 3 on the main map of the 1879 sheet (south bank of the Allegheny, third ringed dot downstream from no. 1, between rolling mills 7 and 8), read from the georeferenced scan.",
+      "sheet": {
+        "symbol": "ringed dot",
+        "number": "3"
+      },
+      "sources": [
+        "https://mps.lib.harvard.edu/assets/images/drs:11138734/full/1400,/0/default.jpg"
+      ]
+    },
+    {
+      "id": "juniata-rolling-mills",
+      "location": [
+        -79.9892,
+        40.4495
+      ],
+      "confidence": "approximate",
+      "basis": "Centre of the cross symbol printed with the number 9 on the main map of the 1879 sheet (Strip District riverfront, beside the two dots of blast furnace no. 3 (Shoenberger)), read from the georeferenced scan.",
+      "sheet": {
+        "symbol": "cross",
+        "number": "9"
+      },
+      "sources": [
+        "https://mps.lib.harvard.edu/assets/images/drs:11138734/full/1400,/0/default.jpg"
+      ]
+    },
+    {
+      "id": "sable-rolling-mills",
+      "location": [
+        -79.9919,
+        40.4481
+      ],
+      "confidence": "approximate",
+      "basis": "Centre of the cross symbol printed with the number 10 on the main map of the 1879 sheet (Strip District riverfront, one block downstream of no. 9), read from the georeferenced scan.",
+      "sheet": {
+        "symbol": "cross",
+        "number": "10"
+      },
+      "sources": [
+        "https://mps.lib.harvard.edu/assets/images/drs:11138734/full/1400,/0/default.jpg"
+      ]
+    },
+    {
+      "id": "sligo-rolling-mills",
+      "location": [
+        -80.0066,
+        40.4343
+      ],
+      "confidence": "approximate",
+      "basis": "Centre of the cross symbol printed with the number 19 on the main map of the 1879 sheet (south bank of the Monongahela opposite the Point), read from the georeferenced scan.",
+      "sheet": {
+        "symbol": "cross",
+        "number": "19"
+      },
+      "sources": [
+        "https://mps.lib.harvard.edu/assets/images/drs:11138734/full/1400,/0/default.jpg"
+      ]
+    },
+    {
+      "id": "clinton-furnace",
+      "location": [
+        -80.0077,
+        40.4351
+      ],
+      "confidence": "approximate",
+      "basis": "Centre of the filled dot symbol printed with the number 5 on the main map of the 1879 sheet (south bank of the Monongahela, between rolling mills 18 and 19), read from the georeferenced scan.",
+      "sheet": {
+        "symbol": "filled dot",
+        "number": "5"
+      },
+      "sources": [
+        "https://mps.lib.harvard.edu/assets/images/drs:11138734/full/1400,/0/default.jpg"
+      ]
+    },
+    {
+      "id": "monongahela-rolling-mills",
+      "location": [
+        -79.988,
+        40.4304
+      ],
+      "confidence": "approximate",
+      "basis": "Centre of the cross symbol printed with the number 23 on the main map of the 1879 sheet (south bank of the Monongahela, just upstream of the bridge), read from the georeferenced scan.",
+      "sheet": {
+        "symbol": "cross",
+        "number": "23"
+      },
+      "sources": [
+        "https://mps.lib.harvard.edu/assets/images/drs:11138734/full/1400,/0/default.jpg"
+      ]
+    },
+    {
+      "id": "birmingham-rolling-mills",
+      "location": [
+        -79.9835,
+        40.4312
+      ],
+      "confidence": "approximate",
+      "basis": "Centre of the cross symbol printed with the number 25 on the main map of the 1879 sheet (south bank of the Monongahela, upstream of no. 23), read from the georeferenced scan.",
+      "sheet": {
+        "symbol": "cross",
+        "number": "25"
+      },
+      "sources": [
+        "https://mps.lib.harvard.edu/assets/images/drs:11138734/full/1400,/0/default.jpg"
+      ]
+    },
+    {
+      "id": "american-iron-works",
+      "location": [
+        -79.9663,
+        40.4281
+      ],
+      "confidence": "approximate",
+      "basis": "Centre of the cross symbol printed with the number 30 on the main map of the 1879 sheet (south bank of the Monongahela, upstream of no. 29), read from the georeferenced scan.",
+      "sheet": {
+        "symbol": "cross",
+        "number": "30"
+      },
+      "sources": [
+        "https://mps.lib.harvard.edu/assets/images/drs:11138734/full/1400,/0/default.jpg"
+      ]
+    },
+    {
+      "id": "soho-furnace",
+      "location": [
+        -79.9718,
+        40.4348
+      ],
+      "confidence": "approximate",
+      "basis": "Centre of the filled dot symbol printed with the number 6 on the main map of the 1879 sheet (north bank of the Monongahela, beside rolling mill no. 27), read from the georeferenced scan.",
+      "sheet": {
+        "symbol": "filled dot",
+        "number": "6"
+      },
+      "sources": [
+        "https://mps.lib.harvard.edu/assets/images/drs:11138734/full/1400,/0/default.jpg"
+      ]
+    },
+    {
+      "id": "eliza-furnaces",
+      "location": [
+        -79.9556,
+        40.4275
+      ],
+      "confidence": "approximate",
+      "basis": "Centre of the two filled dots symbol printed with the number 7 on the main map of the 1879 sheet (north bank of the Monongahela near the right-hand edge of the main map), read from the georeferenced scan.",
+      "sheet": {
+        "symbol": "two filled dots",
+        "number": "7"
+      },
+      "sources": [
+        "https://mps.lib.harvard.edu/assets/images/drs:11138734/full/1400,/0/default.jpg"
+      ]
+    },
+    {
+      "id": "glenwood-steel-works",
+      "location": [
+        -79.9506,
+        40.40895
+      ],
+      "confidence": "uncertain",
+      "basis": "The sheet prints steel works no. 13 only on its small-scale inset, as a ringed dot beside Glenwood station on the Pittsburgh & Connellsville Railroad, on the right bank of the Monongahela. The inset is beyond the edge of the main map and is not georeferenced, so no coordinate can be read from the sheet. The stored point is the stage 2 placeholder, not a reading.",
+      "sheet": {
+        "symbol": "ringed dot",
+        "number": "13",
+        "where": "inset"
+      },
+      "sources": [
+        "https://mps.lib.harvard.edu/assets/images/drs:11138734/full/1400,/0/default.jpg"
+      ]
+    }
+  ]
+}

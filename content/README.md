@@ -25,5 +25,9 @@ npm run validate         # fails if sites.json and the ledger disagree
 or unresolved. A record with no ledger file is "not yet audited". To check ledger files
 before applying them: `node pipeline/check-research.mjs --ledger-only`.
 
+`research/locations.json` holds the position of each guided-journey stop and the basis for
+it (which printed symbol it was read from). `research:apply` copies those coordinates too.
+A journey stop must have a placement that is not `uncertain`, and none is ever `exact`.
+
 `opened` is the "When Built" year printed on the 1879 sheet (see `S2_STATUS.md`), not a
 research field.
