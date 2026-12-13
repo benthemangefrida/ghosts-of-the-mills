@@ -37,16 +37,32 @@ Blast-furnace map no. 8 covers three stacks (A in blast 1879; B and C “Bld’g
 
 - **Blast furnaces:** printed list has separate lines per stack; map numbers group Isabella 1–2, Lucy 1–2, Shoenberger 1–2, Superior 1–2, Eliza 1–2. Records use combined names (e.g. `Isabella, No. 1 and No. 2`) with that shared `list_number`.
 - **Steel works no. 6½** Juniata (`juniata-steel-works`): stored `list_number` **6.5** (printed fraction).
-- **Rolling mill footnotes (not separate records):** Millvale (Siemens / included with Clinton 18); Allegheny (with Monongahela 23); Eagle (spikes only); Anchor (nails and tacks only); no. 33 National Tube Works Co. (building, Siemens only).
+- **Rolling mill footnotes, as printed:** `*` Etna, New (no. 2): no ordinary furnaces, five Siemens puddling furnaces. `†` Millvale (no. 4): 11 Danks furnaces in addition. `‡` Millvale: included with Clinton no. 18. `§` Allegheny (no. 14): including the Monongahela no. 23. `‖` Monongahela (no. 23): included with the Allegheny no. 14. `¶` Glendon (no. 20): makes spikes only. `**` Anchor (no. 26): makes only nails and tacks. `††` no. 33, National Tube Works Co.: building; has only Siemens furnaces.
+- **Steel works row 13 (corrected 2026-12-13, BMA-62):** the sheet prints `Glenwood / Glenwood Steel Co. / 1873`. The record was first entered as `Blair / Blair Iron & Steel Co.` (id `blair-steel-works`), which the sheet does not print. The id is now `glenwood-steel-works`. An 1873 prospectus places a Blair works at Glenwood ([Morgan v. Struthers, 131 U.S. 246](https://www.law.cornell.edu/supremecourt/text/131/246)); that is a research lead, not proof the two are the same works.
+
+## "When Built" (`opened`)
+
+Read from the [Harvard scan](https://mps.lib.harvard.edu/assets/images/drs:11138734/full/1400,/0/default.jpg) on 2026-12-13, each table read twice. 51 of 55 records carry the single printed year. The other four are null because the sheet prints a range:
+
+| List | No. | Name | Printed "When Built" |
+| --- | --- | --- | --- |
+| Rolling mills | 2 | Etna, New | 1873–74 |
+| Rolling mills | 9 | Juniata | 1824–57 |
+| Rolling mills | 21 | Byers | 1862–3 |
+| Rolling mills | 32 | U. S. I. & T. P. Wks | 1873–74 |
+
+- **Lucy (blast furnaces no. 2):** No. 1 is printed 1872 and No. 2 1877. The combined record uses 1872.
+- The other paired stacks print the same year for both: Isabella 1872, Shoenberger 1865, Superior 1863, Eliza 1861.
+- Wayne is printed 1829 on both the rolling mill list (no. 11) and the steel works list (no. 7).
 - **Lucy owner:** printed *Lucy Furnace Co.* (not Carnegie) on the 1879 table.
 - **American (RM 30):** printed name `American`, owner `Jones & Laughlins`; id remains `american-iron-works` for journey deep links.
 
 ## Locations
 
-All markers are **`approximate`** (sheet scale ~1:33,800; RMS georef ~85 ft). Placed from prior seeds, neighborhood knowledge, and map geography — **not** yet pin-picked stack-by-stack on the GeoTIFF. Refining to `exact` is follow-up (optional S2 polish / S3).
+All markers are **`approximate`** (sheet scale ~1:33,800; RMS georef ~85 ft), except Glenwood (steel works no. 13), which is **`uncertain`** until it is placed from the sheet (BMA-68). Placed from prior seeds, neighborhood knowledge, and map geography — **not** yet pin-picked stack-by-stack on the GeoTIFF. Refining to `exact` is follow-up (optional S2 polish / S3).
 
 ## Remaining gaps
 
 - Pin locations from GeoTIFF symbols → raise confidence where justified.
 - Add omitted Edgar Thomson / McKeesport as epilogue or explore-only with extent exception.
-- S3: opened/closed/fate/today/story/photos still empty for most records (by design).
+- S3: closed/fate/today/story/photos still empty for most records (by design). `opened` now carries the printed "When Built" year.
