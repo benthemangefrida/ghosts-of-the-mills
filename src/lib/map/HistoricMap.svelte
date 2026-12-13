@@ -22,50 +22,45 @@
   interface Props {
     sites?: Site[];
     activeId?: string | null;
-    /** Historic raster opacity 0–1 (S5 scroll/swipe can drive this). */
+    /** Historic overlay opacity 0–1. */
     historicOpacity?: number;
+    comparisonPosition?: number | null;
   }
 
   let {
     sites = [],
     activeId = null,
     historicOpacity = DEFAULT_HISTORIC_OPACITY,
+    comparisonPosition = null,
   }: Props = $props();
 
+  let root: HTMLDivElement;
   let container: HTMLDivElement;
+  let historicContainer: HTMLDivElement;
   let map: maplibregl.Map | undefined;
+  let historicMap: maplibregl.Map | undefined;
+  let resizeObserver: ResizeObserver | undefined;
   let ready = $state(false);
   let error = $state<string | null>(null);
   let lastFlownId: string | null = null;
   const markers = new Map<string, maplibregl.Marker>();
 
-  function setHistoricOpacity(value: number) {
-    if (!map?.getLayer('historic-1879')) return;
-    map.setPaintProperty('historic-1879', 'raster-opacity', value);
+  function syncHistoricCamera() {
+    if (!map || !historicMap) return;
+    historicMap.jumpTo({
+      center: map.getCenter(),
+      zoom: map.getZoom(),
+      bearing: map.getBearing(),
+      pitch: map.getPitch(),
+      padding: map.getPadding(),
+    });
   }
 
-  function addHistoricOverlay(m: maplibregl.Map) {
-    if (m.getSource('historic')) return;
-
-    m.addSource('historic', {
-      type: 'raster',
-      tiles: [HISTORIC_TILE_URL],
-      tileSize: 256,
-      minzoom: HISTORIC_MIN_ZOOM,
-      maxzoom: HISTORIC_MAX_ZOOM,
-      bounds: HISTORIC_SOURCE_BOUNDS,
-      attribution: HISTORIC_ATTRIBUTION,
-    });
-
-    m.addLayer({
-      id: 'historic-1879',
-      type: 'raster',
-      source: 'historic',
-      paint: {
-        'raster-opacity': historicOpacity,
-        'raster-fade-duration': 0,
-      },
-    });
+  function onMapError(event: { error?: Error }) {
+    console.error(event);
+    // Tile 404s are expected until `npm run tiles`; don't surface every miss.
+    const message = event.error?.message ?? '';
+    if (message && !/ajax|failed to fetch|404/i.test(message)) error = message;
   }
 
   function clearMarkers() {
@@ -128,40 +123,77 @@
         pitch: initialSite ? camera.pitch : 0,
         maxBounds: MAP_MAX_BOUNDS,
         scrollZoom: false,
+        attributionControl: { customAttribution: HISTORIC_ATTRIBUTION },
       });
       lastFlownId = initialSite?.id ?? null;
 
       map.addControl(new maplibregl.NavigationControl({ visualizePitch: false }), 'top-right');
       if (!initialSite) map.fitBounds(SHEET_BOUNDS, { padding: 48, duration: 0 });
 
+      historicMap = new maplibregl.Map({
+        container: historicContainer,
+        interactive: false,
+        attributionControl: false,
+        center: map.getCenter(),
+        zoom: map.getZoom(),
+        bearing: map.getBearing(),
+        pitch: map.getPitch(),
+        style: {
+          version: 8,
+          sources: {
+            historic: {
+              type: 'raster',
+              tiles: [HISTORIC_TILE_URL],
+              tileSize: 256,
+              minzoom: HISTORIC_MIN_ZOOM,
+              maxzoom: HISTORIC_MAX_ZOOM,
+              bounds: HISTORIC_SOURCE_BOUNDS,
+              attribution: HISTORIC_ATTRIBUTION,
+            },
+          },
+          layers: [
+            {
+              id: 'historic-1879',
+              type: 'raster',
+              source: 'historic',
+              paint: { 'raster-opacity': 1, 'raster-fade-duration': 0 },
+            },
+          ],
+        },
+      });
+      historicMap.getCanvas().tabIndex = -1;
+      historicMap.on('load', syncHistoricCamera);
+      historicMap.on('error', onMapError);
+      map.on('move', syncHistoricCamera);
+      syncHistoricCamera();
+
+      resizeObserver = new ResizeObserver(() => {
+        map?.resize();
+        historicMap?.resize();
+        syncHistoricCamera();
+      });
+      resizeObserver.observe(root);
+
       map.on('load', () => {
         if (!map) return;
-        addHistoricOverlay(map);
         syncMarkers(sites);
         ready = true;
         markActive(activeId);
       });
-      map.on('error', (e) => {
-        console.error(e);
-        // Tile 404s are expected until `npm run tiles`; don't surface every miss.
-        const msg = e.error?.message ?? '';
-        if (msg && !/ajax|failed to fetch|404/i.test(msg)) {
-          error = msg;
-        }
-      });
+      map.on('error', onMapError);
     } catch (e) {
       error = e instanceof Error ? e.message : String(e);
     }
   });
 
   onDestroy(() => {
+    resizeObserver?.disconnect();
     clearMarkers();
+    map?.off('move', syncHistoricCamera);
+    historicMap?.remove();
+    historicMap = undefined;
     map?.remove();
     map = undefined;
-  });
-
-  $effect(() => {
-    setHistoricOpacity(historicOpacity);
   });
 
   $effect(() => {
@@ -184,8 +216,18 @@
   });
 </script>
 
-<div class="map-root">
+<div class="map-root" bind:this={root}>
   <div class="map" bind:this={container}></div>
+  <div
+    class="historic-viewport"
+    aria-hidden="true"
+    style:opacity={historicOpacity}
+    style:clip-path={comparisonPosition === null
+      ? 'none'
+      : `inset(0 ${100 * (1 - comparisonPosition)}% 0 0)`}
+  >
+    <div class="map" bind:this={historicContainer}></div>
+  </div>
   {#if error}
     <p class="err" role="alert">{error}</p>
   {/if}
@@ -204,6 +246,13 @@
     inset: 0;
   }
 
+  .historic-viewport {
+    position: absolute;
+    inset: 0;
+    z-index: 1;
+    pointer-events: none;
+  }
+
   .err {
     position: absolute;
     z-index: 2;
@@ -220,6 +269,7 @@
   }
 
   :global(.site-marker) {
+    z-index: 2;
     width: 14px;
     height: 14px;
     border-radius: 50%;
