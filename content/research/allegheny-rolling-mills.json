@@ -1,0 +1,52 @@
+{
+  "id": "allegheny-rolling-mills",
+  "audited": "2026-12-13",
+  "fields": {
+    "closed": {
+      "status": "unresolved",
+      "value": null,
+      "sources": [],
+      "checked": [
+        "https://archive.org/details/ironworksofunite00ameriala",
+        "https://archive.org/details/directoryironan00instgoog",
+        "https://archive.org/details/directoryofirons1418unse",
+        "https://archive.org/details/directoryofirons2019unse",
+        "https://archive.org/details/alleghenycountys00thur"
+      ],
+      "note": "No year is printed. AISA/AISI Directory of Iron and Steel Works 1876 (p. 86): 'Allegheny and Monongahela Iron Works, Lewis, Oliver & Phillips, Pittsburgh, Allegheny county. Built in 1866 and 1864, respectively'. 1882 (p. 115): 'Allegheny, Monongahela and Birmingham Iron Works, Oliver Brothers & Phillips ... Lower mills situated at Wood's Run Station, Allegheny City ; upper mills situated on Tenth and Fifteenth sts., South Side', built in three years 'respectively'. Read in order, the Allegheny mill (1866) is the lower mill at Wood's Run, but no source read says so in as many words. 1898 (p. 123), Oliver Iron and Steel Company: 'The company's rolling mill at Wood's Run Station, in Allegheny City, has also been abandoned and dismantled'; the abandoned list (p. 196) gives 'Lower mills at Wood's Run Station, Allegheny City, built in 1867; product, skelp iron; abandoned and dismantled', with no date. The firm's South Side works were still running in 1926 (p. 267) but those are the Monongahela and Birmingham mills. If the Wood's Run reading is right the mill was given up before April 1898; the year was not found."
+    },
+    "fate": {
+      "status": "unresolved",
+      "value": null,
+      "sources": [],
+      "checked": [
+        "https://archive.org/details/directoryironan00instgoog",
+        "https://archive.org/details/directoryofirons1418unse",
+        "https://archive.org/details/directoryofirons2019unse"
+      ],
+      "note": "No source read ties the mill to a present-day occupant or use; which Oliver mill carried the Allegheny name is itself an inference (probably the lower mill at Wood's Run Station, Allegheny City)."
+    },
+    "today_name": {
+      "status": "unresolved",
+      "value": null,
+      "sources": [],
+      "checked": [
+        "https://archive.org/details/directoryironan00instgoog",
+        "https://archive.org/details/directoryofirons1418unse",
+        "https://archive.org/details/directoryofirons2019unse"
+      ],
+      "note": "No source read ties the mill to a present-day occupant or use; which Oliver mill carried the Allegheny name is itself an inference (probably the lower mill at Wood's Run Station, Allegheny City)."
+    },
+    "today_summary": {
+      "status": "unresolved",
+      "value": null,
+      "sources": [],
+      "checked": [
+        "https://archive.org/details/directoryironan00instgoog",
+        "https://archive.org/details/directoryofirons1418unse",
+        "https://archive.org/details/directoryofirons2019unse"
+      ],
+      "note": "No source read ties the mill to a present-day occupant or use; which Oliver mill carried the Allegheny name is itself an inference (probably the lower mill at Wood's Run Station, Allegheny City)."
+    }
+  }
+}

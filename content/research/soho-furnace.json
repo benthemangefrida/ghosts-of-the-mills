@@ -1,0 +1,62 @@
+{
+  "id": "soho-furnace",
+  "audited": "2026-12-13",
+  "fields": {
+    "closed": {
+      "status": "unresolved",
+      "value": null,
+      "sources": [],
+      "checked": [
+        "https://archive.org/download/directoryofirons1619unse/directoryofirons1619unse_djvu.txt",
+        "https://archive.org/download/directoryofirons2019unse/directoryofirons2019unse_djvu.txt",
+        "https://archive.org/download/directoryofirons1418unse/directoryofirons1418unse_djvu.txt",
+        "https://explorepahistory.com/displayimage.php?imgId=1-2-9EB",
+        "https://www.cmu.edu/steinbrenner/brownfields/case-studies/pdf/pittsburgh%20technology%20center%20-%20LTV.pdf",
+        "https://www.sia-web.org/wordpress/wp-content/uploads/2025/02/SIAPittsburghGuideBook1993.pdf"
+      ],
+      "note": "No source found for when the 1872 Soho stack was blown out. It passed from Moorhead-McCleane to Jones & Laughlin: the 1904 directory lists \"Soho Furnace, Pittsburgh, Pa. One stack, 80 x 19, built in 1872\", rebuilt in 1901 and active in 1903, and the 1926 directory still lists \"Soho No. 1 ... blt. 1872, relined 1918\" among the J&L Pittsburgh Works blast furnaces. Statements that J&L's \"Soho Works\" or \"Eliza Works\" closed in 1977 or 1979 concern the whole plant, not this furnace, and must not be read as its closure year."
+    },
+    "fate": {
+      "status": "unresolved",
+      "value": null,
+      "sources": [],
+      "checked": [
+        "https://archive.org/download/directoryofirons1619unse/directoryofirons1619unse_djvu.txt",
+        "https://archive.org/download/directoryofirons2019unse/directoryofirons2019unse_djvu.txt",
+        "https://archive.org/download/directoryofirons1418unse/directoryofirons1418unse_djvu.txt",
+        "https://explorepahistory.com/displayimage.php?imgId=1-2-9EB",
+        "https://www.cmu.edu/steinbrenner/brownfields/case-studies/pdf/pittsburgh%20technology%20center%20-%20LTV.pdf",
+        "https://www.sia-web.org/wordpress/wp-content/uploads/2025/02/SIAPittsburghGuideBook1993.pdf"
+      ],
+      "note": "No source opened ties the Soho furnace site, as distinct from the Eliza furnaces site, to a present-day use. The only location statement found is for the associated Soho Iron and Steel Works, \"Second ave., near Brady st.\" (1898 directory, p. 127). The CMU brownfield case study says only that \"Soho Works\" was left standing above ground after the J&L demolition, without saying where or what it is now."
+    },
+    "today_name": {
+      "status": "unresolved",
+      "value": null,
+      "sources": [],
+      "checked": [
+        "https://archive.org/download/directoryofirons1619unse/directoryofirons1619unse_djvu.txt",
+        "https://archive.org/download/directoryofirons2019unse/directoryofirons2019unse_djvu.txt",
+        "https://archive.org/download/directoryofirons1418unse/directoryofirons1418unse_djvu.txt",
+        "https://explorepahistory.com/displayimage.php?imgId=1-2-9EB",
+        "https://www.cmu.edu/steinbrenner/brownfields/case-studies/pdf/pittsburgh%20technology%20center%20-%20LTV.pdf",
+        "https://www.sia-web.org/wordpress/wp-content/uploads/2025/02/SIAPittsburghGuideBook1993.pdf"
+      ],
+      "note": "No source opened ties the Soho furnace site, as distinct from the Eliza furnaces site, to a present-day use. The only location statement found is for the associated Soho Iron and Steel Works, \"Second ave., near Brady st.\" (1898 directory, p. 127). The CMU brownfield case study says only that \"Soho Works\" was left standing above ground after the J&L demolition, without saying where or what it is now."
+    },
+    "today_summary": {
+      "status": "unresolved",
+      "value": null,
+      "sources": [],
+      "checked": [
+        "https://archive.org/download/directoryofirons1619unse/directoryofirons1619unse_djvu.txt",
+        "https://archive.org/download/directoryofirons2019unse/directoryofirons2019unse_djvu.txt",
+        "https://archive.org/download/directoryofirons1418unse/directoryofirons1418unse_djvu.txt",
+        "https://explorepahistory.com/displayimage.php?imgId=1-2-9EB",
+        "https://www.cmu.edu/steinbrenner/brownfields/case-studies/pdf/pittsburgh%20technology%20center%20-%20LTV.pdf",
+        "https://www.sia-web.org/wordpress/wp-content/uploads/2025/02/SIAPittsburghGuideBook1993.pdf"
+      ],
+      "note": "No source opened ties the Soho furnace site, as distinct from the Eliza furnaces site, to a present-day use. The only location statement found is for the associated Soho Iron and Steel Works, \"Second ave., near Brady st.\" (1898 directory, p. 127). The CMU brownfield case study says only that \"Soho Works\" was left standing above ground after the J&L demolition, without saying where or what it is now."
+    }
+  }
+}

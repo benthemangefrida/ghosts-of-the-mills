@@ -1,0 +1,58 @@
+{
+  "id": "glenwood-steel-works",
+  "audited": "2026-12-13",
+  "fields": {
+    "closed": {
+      "status": "unresolved",
+      "value": null,
+      "sources": [],
+      "checked": [
+        "https://archive.org/download/directoryironan00instgoog/directoryironan00instgoog_djvu.txt",
+        "https://archive.org/download/directoryironan05instgoog/directoryironan05instgoog_djvu.txt",
+        "https://archive.org/download/directoryironan04instgoog/directoryironan04instgoog_djvu.txt",
+        "https://archive.org/download/directorytoiron01assogoog/directorytoiron01assogoog_djvu.txt",
+        "https://www.law.cornell.edu/supremecourt/text/131/246"
+      ],
+      "note": "Abandoned between September 1884 and July 1886, but no source gives the year. The AISA directory corrected to 1 September 1884 lists \"Glenwood Steel Works, Leishman, Gordon & Snyder, Pittsburgh. Works at Glenwood Station, on B. & O. R. R.\" as a working plant; the edition corrected to 15 July 1886 puts it under \"Recently abandoned steel works\" (p. 158), and the 1892 edition keeps it under \"Abandoned steel works\" (p. 191). A range is not turned into a year. On identity: the 1882 and 1884 directories say the single 5-ton Siemens open-hearth furnace was \"built by the Blair Iron and Steel Company in 1879\", which links this works to the Blair company, whose 1873 prospectus (Morgan v. Struthers) speaks of \"the works at Glenwood, Twenty-Third ward of Pittsburgh\". The 1879 sheet prints built 1873; the directories print 1879. None of these sources says in terms that the Blair works and the Glenwood Steel Works were one plant."
+    },
+    "fate": {
+      "status": "unresolved",
+      "value": null,
+      "sources": [],
+      "checked": [
+        "https://archive.org/download/directoryironan00instgoog/directoryironan00instgoog_djvu.txt",
+        "https://archive.org/download/directoryironan05instgoog/directoryironan05instgoog_djvu.txt",
+        "https://archive.org/download/directoryironan04instgoog/directoryironan04instgoog_djvu.txt",
+        "https://archive.org/download/directorytoiron01assogoog/directorytoiron01assogoog_djvu.txt",
+        "https://www.law.cornell.edu/supremecourt/text/131/246"
+      ],
+      "note": "No source opened says what stands on the site now, and none fixes the site more closely than \"Glenwood Station, on B. & O. R. R.\" (AISA directories) and \"Glenwood, Twenty-Third ward of Pittsburgh\" (1873 prospectus quoted in Morgan v. Struthers)."
+    },
+    "today_name": {
+      "status": "unresolved",
+      "value": null,
+      "sources": [],
+      "checked": [
+        "https://archive.org/download/directoryironan00instgoog/directoryironan00instgoog_djvu.txt",
+        "https://archive.org/download/directoryironan05instgoog/directoryironan05instgoog_djvu.txt",
+        "https://archive.org/download/directoryironan04instgoog/directoryironan04instgoog_djvu.txt",
+        "https://archive.org/download/directorytoiron01assogoog/directorytoiron01assogoog_djvu.txt",
+        "https://www.law.cornell.edu/supremecourt/text/131/246"
+      ],
+      "note": "No source opened says what stands on the site now, and none fixes the site more closely than \"Glenwood Station, on B. & O. R. R.\" (AISA directories) and \"Glenwood, Twenty-Third ward of Pittsburgh\" (1873 prospectus quoted in Morgan v. Struthers)."
+    },
+    "today_summary": {
+      "status": "unresolved",
+      "value": null,
+      "sources": [],
+      "checked": [
+        "https://archive.org/download/directoryironan00instgoog/directoryironan00instgoog_djvu.txt",
+        "https://archive.org/download/directoryironan05instgoog/directoryironan05instgoog_djvu.txt",
+        "https://archive.org/download/directoryironan04instgoog/directoryironan04instgoog_djvu.txt",
+        "https://archive.org/download/directorytoiron01assogoog/directorytoiron01assogoog_djvu.txt",
+        "https://www.law.cornell.edu/supremecourt/text/131/246"
+      ],
+      "note": "No source opened says what stands on the site now, and none fixes the site more closely than \"Glenwood Station, on B. & O. R. R.\" (AISA directories) and \"Glenwood, Twenty-Third ward of Pittsburgh\" (1873 prospectus quoted in Morgan v. Struthers)."
+    }
+  }
+}

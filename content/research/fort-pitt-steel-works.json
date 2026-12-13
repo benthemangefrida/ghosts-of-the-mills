@@ -1,0 +1,52 @@
+{
+  "id": "fort-pitt-steel-works",
+  "audited": "2026-12-13",
+  "fields": {
+    "closed": {
+      "status": "unresolved",
+      "value": null,
+      "sources": [],
+      "checked": [
+        "https://archive.org/details/directoryironan00instgoog",
+        "https://archive.org/details/directoryironan03instgoog",
+        "https://archive.org/details/directoryironan06instgoog",
+        "https://archive.org/details/directoryofirons1619unse",
+        "https://archive.org/details/directoryofirons2019unse"
+      ],
+      "note": "The works outlived the Fort Pitt name. AISA/AISI Directory of Iron and Steel Works 1882 lists 'Fort Pitt Iron and Steel Works, Graff, Bennett & Co. ... Built in 1862'; 1888 lists it under Carbon Iron Company; 1890 notes 'Carbon Iron Company, Pittsburgh. Crucible department abandoned'; 1904 (p. 248): 'Carbon Steel Works, Carbon Steel Company, Thirty-second st., Pittsburgh. Built in 1862 and rebuilt in 1888'. 1926 (p. C 87): 'Directors voted Jan. 23, 1923 to dissolve the company ... Works at Pittsburgh were gradually dismantled and buildings and machinery sold in 1923 and 1924.' The last year of operation is not stated, only that range."
+    },
+    "fate": {
+      "status": "unresolved",
+      "value": null,
+      "sources": [],
+      "checked": [
+        "https://archive.org/details/directoryofirons2019unse",
+        "https://npgallery.nps.gov/GetAsset/e19ba24d-6b24-4b6b-a296-baafd27b7486",
+        "https://www.sia-web.org/wordpress/wp-content/uploads/2025/02/SIAPittsburghGuideBook1993.pdf"
+      ],
+      "note": "No source read ties the Thirty-second Street works site to a present-day occupant or use. The Strip Historic District nomination (15th-22nd Streets) and the 1993 SIA guidebook do not mention the works."
+    },
+    "today_name": {
+      "status": "unresolved",
+      "value": null,
+      "sources": [],
+      "checked": [
+        "https://archive.org/details/directoryofirons2019unse",
+        "https://npgallery.nps.gov/GetAsset/e19ba24d-6b24-4b6b-a296-baafd27b7486",
+        "https://www.sia-web.org/wordpress/wp-content/uploads/2025/02/SIAPittsburghGuideBook1993.pdf"
+      ],
+      "note": "No source read ties the Thirty-second Street works site to a present-day occupant or use. The Strip Historic District nomination (15th-22nd Streets) and the 1993 SIA guidebook do not mention the works."
+    },
+    "today_summary": {
+      "status": "unresolved",
+      "value": null,
+      "sources": [],
+      "checked": [
+        "https://archive.org/details/directoryofirons2019unse",
+        "https://npgallery.nps.gov/GetAsset/e19ba24d-6b24-4b6b-a296-baafd27b7486",
+        "https://www.sia-web.org/wordpress/wp-content/uploads/2025/02/SIAPittsburghGuideBook1993.pdf"
+      ],
+      "note": "No source read ties the Thirty-second Street works site to a present-day occupant or use. The Strip Historic District nomination (15th-22nd Streets) and the 1993 SIA guidebook do not mention the works."
+    }
+  }
+}

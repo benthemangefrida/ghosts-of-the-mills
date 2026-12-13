@@ -28,7 +28,13 @@ npm install
 npm run dev
 ```
 
-Historic map tiles are gitignored. After placing the GeoTIFF under `pipeline/raw/` (see `pipeline/raw/SOURCES.md`):
+Historic map tiles are gitignored. Without them the 1879 overlay is blank. The quickest way to get them (cloud agents and fresh clones included) is to download the prebuilt set from the `tiles-1879-v1` release:
+
+```bash
+npm run tiles:fetch   # → public/tiles/1879/{z}/{x}/{y}.png (needs curl, tar, and access to github.com)
+```
+
+To rebuild them yourself, place the GeoTIFF under `pipeline/raw/` (see `pipeline/raw/SOURCES.md`):
 
 ```bash
 brew install gdal   # once

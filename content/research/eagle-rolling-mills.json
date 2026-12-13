@@ -1,0 +1,49 @@
+{
+  "id": "eagle-rolling-mills",
+  "audited": "2026-12-13",
+  "fields": {
+    "closed": {
+      "status": "unresolved",
+      "value": null,
+      "sources": [],
+      "checked": [
+        "https://archive.org/details/ironworksofunite00ameriala",
+        "https://archive.org/details/directoryironan00instgoog",
+        "https://archive.org/details/directorytoiron00assogoog",
+        "https://archive.org/details/directoryofirons1418unse",
+        "https://archive.org/details/alleghenycountys00thur"
+      ],
+      "note": "Identity is only partly traced and no closing year is printed. AISA/AISI Directory of Iron and Steel Works 1876 (p. 87): 'Eagle Rolling Mill, Mullen & Maloney, Pittsburgh. Built in 1825; product, bar and sheet iron. Formerly owned by James Wood's Sons & Co.' That matches the sheet's name and 1825, but not its owner, 'Henry Savers', who appears in no directory read. From 1882 the only Eagle mill in Pittsburgh is 'Eagle Rolling Mill, J. W. Friend & Co., Pittsburgh. Built in 1848' (p. 116), later 'Eagle Rolling Mill and Tube Works ... Carson st., Thirty-fourth ward, South Side'; no source read says it is the 1825 mill. That works is in the 1898 list of mills long inactive or abandoned (p. 195): 'Rolling mill built and put in operation in 1848; product, muck bar; idle for several years.' Even if it is the same mill, 'idle for several years' in 1898 gives no year. Thurston 1888 does not mention the mill."
+    },
+    "fate": {
+      "status": "unresolved",
+      "value": null,
+      "sources": [],
+      "checked": [
+        "https://archive.org/details/ironworksofunite00ameriala",
+        "https://archive.org/details/directoryofirons1418unse"
+      ],
+      "note": "No source read ties this mill to a present-day occupant or use; its own site is not stated (the Carson Street, Thirty-fourth ward address belongs to J. W. Friend & Co.'s Eagle mill, whose identity with this record is unproven)."
+    },
+    "today_name": {
+      "status": "unresolved",
+      "value": null,
+      "sources": [],
+      "checked": [
+        "https://archive.org/details/ironworksofunite00ameriala",
+        "https://archive.org/details/directoryofirons1418unse"
+      ],
+      "note": "No source read ties this mill to a present-day occupant or use; its own site is not stated (the Carson Street, Thirty-fourth ward address belongs to J. W. Friend & Co.'s Eagle mill, whose identity with this record is unproven)."
+    },
+    "today_summary": {
+      "status": "unresolved",
+      "value": null,
+      "sources": [],
+      "checked": [
+        "https://archive.org/details/ironworksofunite00ameriala",
+        "https://archive.org/details/directoryofirons1418unse"
+      ],
+      "note": "No source read ties this mill to a present-day occupant or use; its own site is not stated (the Carson Street, Thirty-fourth ward address belongs to J. W. Friend & Co.'s Eagle mill, whose identity with this record is unproven)."
+    }
+  }
+}

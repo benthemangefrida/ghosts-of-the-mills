@@ -1,0 +1,62 @@
+{
+  "id": "birmingham-rolling-mills",
+  "audited": "2026-12-13",
+  "fields": {
+    "closed": {
+      "status": "unresolved",
+      "value": null,
+      "sources": [],
+      "checked": [
+        "https://archive.org/download/directoryironan00instgoog/directoryironan00instgoog_djvu.txt",
+        "https://archive.org/download/directoryofirons1619unse/directoryofirons1619unse_djvu.txt",
+        "https://archive.org/download/directoryofirons2019unse/directoryofirons2019unse_djvu.txt",
+        "http://www.preservationpgh.org/oliver-bath-house",
+        "https://en.wikipedia.org/wiki/Oliver_Iron_and_Steel_Corporation",
+        "https://www.hmdb.org/m.asp?m=174468"
+      ],
+      "note": "No closure year found. The 1882 directory lists the \"Allegheny, Monongahela and Birmingham Iron Works\" of Oliver Brothers & Phillips, with upper mills \"on Tenth and Fifteenth sts., South Side\", built \"1860, 1864, and 1836, respectively\"; read in order, the Birmingham mill is the Fifteenth Street mill (1836). By 1904 the directory describes one Oliver Iron and Steel Company plant \"from Tenth to Fifteenth sts., on the Monongahela river\", and in 1926 one \"Oliver Works\" at South 10th and Muriel Streets, so the separate mill names had gone and the plant was still at work in 1926. Wikipedia (lead only) says the South Side plant emptied after 1957 and was cleared by 1962, but cites nothing that could be opened."
+    },
+    "fate": {
+      "status": "unresolved",
+      "value": null,
+      "sources": [],
+      "checked": [
+        "https://archive.org/download/directoryironan00instgoog/directoryironan00instgoog_djvu.txt",
+        "https://archive.org/download/directoryofirons1619unse/directoryofirons1619unse_djvu.txt",
+        "https://archive.org/download/directoryofirons2019unse/directoryofirons2019unse_djvu.txt",
+        "http://www.preservationpgh.org/oliver-bath-house",
+        "https://en.wikipedia.org/wiki/Oliver_Iron_and_Steel_Corporation",
+        "https://www.hmdb.org/m.asp?m=174468"
+      ],
+      "note": "No source opened ties the mill site to a present-day use. Preservation Pittsburgh says only that Oliver Iron & Steel \"sat across 10th Street\" from the Oliver Bath House in 1914. An HMDB marker page for Oliver Iron and Steel on the riverfront trail would not load (HTTP 403)."
+    },
+    "today_name": {
+      "status": "unresolved",
+      "value": null,
+      "sources": [],
+      "checked": [
+        "https://archive.org/download/directoryironan00instgoog/directoryironan00instgoog_djvu.txt",
+        "https://archive.org/download/directoryofirons1619unse/directoryofirons1619unse_djvu.txt",
+        "https://archive.org/download/directoryofirons2019unse/directoryofirons2019unse_djvu.txt",
+        "http://www.preservationpgh.org/oliver-bath-house",
+        "https://en.wikipedia.org/wiki/Oliver_Iron_and_Steel_Corporation",
+        "https://www.hmdb.org/m.asp?m=174468"
+      ],
+      "note": "No source opened ties the mill site to a present-day use. Preservation Pittsburgh says only that Oliver Iron & Steel \"sat across 10th Street\" from the Oliver Bath House in 1914. An HMDB marker page for Oliver Iron and Steel on the riverfront trail would not load (HTTP 403)."
+    },
+    "today_summary": {
+      "status": "unresolved",
+      "value": null,
+      "sources": [],
+      "checked": [
+        "https://archive.org/download/directoryironan00instgoog/directoryironan00instgoog_djvu.txt",
+        "https://archive.org/download/directoryofirons1619unse/directoryofirons1619unse_djvu.txt",
+        "https://archive.org/download/directoryofirons2019unse/directoryofirons2019unse_djvu.txt",
+        "http://www.preservationpgh.org/oliver-bath-house",
+        "https://en.wikipedia.org/wiki/Oliver_Iron_and_Steel_Corporation",
+        "https://www.hmdb.org/m.asp?m=174468"
+      ],
+      "note": "No source opened ties the mill site to a present-day use. Preservation Pittsburgh says only that Oliver Iron & Steel \"sat across 10th Street\" from the Oliver Bath House in 1914. An HMDB marker page for Oliver Iron and Steel on the riverfront trail would not load (HTTP 403)."
+    }
+  }
+}

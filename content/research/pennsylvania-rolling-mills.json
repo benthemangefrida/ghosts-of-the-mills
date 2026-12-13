@@ -1,0 +1,51 @@
+{
+  "id": "pennsylvania-rolling-mills",
+  "audited": "2026-12-13",
+  "fields": {
+    "closed": {
+      "status": "unresolved",
+      "value": null,
+      "sources": [],
+      "checked": [
+        "https://archive.org/download/directoryironan00instgoog/directoryironan00instgoog_djvu.txt",
+        "https://archive.org/download/directoryironan05instgoog/directoryironan05instgoog_djvu.txt",
+        "https://archive.org/download/directoryironan04instgoog/directoryironan04instgoog_djvu.txt",
+        "https://archive.org/download/directoryironan03instgoog/directoryironan03instgoog_djvu.txt",
+        "https://archive.org/download/directoryironan06instgoog/directoryironan06instgoog_djvu.txt",
+        "https://archive.org/download/directorytoiron01assogoog/directorytoiron01assogoog_djvu.txt",
+        "https://archive.org/download/directoryofirons1418unse/directoryofirons1418unse_djvu.txt"
+      ],
+      "note": "No closure statement found. AISA directories trace the works as Pennsylvania Iron Works, Everson, Macrum & Co. (1882); Everson, Brown & Co. (1884); Everson, Hammond & Co. Limited (1886); then 'Pennsylvania Iron and Steel Works, W. J. Hammond & Sons' (1888-1892). The 1890 edition records 'Sheet mill burned in July, 1887'; the 1892 edition adds that the steel plant was sold in 1890 to Totten and Hogg; in 1892 (p. 129) it was still a muck-bar mill with 14 puddling furnaces. It is absent from both the active and the abandoned lists of the 1898 edition; the 1894 and 1896 scans are incomplete. So it ended between 1892 and 1898, year unknown."
+    },
+    "fate": {
+      "status": "unresolved",
+      "value": null,
+      "sources": [],
+      "checked": [
+        "https://archive.org/download/directorytoiron01assogoog/directorytoiron01assogoog_djvu.txt",
+        "https://archive.org/download/directoryofirons1418unse/directoryofirons1418unse_djvu.txt"
+      ],
+      "note": "None of the AISA directory entries (1882-1892) gives a street, ward or riverbank for this works, only 'Pittsburgh'. Nothing opened ties the site to a present-day use."
+    },
+    "today_name": {
+      "status": "unresolved",
+      "value": null,
+      "sources": [],
+      "checked": [
+        "https://archive.org/download/directorytoiron01assogoog/directorytoiron01assogoog_djvu.txt",
+        "https://archive.org/download/directoryofirons1418unse/directoryofirons1418unse_djvu.txt"
+      ],
+      "note": "None of the AISA directory entries (1882-1892) gives a street, ward or riverbank for this works, only 'Pittsburgh'. Nothing opened ties the site to a present-day use."
+    },
+    "today_summary": {
+      "status": "unresolved",
+      "value": null,
+      "sources": [],
+      "checked": [
+        "https://archive.org/download/directorytoiron01assogoog/directorytoiron01assogoog_djvu.txt",
+        "https://archive.org/download/directoryofirons1418unse/directoryofirons1418unse_djvu.txt"
+      ],
+      "note": "None of the AISA directory entries (1882-1892) gives a street, ward or riverbank for this works, only 'Pittsburgh'. Nothing opened ties the site to a present-day use."
+    }
+  }
+}

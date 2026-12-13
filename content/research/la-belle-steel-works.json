@@ -1,0 +1,52 @@
+{
+  "id": "la-belle-steel-works",
+  "audited": "2026-12-13",
+  "fields": {
+    "closed": {
+      "status": "unresolved",
+      "value": null,
+      "sources": [],
+      "checked": [
+        "https://archive.org/details/directoryironan00instgoog",
+        "https://archive.org/details/directoryofirons1619unse",
+        "https://archive.org/details/directoryofirons1910unse",
+        "https://archive.org/details/directoryofirons2019unse",
+        "https://www.crucible.com/history.aspx?c=20"
+      ],
+      "note": "Still working long after the 1900 merger. AISA/AISI Directory of Iron and Steel Works 1904 (p. 146): 'La Belle Steel Works, Ridge ave. and Rebecca st., Allegheny, Pa. Built in 1863', Crucible Steel Company of America. 1926 edition (p. C 123): 'La Belle Works, Ridge Ave. & Rebecca St., North Side, Pittsburgh' with full plant description, not marked idle. No later directory or other source giving the closing year could be opened (crucible.com history pages timed out)."
+    },
+    "fate": {
+      "status": "unresolved",
+      "value": null,
+      "sources": [],
+      "checked": [
+        "https://archive.org/details/directoryofirons2019unse",
+        "https://historicpittsburgh.org/islandora/object/pitt:20180220-hpichswp-0179",
+        "https://www.sia-web.org/wordpress/wp-content/uploads/2025/02/SIAPittsburghGuideBook1993.pdf"
+      ],
+      "note": "No source read ties the Ridge Avenue and Rebecca Street works site to a present-day occupant or use. Historic Pittsburgh item pages returned a bot check and could not be read; web searches returned only the unrelated La Belle works at Wheeling."
+    },
+    "today_name": {
+      "status": "unresolved",
+      "value": null,
+      "sources": [],
+      "checked": [
+        "https://archive.org/details/directoryofirons2019unse",
+        "https://historicpittsburgh.org/islandora/object/pitt:20180220-hpichswp-0179",
+        "https://www.sia-web.org/wordpress/wp-content/uploads/2025/02/SIAPittsburghGuideBook1993.pdf"
+      ],
+      "note": "No source read ties the Ridge Avenue and Rebecca Street works site to a present-day occupant or use. Historic Pittsburgh item pages returned a bot check and could not be read; web searches returned only the unrelated La Belle works at Wheeling."
+    },
+    "today_summary": {
+      "status": "unresolved",
+      "value": null,
+      "sources": [],
+      "checked": [
+        "https://archive.org/details/directoryofirons2019unse",
+        "https://historicpittsburgh.org/islandora/object/pitt:20180220-hpichswp-0179",
+        "https://www.sia-web.org/wordpress/wp-content/uploads/2025/02/SIAPittsburghGuideBook1993.pdf"
+      ],
+      "note": "No source read ties the Ridge Avenue and Rebecca Street works site to a present-day occupant or use. Historic Pittsburgh item pages returned a bot check and could not be read; web searches returned only the unrelated La Belle works at Wheeling."
+    }
+  }
+}

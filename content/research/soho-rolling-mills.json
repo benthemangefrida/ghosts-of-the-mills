@@ -1,0 +1,51 @@
+{
+  "id": "soho-rolling-mills",
+  "audited": "2026-12-13",
+  "fields": {
+    "closed": {
+      "status": "unresolved",
+      "value": null,
+      "sources": [],
+      "checked": [
+        "https://archive.org/download/directoryofirons1418unse/directoryofirons1418unse_djvu.txt",
+        "https://archive.org/download/directoryofirons1619unse/directoryofirons1619unse_djvu.txt",
+        "https://archive.org/download/directoryofirons1910unse/directoryofirons1910unse_djvu.txt",
+        "https://archive.org/download/directoryofirons2019unse/directoryofirons2019unse_djvu.txt"
+      ],
+      "note": "No separable closure. AISA directories trace Soho Iron Mills, Moorhead & Co., built 1859 (1882-86) to Moorhead-McCleane Company (1888-92); to 'Soho Iron and Steel Works, Laughlin & Co. Limited, lessees ... Works, Second ave., near Brady st.', marked 'Idle' (1898, pp. 126-127); to the working 'Soho Department' of Jones and Laughlin Steel Company (1904, p. 139; 1910 supplement). The 1926 edition no longer describes it apart from J&L's Pittsburgh Works. No source opened says when this mill, as distinct from the rest of J&L's Pittsburgh Works or the Soho blast furnace, finally stopped."
+    },
+    "fate": {
+      "status": "unresolved",
+      "value": null,
+      "sources": [],
+      "checked": [
+        "https://sah-archipedia.org/buildings/PA-01-AL44",
+        "https://archive.org/download/directoryofirons1619unse/directoryofirons1619unse_djvu.txt",
+        "https://archive.org/download/directoryofirons1418unse/directoryofirons1418unse_djvu.txt"
+      ],
+      "note": "The 1898 and 1904 AISA directories place the mill on Second ave., near Brady st. SAH Archipedia ties the Pittsburgh Technology Center to the site of J&L's Eliza Furnaces, not to the Soho mill, so it cannot be used here. No source opened ties the Soho rolling-mill site itself to a present-day use."
+    },
+    "today_name": {
+      "status": "unresolved",
+      "value": null,
+      "sources": [],
+      "checked": [
+        "https://sah-archipedia.org/buildings/PA-01-AL44",
+        "https://archive.org/download/directoryofirons1619unse/directoryofirons1619unse_djvu.txt",
+        "https://archive.org/download/directoryofirons1418unse/directoryofirons1418unse_djvu.txt"
+      ],
+      "note": "The 1898 and 1904 AISA directories place the mill on Second ave., near Brady st. SAH Archipedia ties the Pittsburgh Technology Center to the site of J&L's Eliza Furnaces, not to the Soho mill, so it cannot be used here. No source opened ties the Soho rolling-mill site itself to a present-day use."
+    },
+    "today_summary": {
+      "status": "unresolved",
+      "value": null,
+      "sources": [],
+      "checked": [
+        "https://sah-archipedia.org/buildings/PA-01-AL44",
+        "https://archive.org/download/directoryofirons1619unse/directoryofirons1619unse_djvu.txt",
+        "https://archive.org/download/directoryofirons1418unse/directoryofirons1418unse_djvu.txt"
+      ],
+      "note": "The 1898 and 1904 AISA directories place the mill on Second ave., near Brady st. SAH Archipedia ties the Pittsburgh Technology Center to the site of J&L's Eliza Furnaces, not to the Soho mill, so it cannot be used here. No source opened ties the Soho rolling-mill site itself to a present-day use."
+    }
+  }
+}

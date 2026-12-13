@@ -1,0 +1,51 @@
+{
+  "id": "clinton-rolling-mills",
+  "audited": "2026-12-13",
+  "fields": {
+    "closed": {
+      "status": "unresolved",
+      "value": null,
+      "sources": [],
+      "checked": [
+        "https://archive.org/download/directoryofirons1418unse/directoryofirons1418unse_djvu.txt",
+        "https://archive.org/download/directoryofirons1619unse/directoryofirons1619unse_djvu.txt",
+        "https://archive.org/download/directoryironan06instgoog/directoryironan06instgoog_djvu.txt",
+        "https://archive.org/download/directoryironan00instgoog/directoryironan00instgoog_djvu.txt"
+      ],
+      "note": "No exact year. The 1898 AISA directory (pp. 118-119) still describes 'Clinton Rolling Mill, Clinton Iron and Steel Company ... Mill on the South Side. Built in 1846' as a working plate-iron mill; the 1904 edition lists it among abandoned works (p. 363) with the single word 'Dismantled' and no date. The mill therefore ended between April 1898 and August 1904. The 1901 edition, which might date it, was not found online. Owner changed from Graff, Bennett & Co. (1882 edition) to Clinton Iron and Steel Company by the 1890 edition."
+    },
+    "fate": {
+      "status": "unresolved",
+      "value": null,
+      "sources": [],
+      "checked": [
+        "https://archive.org/download/directoryofirons1619unse/directoryofirons1619unse_djvu.txt",
+        "https://archive.org/download/directoryofirons1418unse/directoryofirons1418unse_djvu.txt",
+        "https://npgallery.nps.gov/NRHP/GetAsset/NRHP/64500532_text"
+      ],
+      "note": "The AISA directories place this mill only 'on the South Side' (Clinton Iron and Steel Co., 1890-1904). No source opened ties the rolling-mill site, as distinct from the separate Clinton Furnace record, to a present-day use or occupant."
+    },
+    "today_name": {
+      "status": "unresolved",
+      "value": null,
+      "sources": [],
+      "checked": [
+        "https://archive.org/download/directoryofirons1619unse/directoryofirons1619unse_djvu.txt",
+        "https://archive.org/download/directoryofirons1418unse/directoryofirons1418unse_djvu.txt",
+        "https://npgallery.nps.gov/NRHP/GetAsset/NRHP/64500532_text"
+      ],
+      "note": "The AISA directories place this mill only 'on the South Side' (Clinton Iron and Steel Co., 1890-1904). No source opened ties the rolling-mill site, as distinct from the separate Clinton Furnace record, to a present-day use or occupant."
+    },
+    "today_summary": {
+      "status": "unresolved",
+      "value": null,
+      "sources": [],
+      "checked": [
+        "https://archive.org/download/directoryofirons1619unse/directoryofirons1619unse_djvu.txt",
+        "https://archive.org/download/directoryofirons1418unse/directoryofirons1418unse_djvu.txt",
+        "https://npgallery.nps.gov/NRHP/GetAsset/NRHP/64500532_text"
+      ],
+      "note": "The AISA directories place this mill only 'on the South Side' (Clinton Iron and Steel Co., 1890-1904). No source opened ties the rolling-mill site, as distinct from the separate Clinton Furnace record, to a present-day use or occupant."
+    }
+  }
+}

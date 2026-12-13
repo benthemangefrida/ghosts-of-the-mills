@@ -1,0 +1,84 @@
+{
+  "id": "eliza-furnaces",
+  "audited": "2026-12-13",
+  "fields": {
+    "closed": {
+      "status": "conflicting",
+      "value": null,
+      "sources": [],
+      "checked": [
+        "https://artsandculture.google.com/story/DAXhhtiCJN4ZCA",
+        "https://explorepahistory.com/displayimage.php?imgId=1-2-9EB",
+        "https://www.post-gazette.com/business/businessnews/2004/06/22/A-sad-day-for-steel-workers/stories/200406220107",
+        "https://www.sia-web.org/wordpress/wp-content/uploads/2025/02/SIAPittsburghGuideBook1993.pdf"
+      ],
+      "note": "Sources disagree. 1977: the Heinz History Center story \"The Steel City Rises\" says the Eliza Works \"closed in 1977 and the furnaces were demolished in the mid-1980s\", and an ExplorePAHistory image caption says the J&L works \"Closed in 1977\". 1979: the Pittsburgh Post-Gazette (22 June 2004) reports from a foreman's notes that the last working blast furnace on the Eliza site made its last iron on 22 June 1979 and was imploded on 15 June 1983, and the 1993 SIA Pittsburgh guidebook (PDF p. 90) says \"In 1979 the last of the Eliza Furnaces was blown out, and all were demolished by the end of 1983\". The 1979 account is the more detailed and is dated to the day, but the two were not reconciled."
+    },
+    "fate": {
+      "status": "supported",
+      "value": "redeveloped",
+      "sources": [
+        {
+          "url": "https://sah-archipedia.org/node/17019",
+          "locator": "Entry text, second paragraph (\"Two miles to the southwest ...\"); print source Buildings of Pennsylvania: Pittsburgh and Western Pennsylvania, pp. 72-73",
+          "quote": "the shiny new structures were going up where the Eliza Furnaces of Jones and Laughlin (J&L) had stood for almost a century and a half",
+          "published": "2010 (print); SAH Archipedia 2012",
+          "accessed": "2026-12-13"
+        },
+        {
+          "url": "https://artsandculture.google.com/story/DAXhhtiCJN4ZCA",
+          "locator": "Panel \"Eliza Works\" (photograph by Clyde Hare, 1953), Heinz History Center story \"The Steel City Rises\"",
+          "quote": "Today, the Pittsburgh Technology Center, a high-tech development hub, stands along this section of riverfront property.",
+          "published": "undated online exhibit, Heinz History Center",
+          "accessed": "2026-12-13"
+        }
+      ],
+      "checked": [],
+      "note": "The Post-Gazette (2004) likewise places \"Pittsburgh's technology corridor along Second Avenue where the Eliza furnaces ... once stood\"."
+    },
+    "today_name": {
+      "status": "supported",
+      "value": "Pittsburgh Technology Center",
+      "sources": [
+        {
+          "url": "https://sah-archipedia.org/node/17019",
+          "locator": "Entry text, second paragraph (\"Two miles to the southwest ...\"); print source Buildings of Pennsylvania: Pittsburgh and Western Pennsylvania, pp. 72-73",
+          "quote": "the shiny new structures were going up where the Eliza Furnaces of Jones and Laughlin (J&L) had stood for almost a century and a half",
+          "published": "2010 (print); SAH Archipedia 2012",
+          "accessed": "2026-12-13"
+        },
+        {
+          "url": "https://artsandculture.google.com/story/DAXhhtiCJN4ZCA",
+          "locator": "Panel \"Eliza Works\" (photograph by Clyde Hare, 1953), Heinz History Center story \"The Steel City Rises\"",
+          "quote": "Today, the Pittsburgh Technology Center, a high-tech development hub, stands along this section of riverfront property.",
+          "published": "undated online exhibit, Heinz History Center",
+          "accessed": "2026-12-13"
+        }
+      ],
+      "checked": [],
+      "note": "SAH Archipedia heads the entry \"High Tech Architecture and the Pittsburgh Technology Center (Jones and Laughlin Steel Company Site)\" and locates it on Technology Drive between 2nd Avenue and the Monongahela River."
+    },
+    "today_summary": {
+      "status": "supported",
+      "value": "The Pittsburgh Technology Center, an office and research park on Technology Drive, stands where the Eliza Furnaces stood beside the Monongahela.",
+      "sources": [
+        {
+          "url": "https://sah-archipedia.org/node/17019",
+          "locator": "Entry text, second paragraph (\"Two miles to the southwest ...\"); print source Buildings of Pennsylvania: Pittsburgh and Western Pennsylvania, pp. 72-73",
+          "quote": "the shiny new structures were going up where the Eliza Furnaces of Jones and Laughlin (J&L) had stood for almost a century and a half",
+          "published": "2010 (print); SAH Archipedia 2012",
+          "accessed": "2026-12-13"
+        },
+        {
+          "url": "https://artsandculture.google.com/story/DAXhhtiCJN4ZCA",
+          "locator": "Panel \"Eliza Works\" (photograph by Clyde Hare, 1953), Heinz History Center story \"The Steel City Rises\"",
+          "quote": "Today, the Pittsburgh Technology Center, a high-tech development hub, stands along this section of riverfront property.",
+          "published": "undated online exhibit, Heinz History Center",
+          "accessed": "2026-12-13"
+        }
+      ],
+      "checked": [],
+      "note": ""
+    }
+  }
+}

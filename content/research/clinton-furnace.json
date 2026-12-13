@@ -1,0 +1,66 @@
+{
+  "id": "clinton-furnace",
+  "audited": "2026-12-13",
+  "fields": {
+    "closed": {
+      "status": "supported",
+      "value": 1927,
+      "sources": [
+        {
+          "url": "https://explorepahistory.com/hmarker.php?markerId=1-A-2B8",
+          "locator": "Marker text of the Pennsylvania Historical and Museum Commission marker \"Clinton Furnace\" (shown on mouse-over of the marker image; in the page source)",
+          "quote": "Operations ended in 1927.",
+          "published": "2004 (marker dedicated 2 September 2004)",
+          "accessed": "2026-12-13"
+        }
+      ],
+      "checked": [],
+      "note": "The 1993 SIA guidebook agrees in general terms (blown in 1859 and \"operated nearly 70 years\"). The 1926 AISI directory still lists the furnace as a working stack of the Clinton Iron and Steel Co."
+    },
+    "fate": {
+      "status": "unresolved",
+      "value": null,
+      "sources": [],
+      "checked": [
+        "https://explorepahistory.com/hmarker.php?markerId=1-A-2B8",
+        "https://www.sia-web.org/wordpress/wp-content/uploads/2025/02/SIAPittsburghGuideBook1993.pdf",
+        "https://archive.org/download/directoryofirons1619unse/directoryofirons1619unse_djvu.txt",
+        "https://isaackremer.com/station-square-pittsburgh-pennsylvania/",
+        "https://www.cmu.edu/steinbrenner/brownfields/case-studies/pdf/station%20square1.pdf",
+        "https://sah-archipedia.org/buildings/PA-01-AL46",
+        "https://stationsquare.com/history"
+      ],
+      "note": "No source opened says what occupies the furnace site itself. The state marker stands at Bessemer Court, Station Square, and says operations began \"near here\"; the 1993 SIA guidebook says the furnace was \"nearby\" the Station Square site; the 1904 directory gives the address as West Carson Street. A marker position and \"near here\" are not enough to name a present occupant. HMDB would not load (HTTP 403)."
+    },
+    "today_name": {
+      "status": "unresolved",
+      "value": null,
+      "sources": [],
+      "checked": [
+        "https://explorepahistory.com/hmarker.php?markerId=1-A-2B8",
+        "https://www.sia-web.org/wordpress/wp-content/uploads/2025/02/SIAPittsburghGuideBook1993.pdf",
+        "https://archive.org/download/directoryofirons1619unse/directoryofirons1619unse_djvu.txt",
+        "https://isaackremer.com/station-square-pittsburgh-pennsylvania/",
+        "https://www.cmu.edu/steinbrenner/brownfields/case-studies/pdf/station%20square1.pdf",
+        "https://sah-archipedia.org/buildings/PA-01-AL46",
+        "https://stationsquare.com/history"
+      ],
+      "note": "No source opened says what occupies the furnace site itself. The state marker stands at Bessemer Court, Station Square, and says operations began \"near here\"; the 1993 SIA guidebook says the furnace was \"nearby\" the Station Square site; the 1904 directory gives the address as West Carson Street. A marker position and \"near here\" are not enough to name a present occupant. HMDB would not load (HTTP 403)."
+    },
+    "today_summary": {
+      "status": "unresolved",
+      "value": null,
+      "sources": [],
+      "checked": [
+        "https://explorepahistory.com/hmarker.php?markerId=1-A-2B8",
+        "https://www.sia-web.org/wordpress/wp-content/uploads/2025/02/SIAPittsburghGuideBook1993.pdf",
+        "https://archive.org/download/directoryofirons1619unse/directoryofirons1619unse_djvu.txt",
+        "https://isaackremer.com/station-square-pittsburgh-pennsylvania/",
+        "https://www.cmu.edu/steinbrenner/brownfields/case-studies/pdf/station%20square1.pdf",
+        "https://sah-archipedia.org/buildings/PA-01-AL46",
+        "https://stationsquare.com/history"
+      ],
+      "note": "No source opened says what occupies the furnace site itself. The state marker stands at Bessemer Court, Station Square, and says operations began \"near here\"; the 1993 SIA guidebook says the furnace was \"nearby\" the Station Square site; the 1904 directory gives the address as West Carson Street. A marker position and \"near here\" are not enough to name a present occupant. HMDB would not load (HTTP 403)."
+    }
+  }
+}

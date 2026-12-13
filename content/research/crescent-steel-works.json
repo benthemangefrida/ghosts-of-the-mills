@@ -1,0 +1,55 @@
+{
+  "id": "crescent-steel-works",
+  "audited": "2026-12-13",
+  "fields": {
+    "closed": {
+      "status": "unresolved",
+      "value": null,
+      "sources": [],
+      "checked": [
+        "https://archive.org/details/directoryofirons1619unse",
+        "https://archive.org/details/directoryofirons1910unse",
+        "https://archive.org/details/directoryofirons2019unse",
+        "https://www.crucible.com/history.aspx?c=20",
+        "https://www.lawrencevillehistoricalsociety.org/?p=2846"
+      ],
+      "note": "Still working long after the 1900 merger. AISA/AISI Directory of Iron and Steel Works 1904 (p. 145): 'Crescent Steel Works, Forty-ninth to Fifty-first sts., Pittsburgh ... Built in 1865', Crucible Steel Company of America. 1926 edition (p. C 123): 'Crescent Works, 51st St. & A. V. R.R., Pittsburgh, Pa.: blt. 1865' with full plant description, not marked idle. No later directory or other source giving the closing year could be opened (crucible.com history pages timed out)."
+    },
+    "fate": {
+      "status": "unresolved",
+      "value": null,
+      "sources": [],
+      "checked": [
+        "https://archive.org/details/directoryofirons2019unse",
+        "https://www.lawrencevillehistoricalsociety.org/?p=2846",
+        "https://historicpittsburgh.org/islandora/object/pitt:20180220-hpichswp-0179",
+        "https://www.sia-web.org/wordpress/wp-content/uploads/2025/02/SIAPittsburghGuideBook1993.pdf"
+      ],
+      "note": "No source read ties the 49th-51st Street works site to a present-day occupant. The Lawrenceville Historical Society page opened does not mention the works; Historic Pittsburgh item pages returned a bot check and could not be read."
+    },
+    "today_name": {
+      "status": "unresolved",
+      "value": null,
+      "sources": [],
+      "checked": [
+        "https://archive.org/details/directoryofirons2019unse",
+        "https://www.lawrencevillehistoricalsociety.org/?p=2846",
+        "https://historicpittsburgh.org/islandora/object/pitt:20180220-hpichswp-0179",
+        "https://www.sia-web.org/wordpress/wp-content/uploads/2025/02/SIAPittsburghGuideBook1993.pdf"
+      ],
+      "note": "No source read ties the 49th-51st Street works site to a present-day occupant. The Lawrenceville Historical Society page opened does not mention the works; Historic Pittsburgh item pages returned a bot check and could not be read."
+    },
+    "today_summary": {
+      "status": "unresolved",
+      "value": null,
+      "sources": [],
+      "checked": [
+        "https://archive.org/details/directoryofirons2019unse",
+        "https://www.lawrencevillehistoricalsociety.org/?p=2846",
+        "https://historicpittsburgh.org/islandora/object/pitt:20180220-hpichswp-0179",
+        "https://www.sia-web.org/wordpress/wp-content/uploads/2025/02/SIAPittsburghGuideBook1993.pdf"
+      ],
+      "note": "No source read ties the 49th-51st Street works site to a present-day occupant. The Lawrenceville Historical Society page opened does not mention the works; Historic Pittsburgh item pages returned a bot check and could not be read."
+    }
+  }
+}

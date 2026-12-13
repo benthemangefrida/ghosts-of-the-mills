@@ -1,0 +1,52 @@
+{
+  "id": "anderson-steel-works",
+  "audited": "2026-12-13",
+  "fields": {
+    "closed": {
+      "status": "unresolved",
+      "value": null,
+      "sources": [],
+      "checked": [
+        "https://archive.org/details/ironworksofunite00ameriala",
+        "https://archive.org/details/directoryironan00instgoog",
+        "https://archive.org/details/directoryironan05instgoog",
+        "https://archive.org/details/directorytoiron01assogoog",
+        "https://archive.org/details/alleghenycountys00thur"
+      ],
+      "note": "The works could not be identified. No separate 'Anderson' steel works built in 1879 appears in AISA/AISI Directory of Iron and Steel Works 1882 or 1884: Anderson's only Pittsburgh entry is the Pittsburgh Steel Works at Ross st. and First avenue (built 1845), to which 'A plant of 3 Siemens rotators ... was added in 1881', listed in 1884 as 'Siemens-Anderson Steel Company ... Three Siemens rotators ... Idle'. Whether the sheet's 'Anderson' is that direct-process plant, a department of the Pittsburgh Steel Works, or something else was not settled, so no closing year can be given."
+    },
+    "fate": {
+      "status": "unresolved",
+      "value": null,
+      "sources": [],
+      "checked": [
+        "https://archive.org/details/directoryironan00instgoog",
+        "https://archive.org/details/directoryironan05instgoog",
+        "https://archive.org/details/alleghenycountys00thur"
+      ],
+      "note": "The works itself could not be identified in the directories (see closed), so its site and present-day use cannot be stated."
+    },
+    "today_name": {
+      "status": "unresolved",
+      "value": null,
+      "sources": [],
+      "checked": [
+        "https://archive.org/details/directoryironan00instgoog",
+        "https://archive.org/details/directoryironan05instgoog",
+        "https://archive.org/details/alleghenycountys00thur"
+      ],
+      "note": "The works itself could not be identified in the directories (see closed), so its site and present-day use cannot be stated."
+    },
+    "today_summary": {
+      "status": "unresolved",
+      "value": null,
+      "sources": [],
+      "checked": [
+        "https://archive.org/details/directoryironan00instgoog",
+        "https://archive.org/details/directoryironan05instgoog",
+        "https://archive.org/details/alleghenycountys00thur"
+      ],
+      "note": "The works itself could not be identified in the directories (see closed), so its site and present-day use cannot be stated."
+    }
+  }
+}

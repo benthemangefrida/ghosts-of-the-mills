@@ -1,0 +1,70 @@
+{
+  "id": "isabella-furnaces",
+  "audited": "2026-12-13",
+  "fields": {
+    "closed": {
+      "status": "supported",
+      "value": 1953,
+      "sources": [
+        {
+          "url": "https://web.archive.org/web/20260206033648/https://historicpittsburgh.org/islandora/object/pitt:20230526-hpicasc-0022",
+          "locator": "Description field of the catalogue record 'Isabella Furnace' (Herb Ferguson Photograph Collection, identifier 20230526-hpicasc-0022), Wayback Machine snapshot of 6 February 2026",
+          "quote": "Isabella Furnace ceased operation in 1953.",
+          "published": "undated catalogue record, University of Pittsburgh",
+          "accessed": "2026-12-13"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Isabella_Furnace_(Carnegie_Steel)",
+          "locator": "Last paragraph of the article body; it cites 'Close Down Isabella', Iron Age, vol. 172 (1953), p. 155",
+          "quote": "Isabella ceased operation in August 1953.",
+          "published": "undated web page",
+          "accessed": "2026-12-13"
+        }
+      ],
+      "checked": [],
+      "note": "Two sources give 1953. The Historic Pittsburgh catalogue record was read from an archived snapshot because the live page is behind a bot check; the snapshot could not be re-opened at review, so a second source is cited. Wikipedia gives August 1953 and cites Iron Age vol. 172 (1953), p. 155, which was not opened, so no month is recorded here. A personal local-history page (rootsweb, Etna history part 2) also says 1953. The 1926 AISI directory still lists all three stacks as working plant of Carnegie Steel."
+    },
+    "fate": {
+      "status": "unresolved",
+      "value": null,
+      "sources": [],
+      "checked": [
+        "https://web.archive.org/web/20210723030959/http://www.industrialarchaeology.net/othersiapubs/isabella/IsabellaFurnace.pdf",
+        "https://web.archive.org/web/20241210140825/https://freepages.rootsweb.com/~njm1/genealogy/etna2.htm",
+        "https://etnaborough.org/index.php/about-etna/history",
+        "https://www.riversofsteel.com/_uploads/files/alle-final-report.pdf",
+        "https://www.historicpittsburgh.org/islandora/object/pitt:85.4.99",
+        "https://en.wikipedia.org/wiki/Isabella_Furnace_(Carnegie_Steel)"
+      ],
+      "note": "No source opened ties the furnace site to a named present-day use. A 1974 Society for Industrial Archeology paper places the furnaces at Etna on the north bank of the Allegheny, just west of the former 62nd Street (Robert Fleming) Bridge. A personal local-history page (rootsweb) says the furnaces stood abandoned for over ten years after 1953 and were torn down to make way for the Etna By-Pass; that is one unsourced account and does not say what occupies the ground now. The Etna borough history page and the Rivers of Steel Allegheny River survey mention the furnaces but not the site today. The live Historic Pittsburgh record would not load (bot check)."
+    },
+    "today_name": {
+      "status": "unresolved",
+      "value": null,
+      "sources": [],
+      "checked": [
+        "https://web.archive.org/web/20210723030959/http://www.industrialarchaeology.net/othersiapubs/isabella/IsabellaFurnace.pdf",
+        "https://web.archive.org/web/20241210140825/https://freepages.rootsweb.com/~njm1/genealogy/etna2.htm",
+        "https://etnaborough.org/index.php/about-etna/history",
+        "https://www.riversofsteel.com/_uploads/files/alle-final-report.pdf",
+        "https://www.historicpittsburgh.org/islandora/object/pitt:85.4.99",
+        "https://en.wikipedia.org/wiki/Isabella_Furnace_(Carnegie_Steel)"
+      ],
+      "note": "No source opened ties the furnace site to a named present-day use. A 1974 Society for Industrial Archeology paper places the furnaces at Etna on the north bank of the Allegheny, just west of the former 62nd Street (Robert Fleming) Bridge. A personal local-history page (rootsweb) says the furnaces stood abandoned for over ten years after 1953 and were torn down to make way for the Etna By-Pass; that is one unsourced account and does not say what occupies the ground now. The Etna borough history page and the Rivers of Steel Allegheny River survey mention the furnaces but not the site today. The live Historic Pittsburgh record would not load (bot check)."
+    },
+    "today_summary": {
+      "status": "unresolved",
+      "value": null,
+      "sources": [],
+      "checked": [
+        "https://web.archive.org/web/20210723030959/http://www.industrialarchaeology.net/othersiapubs/isabella/IsabellaFurnace.pdf",
+        "https://web.archive.org/web/20241210140825/https://freepages.rootsweb.com/~njm1/genealogy/etna2.htm",
+        "https://etnaborough.org/index.php/about-etna/history",
+        "https://www.riversofsteel.com/_uploads/files/alle-final-report.pdf",
+        "https://www.historicpittsburgh.org/islandora/object/pitt:85.4.99",
+        "https://en.wikipedia.org/wiki/Isabella_Furnace_(Carnegie_Steel)"
+      ],
+      "note": "No source opened ties the furnace site to a named present-day use. A 1974 Society for Industrial Archeology paper places the furnaces at Etna on the north bank of the Allegheny, just west of the former 62nd Street (Robert Fleming) Bridge. A personal local-history page (rootsweb) says the furnaces stood abandoned for over ten years after 1953 and were torn down to make way for the Etna By-Pass; that is one unsourced account and does not say what occupies the ground now. The Etna borough history page and the Rivers of Steel Allegheny River survey mention the furnaces but not the site today. The live Historic Pittsburgh record would not load (bot check)."
+    }
+  }
+}
