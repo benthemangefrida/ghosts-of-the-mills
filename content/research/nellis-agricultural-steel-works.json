@@ -1,0 +1,51 @@
+{
+  "id": "nellis-agricultural-steel-works",
+  "audited": "2026-12-13",
+  "fields": {
+    "closed": {
+      "status": "unresolved",
+      "value": null,
+      "sources": [],
+      "checked": [
+        "https://archive.org/details/directoryironan00instgoog",
+        "https://archive.org/details/directoryironan05instgoog",
+        "https://archive.org/details/directoryironan06instgoog",
+        "https://archive.org/details/directorytoiron01assogoog"
+      ],
+      "note": "AISA/AISI Directory of Iron and Steel Works 1882: 'Nellis's Agricultural Works, Nellis, McIntire & Co., Pittsburgh. Built in 1870'. 1890 edition (corrected to November 1889, p. 209): 'Nellis's Agricultural Works, Pittsburgh. 20 pots. Idle.' 1892 edition, abandoned steel works (p. 191): 'Built in 1870; product, crucible steel for springs; abandoned.' No year of abandonment is printed; it fell between late 1889 and February 1892."
+    },
+    "fate": {
+      "status": "unresolved",
+      "value": null,
+      "sources": [],
+      "checked": [
+        "https://archive.org/details/directorytoiron01assogoog",
+        "https://archive.org/details/alleghenycountys00thur",
+        "https://www.sia-web.org/wordpress/wp-content/uploads/2025/02/SIAPittsburghGuideBook1993.pdf"
+      ],
+      "note": "None of the directory editions read gives a street or ward for the works, and Thurston (1888) does not mention it. No source read ties its site to a present-day occupant or use."
+    },
+    "today_name": {
+      "status": "unresolved",
+      "value": null,
+      "sources": [],
+      "checked": [
+        "https://archive.org/details/directorytoiron01assogoog",
+        "https://archive.org/details/alleghenycountys00thur",
+        "https://www.sia-web.org/wordpress/wp-content/uploads/2025/02/SIAPittsburghGuideBook1993.pdf"
+      ],
+      "note": "None of the directory editions read gives a street or ward for the works, and Thurston (1888) does not mention it. No source read ties its site to a present-day occupant or use."
+    },
+    "today_summary": {
+      "status": "unresolved",
+      "value": null,
+      "sources": [],
+      "checked": [
+        "https://archive.org/details/directorytoiron01assogoog",
+        "https://archive.org/details/alleghenycountys00thur",
+        "https://www.sia-web.org/wordpress/wp-content/uploads/2025/02/SIAPittsburghGuideBook1993.pdf"
+      ],
+      "note": "None of the directory editions read gives a street or ward for the works, and Thurston (1888) does not mention it. No source read ties its site to a present-day occupant or use."
+    }
+  }
+}

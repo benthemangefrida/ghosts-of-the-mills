@@ -1,0 +1,49 @@
+{
+  "id": "vesuvius-rolling-mills",
+  "audited": "2026-12-13",
+  "fields": {
+    "closed": {
+      "status": "unresolved",
+      "value": null,
+      "sources": [],
+      "checked": [
+        "https://archive.org/details/ironworksofunite00ameriala",
+        "https://archive.org/details/directoryironan00instgoog",
+        "https://archive.org/details/directoryofirons1910unse",
+        "https://archive.org/details/directoryofirons2019unse",
+        "https://archive.org/details/alleghenycountys00thur"
+      ],
+      "note": "The end is bracketed but the last year of operation is not printed. AISA/AISI Directory of Iron and Steel Works 1926 (p. 246): 'Moorhead, Brother & Co., Sharpsburg, Pa. Buildings and equipment, but not the site, of the plant at Sharpsburg known as Vesuvius Iron and Nail Works were sold Feb. 15, 1924. Plant dismantled.' The 1910 supplement still lists the works as active at Sharpsburg. So the works stopped between 1910 and February 1924; the sale and dismantling are dated, the closure is not. Identity: 1876 edition (p. 92) 'Vesuvius Iron Works, Lewis, Dalzell & Co., Pittsburgh. Built in 1846'; 1882 edition (p. 122) has the same works (built 1846, 'Works at Sharpsburgh') under Moorhead, Brother & Co.; Thurston 1888 (p. 146) records the passage from Lewis, Dalzell & Co. to Moorhead."
+    },
+    "fate": {
+      "status": "unresolved",
+      "value": null,
+      "sources": [],
+      "checked": [
+        "https://archive.org/details/directoryofirons2019unse",
+        "https://archive.org/details/alleghenycountys00thur"
+      ],
+      "note": "No source read ties the Sharpsburg works site to a present-day occupant or use. The 1926 directory says the buildings and equipment, 'but not the site', were sold in 1924 and the plant dismantled; one web search on the works returned nothing usable."
+    },
+    "today_name": {
+      "status": "unresolved",
+      "value": null,
+      "sources": [],
+      "checked": [
+        "https://archive.org/details/directoryofirons2019unse",
+        "https://archive.org/details/alleghenycountys00thur"
+      ],
+      "note": "No source read ties the Sharpsburg works site to a present-day occupant or use. The 1926 directory says the buildings and equipment, 'but not the site', were sold in 1924 and the plant dismantled; one web search on the works returned nothing usable."
+    },
+    "today_summary": {
+      "status": "unresolved",
+      "value": null,
+      "sources": [],
+      "checked": [
+        "https://archive.org/details/directoryofirons2019unse",
+        "https://archive.org/details/alleghenycountys00thur"
+      ],
+      "note": "No source read ties the Sharpsburg works site to a present-day occupant or use. The 1926 directory says the buildings and equipment, 'but not the site', were sold in 1924 and the plant dismantled; one web search on the works returned nothing usable."
+    }
+  }
+}

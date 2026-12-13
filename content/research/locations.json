@@ -16,7 +16,12 @@
       },
       "sources": [
         "https://mps.lib.harvard.edu/assets/images/drs:11138734/full/1400,/0/default.jpg"
-      ]
+      ],
+      "address_lead": {
+        "statement": "Etna, north bank of the Allegheny, just west of the 62nd Street Bridge",
+        "url": "https://web.archive.org/web/20210723030959/http://www.industrialarchaeology.net/othersiapubs/isabella/IsabellaFurnace.pdf",
+        "checked_on_modern_map": false
+      }
     },
     {
       "id": "lucy-furnace",
@@ -32,7 +37,12 @@
       },
       "sources": [
         "https://mps.lib.harvard.edu/assets/images/drs:11138734/full/1400,/0/default.jpg"
-      ]
+      ],
+      "address_lead": {
+        "statement": "Fifty-first st., on the Allegheny Valley Railway",
+        "url": "https://archive.org/download/directoryofirons1619unse/directoryofirons1619unse_djvu.txt",
+        "checked_on_modern_map": false
+      }
     },
     {
       "id": "union-iron-mills",
@@ -48,7 +58,12 @@
       },
       "sources": [
         "https://mps.lib.harvard.edu/assets/images/drs:11138734/full/1400,/0/default.jpg"
-      ]
+      ],
+      "address_lead": {
+        "statement": "Office and mills, Thirty-third st.",
+        "url": "https://archive.org/download/directoryironan00instgoog/directoryironan00instgoog_djvu.txt",
+        "checked_on_modern_map": false
+      }
     },
     {
       "id": "black-diamond-steel-works",
@@ -64,7 +79,12 @@
       },
       "sources": [
         "https://mps.lib.harvard.edu/assets/images/drs:11138734/full/1400,/0/default.jpg"
-      ]
+      ],
+      "address_lead": {
+        "statement": "30th Street and the Allegheny River",
+        "url": "https://web.archive.org/web/20150614172434/http://journals.psu.edu/wph/article/viewFile/1412/1260",
+        "checked_on_modern_map": false
+      }
     },
     {
       "id": "juniata-rolling-mills",
@@ -80,7 +100,12 @@
       },
       "sources": [
         "https://mps.lib.harvard.edu/assets/images/drs:11138734/full/1400,/0/default.jpg"
-      ]
+      ],
+      "address_lead": {
+        "statement": "Works, Fifteenth and Etna sts.",
+        "url": "https://archive.org/download/directoryofirons1418unse/directoryofirons1418unse_djvu.txt",
+        "checked_on_modern_map": false
+      }
     },
     {
       "id": "sable-rolling-mills",
@@ -96,7 +121,12 @@
       },
       "sources": [
         "https://mps.lib.harvard.edu/assets/images/drs:11138734/full/1400,/0/default.jpg"
-      ]
+      ],
+      "address_lead": {
+        "statement": "Works, Thirteenth and Etna sts.",
+        "url": "https://archive.org/download/directoryofirons1619unse/directoryofirons1619unse_djvu.txt",
+        "checked_on_modern_map": false
+      }
     },
     {
       "id": "sligo-rolling-mills",
@@ -112,7 +142,12 @@
       },
       "sources": [
         "https://mps.lib.harvard.edu/assets/images/drs:11138734/full/1400,/0/default.jpg"
-      ]
+      ],
+      "address_lead": {
+        "statement": "Works on the South Side, below the Monongahela bridge",
+        "url": "https://archive.org/download/directoryofirons1418unse/directoryofirons1418unse_djvu.txt",
+        "checked_on_modern_map": false
+      }
     },
     {
       "id": "clinton-furnace",
@@ -128,7 +163,12 @@
       },
       "sources": [
         "https://mps.lib.harvard.edu/assets/images/drs:11138734/full/1400,/0/default.jpg"
-      ]
+      ],
+      "address_lead": {
+        "statement": "West Carson street; marker at Bessemer Court, Station Square, says 'near here'",
+        "url": "https://explorepahistory.com/hmarker.php?markerId=1-A-2B8",
+        "checked_on_modern_map": false
+      }
     },
     {
       "id": "monongahela-rolling-mills",
@@ -144,7 +184,12 @@
       },
       "sources": [
         "https://mps.lib.harvard.edu/assets/images/drs:11138734/full/1400,/0/default.jpg"
-      ]
+      ],
+      "address_lead": {
+        "statement": "Upper mills on Tenth and Fifteenth sts., South Side (Tenth by word order)",
+        "url": "https://archive.org/download/directoryironan00instgoog/directoryironan00instgoog_djvu.txt",
+        "checked_on_modern_map": false
+      }
     },
     {
       "id": "birmingham-rolling-mills",
@@ -160,7 +205,12 @@
       },
       "sources": [
         "https://mps.lib.harvard.edu/assets/images/drs:11138734/full/1400,/0/default.jpg"
-      ]
+      ],
+      "address_lead": {
+        "statement": "Upper mills on Tenth and Fifteenth sts., South Side (Fifteenth by word order)",
+        "url": "https://archive.org/download/directoryironan00instgoog/directoryironan00instgoog_djvu.txt",
+        "checked_on_modern_map": false
+      }
     },
     {
       "id": "american-iron-works",
@@ -192,7 +242,12 @@
       },
       "sources": [
         "https://mps.lib.harvard.edu/assets/images/drs:11138734/full/1400,/0/default.jpg"
-      ]
+      ],
+      "address_lead": {
+        "statement": "Associated Soho mill: Second ave., near Brady st.",
+        "url": "https://archive.org/download/directoryofirons1418unse/directoryofirons1418unse_djvu.txt",
+        "checked_on_modern_map": false
+      }
     },
     {
       "id": "eliza-furnaces",
@@ -208,7 +263,12 @@
       },
       "sources": [
         "https://mps.lib.harvard.edu/assets/images/drs:11138734/full/1400,/0/default.jpg"
-      ]
+      ],
+      "address_lead": {
+        "statement": "North bank of the Monongahela at the Hot Metal Bridge, Second Avenue",
+        "url": "https://www.post-gazette.com/business/businessnews/2004/06/22/A-sad-day-for-steel-workers/stories/200406220107",
+        "checked_on_modern_map": false
+      }
     },
     {
       "id": "glenwood-steel-works",
@@ -225,7 +285,12 @@
       },
       "sources": [
         "https://mps.lib.harvard.edu/assets/images/drs:11138734/full/1400,/0/default.jpg"
-      ]
+      ],
+      "address_lead": {
+        "statement": "Works at Glenwood Station, on B. & O. R. R.",
+        "url": "https://archive.org/download/directoryironan00instgoog/directoryironan00instgoog_djvu.txt",
+        "checked_on_modern_map": false
+      }
     },
     {
       "id": "pitt-steel-works",

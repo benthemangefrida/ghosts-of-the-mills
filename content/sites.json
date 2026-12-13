@@ -15,7 +15,7 @@
     ],
     "location_confidence": "approximate",
     "opened": 1872,
-    "closed": null,
+    "closed": 1953,
     "fate": null,
     "today_name": null,
     "today_summary": null,
@@ -24,7 +24,8 @@
     "sources": [
       "https://hgl.harvard.edu/catalog/harvard-g3824-p6h1-1879-m3",
       "https://archive.org/details/sim_chiltons-iron-age_1879-05-08_23_19",
-      "https://curiosity.lib.harvard.edu/scanned-maps/catalog/44-990099657810203941"
+      "https://curiosity.lib.harvard.edu/scanned-maps/catalog/44-990099657810203941",
+      "https://web.archive.org/web/20260206033648/https://historicpittsburgh.org/islandora/object/pitt:20230526-hpicasc-0022"
     ],
     "journey": {
       "chapter": 1,
@@ -50,16 +51,17 @@
     ],
     "location_confidence": "approximate",
     "opened": 1872,
-    "closed": null,
-    "fate": null,
-    "today_name": null,
-    "today_summary": null,
+    "closed": 1930,
+    "fate": "redeveloped",
+    "today_name": "Sears Roebuck warehouse, Lawrenceville",
+    "today_summary": "A Sears Roebuck warehouse built in the 1940s occupies the furnace site, according to the 2018 Lawrenceville Historic District nomination.",
     "story": null,
     "photos": [],
     "sources": [
       "https://hgl.harvard.edu/catalog/harvard-g3824-p6h1-1879-m3",
       "https://archive.org/details/sim_chiltons-iron-age_1879-05-08_23_19",
-      "https://curiosity.lib.harvard.edu/scanned-maps/catalog/44-990099657810203941"
+      "https://curiosity.lib.harvard.edu/scanned-maps/catalog/44-990099657810203941",
+      "https://npgallery.nps.gov/GetAsset/0d299656-9d7a-4b68-851c-d66b85e3ea8e"
     ],
     "journey": null,
     "camera": null
@@ -134,7 +136,7 @@
     ],
     "location_confidence": "approximate",
     "opened": 1859,
-    "closed": null,
+    "closed": 1927,
     "fate": null,
     "today_name": null,
     "today_summary": null,
@@ -143,7 +145,8 @@
     "sources": [
       "https://hgl.harvard.edu/catalog/harvard-g3824-p6h1-1879-m3",
       "https://archive.org/details/sim_chiltons-iron-age_1879-05-08_23_19",
-      "https://curiosity.lib.harvard.edu/scanned-maps/catalog/44-990099657810203941"
+      "https://curiosity.lib.harvard.edu/scanned-maps/catalog/44-990099657810203941",
+      "https://explorepahistory.com/hmarker.php?markerId=1-A-2B8"
     ],
     "journey": null,
     "camera": null
@@ -191,15 +194,17 @@
     "location_confidence": "approximate",
     "opened": 1861,
     "closed": null,
-    "fate": null,
-    "today_name": null,
-    "today_summary": null,
+    "fate": "redeveloped",
+    "today_name": "Pittsburgh Technology Center",
+    "today_summary": "The Pittsburgh Technology Center, an office and research park on Technology Drive, stands where the Eliza Furnaces stood beside the Monongahela.",
     "story": null,
     "photos": [],
     "sources": [
       "https://hgl.harvard.edu/catalog/harvard-g3824-p6h1-1879-m3",
       "https://archive.org/details/sim_chiltons-iron-age_1879-05-08_23_19",
-      "https://curiosity.lib.harvard.edu/scanned-maps/catalog/44-990099657810203941"
+      "https://curiosity.lib.harvard.edu/scanned-maps/catalog/44-990099657810203941",
+      "https://sah-archipedia.org/node/17019",
+      "https://artsandculture.google.com/story/DAXhhtiCJN4ZCA"
     ],
     "journey": null,
     "camera": null
@@ -330,7 +335,7 @@
     ],
     "location_confidence": "approximate",
     "opened": 1869,
-    "closed": null,
+    "closed": 1925,
     "fate": null,
     "today_name": null,
     "today_summary": null,
@@ -339,7 +344,10 @@
     "sources": [
       "https://hgl.harvard.edu/catalog/harvard-g3824-p6h1-1879-m3",
       "https://archive.org/details/sim_chiltons-iron-age_1879-05-08_23_19",
-      "https://curiosity.lib.harvard.edu/scanned-maps/catalog/44-990099657810203941"
+      "https://curiosity.lib.harvard.edu/scanned-maps/catalog/44-990099657810203941",
+      "https://archive.org/details/directoryofirons2019unse",
+      "https://archive.org/details/directoryofirons1619unse",
+      "https://archive.org/details/directoryofirons1418unse"
     ],
     "journey": null,
     "camera": null
@@ -481,14 +489,15 @@
     "opened": 1845,
     "closed": null,
     "fate": null,
-    "today_name": null,
-    "today_summary": null,
+    "today_name": "Veterans Bridge southern abutment, Strip District",
+    "today_summary": "A local-history account places the former Sable Iron Works site beneath the southern abutment of the Veterans Bridge in the Strip District.",
     "story": null,
     "photos": [],
     "sources": [
       "https://hgl.harvard.edu/catalog/harvard-g3824-p6h1-1879-m3",
       "https://archive.org/details/sim_chiltons-iron-age_1879-05-08_23_19",
-      "https://curiosity.lib.harvard.edu/scanned-maps/catalog/44-990099657810203941"
+      "https://curiosity.lib.harvard.edu/scanned-maps/catalog/44-990099657810203941",
+      "https://albrightpgh.com/2016/01/22/then-christopher-zugs-house-now-giant-eagle-market-district/"
     ],
     "journey": null,
     "camera": null
@@ -675,7 +684,7 @@
     ],
     "location_confidence": "approximate",
     "opened": 1833,
-    "closed": null,
+    "closed": 1925,
     "fate": null,
     "today_name": null,
     "today_summary": null,
@@ -684,7 +693,10 @@
     "sources": [
       "https://hgl.harvard.edu/catalog/harvard-g3824-p6h1-1879-m3",
       "https://archive.org/details/sim_chiltons-iron-age_1879-05-08_23_19",
-      "https://curiosity.lib.harvard.edu/scanned-maps/catalog/44-990099657810203941"
+      "https://curiosity.lib.harvard.edu/scanned-maps/catalog/44-990099657810203941",
+      "https://archive.org/details/directoryofirons2019unse",
+      "https://archive.org/details/directoryofirons1619unse",
+      "https://archive.org/details/directoryofirons1418unse"
     ],
     "journey": null,
     "camera": null
@@ -815,7 +827,7 @@
     ],
     "location_confidence": "approximate",
     "opened": 1828,
-    "closed": null,
+    "closed": 1898,
     "fate": null,
     "today_name": null,
     "today_summary": null,
@@ -824,7 +836,8 @@
     "sources": [
       "https://hgl.harvard.edu/catalog/harvard-g3824-p6h1-1879-m3",
       "https://archive.org/details/sim_chiltons-iron-age_1879-05-08_23_19",
-      "https://curiosity.lib.harvard.edu/scanned-maps/catalog/44-990099657810203941"
+      "https://curiosity.lib.harvard.edu/scanned-maps/catalog/44-990099657810203941",
+      "https://archive.org/download/directoryofirons1418unse/directoryofirons1418unse_djvu.txt"
     ],
     "journey": null,
     "camera": null
@@ -1136,16 +1149,19 @@
     ],
     "location_confidence": "uncertain",
     "opened": 1879,
-    "closed": null,
-    "fate": null,
-    "today_name": null,
-    "today_summary": null,
+    "closed": 1987,
+    "fate": "redeveloped",
+    "today_name": "RIDC Industrial Center of McKeesport",
+    "today_summary": "RIDC's Industrial Center of McKeesport, an industrial park of renovated mill buildings and newer facilities, occupies the former U.S. Steel National Works.",
     "story": null,
     "photos": [],
     "sources": [
       "https://hgl.harvard.edu/catalog/harvard-g3824-p6h1-1879-m3",
       "https://archive.org/details/sim_chiltons-iron-age_1879-05-08_23_19",
-      "https://curiosity.lib.harvard.edu/scanned-maps/catalog/44-990099657810203941"
+      "https://curiosity.lib.harvard.edu/scanned-maps/catalog/44-990099657810203941",
+      "https://publicsource.org/the-history-and-possible-futures-of-an-american-steel-town/",
+      "https://ridc.org/community-history/industrial-center-of-mckeesport-community-and-history/",
+      "https://www.cmu.edu/steinbrenner/brownfields/case-studies/pdf/mckeesport.pdf"
     ],
     "journey": null,
     "camera": null

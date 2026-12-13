@@ -1,0 +1,55 @@
+{
+  "id": "superior-furnaces",
+  "audited": "2026-12-13",
+  "fields": {
+    "closed": {
+      "status": "unresolved",
+      "value": null,
+      "sources": [],
+      "checked": [
+        "https://archive.org/details/ironworksofunite00ameriala",
+        "https://archive.org/details/directoryironan00instgoog",
+        "https://archive.org/details/directoryironan05instgoog",
+        "https://archive.org/details/directoryironan03instgoog",
+        "https://archive.org/details/directorytoiron01assogoog"
+      ],
+      "note": "Two dates, neither a clear final blow-out. AISA/AISI Directory of Iron and Steel Works 1876 (p. 25): 'Superior Furnaces, Harbaugh, Mathias & Owens, Wood's Run ... built in 1862-3 ... Out of blast in 1875.' 1892 edition, abandoned furnaces list (p. 73): 'Two stacks, built in 1862-3; torn down in 1882. Site now occupied by Edith Furnace.' Whether the stacks ran again between 1875 and 1882 was not established, so the last year of operation is open; 1882 is the demolition year."
+    },
+    "fate": {
+      "status": "unresolved",
+      "value": null,
+      "sources": [],
+      "checked": [
+        "https://archive.org/details/directorytoiron01assogoog",
+        "https://archive.org/details/directoryofirons1619unse",
+        "https://archive.org/details/directoryofirons2019unse",
+        "https://www.sia-web.org/wordpress/wp-content/uploads/2025/02/SIAPittsburghGuideBook1993.pdf"
+      ],
+      "note": "The site was reused for Edith Furnace: AISA/AISI Directory of Iron and Steel Works 1892 says 'Site now occupied by Edith Furnace'; the 1904 edition (p. 41) says the 1882 Edith stack was 'abandoned in 1898' and a new stack built that year; the 1926 edition still lists 'Edith Furnace, North Side, Pittsburgh' leased to Carnegie Steel. Nothing read says when Edith Furnace went or what stands there now."
+    },
+    "today_name": {
+      "status": "unresolved",
+      "value": null,
+      "sources": [],
+      "checked": [
+        "https://archive.org/details/directorytoiron01assogoog",
+        "https://archive.org/details/directoryofirons1619unse",
+        "https://archive.org/details/directoryofirons2019unse",
+        "https://www.sia-web.org/wordpress/wp-content/uploads/2025/02/SIAPittsburghGuideBook1993.pdf"
+      ],
+      "note": "The site was reused for Edith Furnace: AISA/AISI Directory of Iron and Steel Works 1892 says 'Site now occupied by Edith Furnace'; the 1904 edition (p. 41) says the 1882 Edith stack was 'abandoned in 1898' and a new stack built that year; the 1926 edition still lists 'Edith Furnace, North Side, Pittsburgh' leased to Carnegie Steel. Nothing read says when Edith Furnace went or what stands there now."
+    },
+    "today_summary": {
+      "status": "unresolved",
+      "value": null,
+      "sources": [],
+      "checked": [
+        "https://archive.org/details/directorytoiron01assogoog",
+        "https://archive.org/details/directoryofirons1619unse",
+        "https://archive.org/details/directoryofirons2019unse",
+        "https://www.sia-web.org/wordpress/wp-content/uploads/2025/02/SIAPittsburghGuideBook1993.pdf"
+      ],
+      "note": "The site was reused for Edith Furnace: AISA/AISI Directory of Iron and Steel Works 1892 says 'Site now occupied by Edith Furnace'; the 1904 edition (p. 41) says the 1882 Edith stack was 'abandoned in 1898' and a new stack built that year; the 1926 edition still lists 'Edith Furnace, North Side, Pittsburgh' leased to Carnegie Steel. Nothing read says when Edith Furnace went or what stands there now."
+    }
+  }
+}

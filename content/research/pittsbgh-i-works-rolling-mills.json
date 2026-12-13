@@ -1,0 +1,68 @@
+{
+  "id": "pittsbgh-i-works-rolling-mills",
+  "audited": "2026-12-13",
+  "fields": {
+    "closed": {
+      "status": "supported",
+      "value": 1925,
+      "sources": [
+        {
+          "url": "https://archive.org/details/directoryofirons2019unse",
+          "locator": "p. 95, Carnegie Steel Company entry, works list",
+          "quote": "Painter Mills, West Carson St., Pittsburgh, Pa. were abandoned in 1925, to be dismantled.",
+          "published": "1926",
+          "accessed": "2026-12-13"
+        },
+        {
+          "url": "https://archive.org/details/directoryofirons1619unse",
+          "locator": "p. 14, Carnegie Steel Company (of New Jersey), Painter Mill",
+          "quote": "Painter Mill, South Side, Pittsburgh, Pa. Built in 1834",
+          "published": "1904",
+          "accessed": "2026-12-13"
+        },
+        {
+          "url": "https://archive.org/details/directoryofirons1418unse",
+          "locator": "p. 124, Pennsylvania rolling mills, Allegheny County",
+          "quote": "Pittsburgh Iron and Steel Works, J. Painter and Sons Company, Pittsburgh. Works on the South Side. Built in 1834",
+          "published": "1898",
+          "accessed": "2026-12-13"
+        }
+      ],
+      "checked": [],
+      "note": "J. Painter & Sons' Pittsburgh Iron Works became the Painter Mill: same site, building year and hoop products in the 1898 and 1904 editions; the 1904 entry adds '(Formerly operated by the American Steel Hoop Company.)', then Carnegie Steel. The 1926 edition prints the abandonment year. The building year varies by source: 1833 on the sheet and in the 1876-1884 directories, 1834 from 1898, 1836 in Thurston 1888 (p. 144)."
+    },
+    "fate": {
+      "status": "unresolved",
+      "value": null,
+      "sources": [],
+      "checked": [
+        "https://archive.org/details/directoryofirons2019unse",
+        "https://archive.org/details/directoryofirons1619unse",
+        "https://archive.org/details/alleghenycountys00thur"
+      ],
+      "note": "No source read ties the West Carson Street works site to a present-day occupant or use. The 1926 directory says only that the mills were abandoned in 1925 'to be dismantled'; one web search returned a 1919 photograph record of Painter Mills on West Carson Street and nothing on the site today."
+    },
+    "today_name": {
+      "status": "unresolved",
+      "value": null,
+      "sources": [],
+      "checked": [
+        "https://archive.org/details/directoryofirons2019unse",
+        "https://archive.org/details/directoryofirons1619unse",
+        "https://archive.org/details/alleghenycountys00thur"
+      ],
+      "note": "No source read ties the West Carson Street works site to a present-day occupant or use. The 1926 directory says only that the mills were abandoned in 1925 'to be dismantled'; one web search returned a 1919 photograph record of Painter Mills on West Carson Street and nothing on the site today."
+    },
+    "today_summary": {
+      "status": "unresolved",
+      "value": null,
+      "sources": [],
+      "checked": [
+        "https://archive.org/details/directoryofirons2019unse",
+        "https://archive.org/details/directoryofirons1619unse",
+        "https://archive.org/details/alleghenycountys00thur"
+      ],
+      "note": "No source read ties the West Carson Street works site to a present-day occupant or use. The 1926 directory says only that the mills were abandoned in 1925 'to be dismantled'; one web search returned a 1919 photograph record of Painter Mills on West Carson Street and nothing on the site today."
+    }
+  }
+}

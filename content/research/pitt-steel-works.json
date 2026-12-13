@@ -1,0 +1,53 @@
+{
+  "id": "pitt-steel-works",
+  "audited": "2026-12-13",
+  "fields": {
+    "closed": {
+      "status": "unresolved",
+      "value": null,
+      "sources": [],
+      "checked": [
+        "https://archive.org/details/ironworksofunite00ameriala",
+        "https://archive.org/details/directoryironan00instgoog",
+        "https://archive.org/details/directoryironan05instgoog",
+        "https://archive.org/details/directoryironan04instgoog",
+        "https://archive.org/details/directoryofirons1418unse",
+        "https://archive.org/details/directoryofirons1619unse"
+      ],
+      "note": "The directories put this works at McKeesport, not in Pittsburgh. AISA/AISI Directory of Iron and Steel Works 1876 (p. 125): 'Pitt Steel Works, C. E. Jones & Co., Pittsburgh. Works at McKeesport, Allegheny county. Established in 1875'. 1882: 'Crown Steel Works ... Works in McKeesport borough. Established in 1875 by Jones, Ingold & Co. ... Formerly called Pitt Steel Works.' 1886: Sterling Steel Company, works at Demmler, 'Formerly called Pitt Steel Works, and then Crown Steel Works'; 1898 and 1904: Firth-Sterling Steel Company, works at Demmler, 'Established in 1875'. The sheet's owner is Isaac Jones, which the directories do not name, so the match needs confirming before any closing year is used; none was found."
+    },
+    "fate": {
+      "status": "unresolved",
+      "value": null,
+      "sources": [],
+      "checked": [
+        "https://archive.org/details/ironworksofunite00ameriala",
+        "https://archive.org/details/directoryironan00instgoog",
+        "https://archive.org/details/directoryofirons1619unse"
+      ],
+      "note": "The directories place the Pitt Steel Works at McKeesport (later Demmler), which conflicts with a Pittsburgh map position; until the record's identity and site are confirmed no present-day occupant can be stated, and none was sourced."
+    },
+    "today_name": {
+      "status": "unresolved",
+      "value": null,
+      "sources": [],
+      "checked": [
+        "https://archive.org/details/ironworksofunite00ameriala",
+        "https://archive.org/details/directoryironan00instgoog",
+        "https://archive.org/details/directoryofirons1619unse"
+      ],
+      "note": "The directories place the Pitt Steel Works at McKeesport (later Demmler), which conflicts with a Pittsburgh map position; until the record's identity and site are confirmed no present-day occupant can be stated, and none was sourced."
+    },
+    "today_summary": {
+      "status": "unresolved",
+      "value": null,
+      "sources": [],
+      "checked": [
+        "https://archive.org/details/ironworksofunite00ameriala",
+        "https://archive.org/details/directoryironan00instgoog",
+        "https://archive.org/details/directoryofirons1619unse"
+      ],
+      "note": "The directories place the Pitt Steel Works at McKeesport (later Demmler), which conflicts with a Pittsburgh map position; until the record's identity and site are confirmed no present-day occupant can be stated, and none was sourced."
+    }
+  }
+}

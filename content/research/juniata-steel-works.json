@@ -1,0 +1,55 @@
+{
+  "id": "juniata-steel-works",
+  "audited": "2026-12-13",
+  "fields": {
+    "closed": {
+      "status": "unresolved",
+      "value": null,
+      "sources": [],
+      "checked": [
+        "https://archive.org/details/directoryironan00instgoog",
+        "https://archive.org/details/directoryofirons1619unse",
+        "https://archive.org/details/directoryofirons1910unse",
+        "https://archive.org/details/directoryofirons2019unse",
+        "https://archive.org/details/alleghenycountys00thur"
+      ],
+      "note": "The sheet's 1879 date is the steel department of Shoenberger's Juniata works: AISA/AISI Directory of Iron and Steel Works 1904 (p. 45): 'Shoenberger Works, Fifteenth st. and Penn ave., Pittsburgh, Pa. Established in 1824 ... Open-hearth steel department added in 1879'. 1926 edition, American Steel & Wire Co. (p. A 30): 'Shoenberger Works, Pittsburgh, Pa.: dismantled July 1, 1925.' That is a dismantling date; the last year steel or iron was made was not found, so the closing year stays open (1925 at the latest)."
+    },
+    "fate": {
+      "status": "unresolved",
+      "value": null,
+      "sources": [],
+      "checked": [
+        "https://npgallery.nps.gov/GetAsset/e19ba24d-6b24-4b6b-a296-baafd27b7486",
+        "https://archive.org/details/directoryofirons2019unse",
+        "https://www.sia-web.org/wordpress/wp-content/uploads/2025/02/SIAPittsburghGuideBook1993.pdf",
+        "https://npgallery.nps.gov/NRHP/GetAsset/NRHP/64500532_text"
+      ],
+      "note": "No source read ties the Fifteenth Street works site to a present-day occupant or use. The Strip Historic District nomination says the riverside mills 'were replaced with railroad tracks and later industrial buildings; these too are now gone' but does not name this works or its present occupant."
+    },
+    "today_name": {
+      "status": "unresolved",
+      "value": null,
+      "sources": [],
+      "checked": [
+        "https://npgallery.nps.gov/GetAsset/e19ba24d-6b24-4b6b-a296-baafd27b7486",
+        "https://archive.org/details/directoryofirons2019unse",
+        "https://www.sia-web.org/wordpress/wp-content/uploads/2025/02/SIAPittsburghGuideBook1993.pdf",
+        "https://npgallery.nps.gov/NRHP/GetAsset/NRHP/64500532_text"
+      ],
+      "note": "No source read ties the Fifteenth Street works site to a present-day occupant or use. The Strip Historic District nomination says the riverside mills 'were replaced with railroad tracks and later industrial buildings; these too are now gone' but does not name this works or its present occupant."
+    },
+    "today_summary": {
+      "status": "unresolved",
+      "value": null,
+      "sources": [],
+      "checked": [
+        "https://npgallery.nps.gov/GetAsset/e19ba24d-6b24-4b6b-a296-baafd27b7486",
+        "https://archive.org/details/directoryofirons2019unse",
+        "https://www.sia-web.org/wordpress/wp-content/uploads/2025/02/SIAPittsburghGuideBook1993.pdf",
+        "https://npgallery.nps.gov/NRHP/GetAsset/NRHP/64500532_text"
+      ],
+      "note": "No source read ties the Fifteenth Street works site to a present-day occupant or use. The Strip Historic District nomination says the riverside mills 'were replaced with railroad tracks and later industrial buildings; these too are now gone' but does not name this works or its present occupant."
+    }
+  }
+}

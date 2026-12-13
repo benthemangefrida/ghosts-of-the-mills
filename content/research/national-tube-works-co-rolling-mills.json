@@ -1,0 +1,80 @@
+{
+  "id": "national-tube-works-co-rolling-mills",
+  "audited": "2026-12-13",
+  "fields": {
+    "closed": {
+      "status": "supported",
+      "value": 1987,
+      "sources": [
+        {
+          "url": "https://publicsource.org/the-history-and-possible-futures-of-an-american-steel-town/",
+          "locator": "Paragraph beginning 'In October of 1986', in the sentence opening 'When the strike ended in February of 1987'",
+          "quote": "McKeesport’s National Tube Works were told their plant, in operation continuously since the 1870s, would not re-open.",
+          "published": "2021-09-28",
+          "accessed": "2026-12-13"
+        }
+      ],
+      "checked": [],
+      "note": "This is the closure of National Tube's McKeesport works as a whole (by then U.S. Steel's National Works), of which the 1879 rolling mill was a part: the 1882 AISA directory (p. 119) lists 'National Rolling Mill No. 1 ... situated at McKeesport; built in 1879'. No source dates the end of the original puddling and rolling mill separately. RIDC's page says a pipe maker later leased an idle U.S. Steel pipe plant on the site, so some pipe-making later took place on the site."
+    },
+    "fate": {
+      "status": "supported",
+      "value": "redeveloped",
+      "sources": [
+        {
+          "url": "https://ridc.org/community-history/industrial-center-of-mckeesport-community-and-history/",
+          "locator": "Section 'Industrial Center of McKeesport Community and History', paragraph on work since 1990",
+          "quote": "Since then, RIDC has renovated and converted four existing buildings and constructed two new facilities.",
+          "published": "undated web page",
+          "accessed": "2026-12-13"
+        }
+      ],
+      "checked": [],
+      "note": "Redeveloped as an industrial park, so industrial uses continue; 'still_industrial' would also be arguable. An older, undated Carnegie Mellon brownfields case study (https://www.cmu.edu/steinbrenner/brownfields/case-studies/pdf/mckeesport.pdf) labels the 135-acre site 'CURRENT USE: None (Vacant Land)' while also calling it the Industrial Center of McKeesport; the operator's current page is preferred."
+    },
+    "today_name": {
+      "status": "supported",
+      "value": "RIDC Industrial Center of McKeesport",
+      "sources": [
+        {
+          "url": "https://ridc.org/community-history/industrial-center-of-mckeesport-community-and-history/",
+          "locator": "Section 'Industrial Center of McKeesport Community and History', sentence on River Materials (2019)",
+          "quote": "for a new intermodal facility on 18 acres of the former U.S. Steel National Works.",
+          "published": "undated web page",
+          "accessed": "2026-12-13"
+        },
+        {
+          "url": "https://www.cmu.edu/steinbrenner/brownfields/case-studies/pdf/mckeesport.pdf",
+          "locator": "p. 1, title block '(US STEEL NATIONAL TUBE WORKS)' and 'History', first sentence",
+          "quote": "The Industrial Center of McKeesport was originally the site of various metal tube and pipe manufacturing companies.",
+          "published": "undated case study",
+          "accessed": "2026-12-13"
+        }
+      ],
+      "checked": [],
+      "note": ""
+    },
+    "today_summary": {
+      "status": "supported",
+      "value": "RIDC's Industrial Center of McKeesport, an industrial park of renovated mill buildings and newer facilities, occupies the former U.S. Steel National Works.",
+      "sources": [
+        {
+          "url": "https://ridc.org/community-history/industrial-center-of-mckeesport-community-and-history/",
+          "locator": "Section 'Industrial Center of McKeesport Community and History', opening sentence",
+          "quote": "The 133-acre Industrial Center of McKeesport was once home to several metal tube and pipe mill companies like U.S. Steel.",
+          "published": "undated web page",
+          "accessed": "2026-12-13"
+        },
+        {
+          "url": "https://ridc.org/community-history/industrial-center-of-mckeesport-community-and-history/",
+          "locator": "Section 'Industrial Center of McKeesport Community and History', paragraph on work since 1990",
+          "quote": "Since then, RIDC has renovated and converted four existing buildings and constructed two new facilities.",
+          "published": "undated web page",
+          "accessed": "2026-12-13"
+        }
+      ],
+      "checked": [],
+      "note": "The RIDC page was read through a fetch tool that returned these sentences as verbatim quotations; the site blocks direct download."
+    }
+  }
+}

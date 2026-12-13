@@ -1,0 +1,66 @@
+{
+  "id": "sable-rolling-mills",
+  "audited": "2026-12-13",
+  "fields": {
+    "closed": {
+      "status": "unresolved",
+      "value": null,
+      "sources": [],
+      "checked": [
+        "https://archive.org/download/directoryofirons1619unse/directoryofirons1619unse_djvu.txt",
+        "https://archive.org/download/directoryofirons1910unse/directoryofirons1910unse_djvu.txt",
+        "https://archive.org/download/directoryofirons2019unse/directoryofirons2019unse_djvu.txt",
+        "https://web.archive.org/web/20150614172434/http://journals.psu.edu/wph/article/viewFile/1412/1260",
+        "https://web.archive.org/web/20200825141712/https://journals.psu.edu/wph/article/download/2295/2128/",
+        "https://albrightpgh.com/2016/01/22/then-christopher-zugs-house-now-giant-eagle-market-district/",
+        "https://npgallery.nps.gov/GetAsset/e19ba24d-6b24-4b6b-a296-baafd27b7486"
+      ],
+      "note": "No closure year found. Sable Iron Works (Zug & Co., Limited, Thirteenth and Etna Streets) is a working mill in the 1904 directory and, as Zug Iron and Steel Company, in the 1910 supplement. No entry for it was found in the text of the 1926 directory, and Siebert writes of it in the past tense, but an absence from a directory is not a closure year."
+    },
+    "fate": {
+      "status": "unresolved",
+      "value": null,
+      "sources": [],
+      "checked": [
+        "https://archive.org/download/directoryofirons1619unse/directoryofirons1619unse_djvu.txt",
+        "https://archive.org/download/directoryofirons1910unse/directoryofirons1910unse_djvu.txt",
+        "https://archive.org/download/directoryofirons2019unse/directoryofirons2019unse_djvu.txt",
+        "https://web.archive.org/web/20150614172434/http://journals.psu.edu/wph/article/viewFile/1412/1260",
+        "https://web.archive.org/web/20200825141712/https://journals.psu.edu/wph/article/download/2295/2128/",
+        "https://albrightpgh.com/2016/01/22/then-christopher-zugs-house-now-giant-eagle-market-district/",
+        "https://npgallery.nps.gov/GetAsset/e19ba24d-6b24-4b6b-a296-baafd27b7486"
+      ],
+      "note": "One local-history post places the works under the southern abutment of the Veterans Bridge, but Beck describes the mill as running from 13th Street along the river almost to 14th Street, so the abutment need not cover the whole site and the use of the rest was not established."
+    },
+    "today_name": {
+      "status": "supported",
+      "value": "Veterans Bridge southern abutment, Strip District",
+      "sources": [
+        {
+          "url": "https://albrightpgh.com/2016/01/22/then-christopher-zugs-house-now-giant-eagle-market-district/",
+          "locator": "Fourth paragraph of the post \"Then: Christopher Zug's House, Now: Giant Eagle Market District\" (text credited to the East Liberty Valley Historical Society)",
+          "quote": "The mill became known as the Sable Iron Works and was located under what is now the southern abutment of the Veterans Bridge/I-279.",
+          "published": "2016-01-22",
+          "accessed": "2026-12-13"
+        }
+      ],
+      "checked": [],
+      "note": "Single source: a 2016 church-blog post reproducing an East Liberty Valley Historical Society article. It names the works and its 13th and Etna Street address. It calls the road I-279; the Veterans Bridge carries I-579. No institutional source was found to confirm it."
+    },
+    "today_summary": {
+      "status": "supported",
+      "value": "A local-history account places the former Sable Iron Works site beneath the southern abutment of the Veterans Bridge in the Strip District.",
+      "sources": [
+        {
+          "url": "https://albrightpgh.com/2016/01/22/then-christopher-zugs-house-now-giant-eagle-market-district/",
+          "locator": "Fourth paragraph of the post \"Then: Christopher Zug's House, Now: Giant Eagle Market District\" (text credited to the East Liberty Valley Historical Society)",
+          "quote": "The mill became known as the Sable Iron Works and was located under what is now the southern abutment of the Veterans Bridge/I-279.",
+          "published": "2016-01-22",
+          "accessed": "2026-12-13"
+        }
+      ],
+      "checked": [],
+      "note": "Single source: a 2016 church-blog post reproducing an East Liberty Valley Historical Society article. It names the works and its 13th and Etna Street address. It calls the road I-279; the Veterans Bridge carries I-579. No institutional source was found to confirm it."
+    }
+  }
+}

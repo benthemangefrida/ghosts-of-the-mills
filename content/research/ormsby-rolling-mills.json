@@ -1,0 +1,52 @@
+{
+  "id": "ormsby-rolling-mills",
+  "audited": "2026-12-13",
+  "fields": {
+    "closed": {
+      "status": "unresolved",
+      "value": null,
+      "sources": [],
+      "checked": [
+        "https://archive.org/download/directoryironan00instgoog/directoryironan00instgoog_djvu.txt",
+        "https://archive.org/download/directoryofirons1619unse/directoryofirons1619unse_djvu.txt",
+        "https://archive.org/download/directoryofirons1910unse/directoryofirons1910unse_djvu.txt",
+        "https://archive.org/download/directoryofirons2019unse/directoryofirons2019unse_djvu.txt",
+        "https://exhibit.library.pitt.edu/labor_legacy/McKeesportTechChrono.htm"
+      ],
+      "note": "No closure year found. The 1882 AISA directory (p. 119) lists National Tube Works Company's 'National Rolling Mill No. 2 ... situated at Pittsburgh; formerly called Ormsby Iron Works; built in 1863', and its addenda say the company 'has transferred its Pittsburgh mill to the Republic Iron Works Limited'. Republic Iron Works (built 1863; Twenty-fifth st., South Side) runs through the 1904 edition (p. 35-36) and the 1910 supplement still lists 'National Works, Republic Mills' among National Tube's skelp mills in Allegheny County. The 1926 edition (p. 256) says of the 'Republic Dept., 24th St., South Side': 'puddling fur., rolling mill and pipe mills dismantled and works changed to a coupling finishing shop'. Rolling thus ended between 1910 and 1926, but the plant carried on in another use and no source dates either change."
+    },
+    "fate": {
+      "status": "unresolved",
+      "value": null,
+      "sources": [],
+      "checked": [
+        "https://archive.org/download/directoryofirons1619unse/directoryofirons1619unse_djvu.txt",
+        "https://archive.org/download/directoryofirons2019unse/directoryofirons2019unse_djvu.txt",
+        "https://exhibit.library.pitt.edu/labor_legacy/McKeesportTechChrono.htm"
+      ],
+      "note": "AISA directories place the successor Republic Iron Works on Twenty-fifth st., South Side (1892-1904) and '24th St., South Side' (1926). No source opened says what occupies that site now."
+    },
+    "today_name": {
+      "status": "unresolved",
+      "value": null,
+      "sources": [],
+      "checked": [
+        "https://archive.org/download/directoryofirons1619unse/directoryofirons1619unse_djvu.txt",
+        "https://archive.org/download/directoryofirons2019unse/directoryofirons2019unse_djvu.txt",
+        "https://exhibit.library.pitt.edu/labor_legacy/McKeesportTechChrono.htm"
+      ],
+      "note": "AISA directories place the successor Republic Iron Works on Twenty-fifth st., South Side (1892-1904) and '24th St., South Side' (1926). No source opened says what occupies that site now."
+    },
+    "today_summary": {
+      "status": "unresolved",
+      "value": null,
+      "sources": [],
+      "checked": [
+        "https://archive.org/download/directoryofirons1619unse/directoryofirons1619unse_djvu.txt",
+        "https://archive.org/download/directoryofirons2019unse/directoryofirons2019unse_djvu.txt",
+        "https://exhibit.library.pitt.edu/labor_legacy/McKeesportTechChrono.htm"
+      ],
+      "note": "AISA directories place the successor Republic Iron Works on Twenty-fifth st., South Side (1892-1904) and '24th St., South Side' (1926). No source opened says what occupies that site now."
+    }
+  }
+}
