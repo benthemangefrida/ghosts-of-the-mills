@@ -21,7 +21,7 @@ console.log(
 console.log(
   `  fields: ${stats.supported} supported, ${stats.unresolved} unresolved, ${stats.conflicting} conflicting`,
 );
-console.log(`  journey placements: ${stats.placed} recorded in content/research/locations.json`);
+console.log(`  placements: ${stats.placed} recorded in content/research/locations.json`);
 if (warnings.length && !requireAll) {
   console.log(`  ${warnings.length} record(s) have no ledger file yet (warning until S3 review)`);
 }

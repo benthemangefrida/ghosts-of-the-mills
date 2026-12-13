@@ -59,7 +59,7 @@ Read from the [Harvard scan](https://mps.lib.harvard.edu/assets/images/drs:11138
 
 ## Locations
 
-All markers are **`approximate`** (sheet scale ~1:33,800; RMS georef ~85 ft), except Glenwood (steel works no. 13), which is **`uncertain`** until it is placed from the sheet (BMA-68). Placed from prior seeds, neighborhood knowledge, and map geography — **not** yet pin-picked stack-by-stack on the GeoTIFF. Refining to `exact` is follow-up (optional S2 polish / S3).
+All markers are **`approximate`** (sheet scale ~1:33,800; RMS georef ~85 ft), except the four inset-only works below, which are **`uncertain`**. Placed from prior seeds, neighborhood knowledge, and map geography — **not** yet pin-picked stack-by-stack on the GeoTIFF. Refining to `exact` is follow-up (optional S2 polish / S3).
 
 ## Remaining gaps
 
@@ -74,5 +74,21 @@ their printed symbols (`content/research/locations.json`). The stage 2 positions
 between 0.1 km and 2.2 km from the printed symbol. **The other 41 markers still carry stage 2
 positions and have not been checked against the sheet**; expect similar errors.
 
-Steel works no. 13 (Glenwood) is printed only on the sheet's small inset, beside Glenwood station,
-beyond the edge of the main map. Its marker is a placeholder and its confidence is `uncertain`.
+### Works printed only on the inset
+
+The sheet's small-scale inset (top left) carries the works that stood beyond the main map. Seven
+printed rows are inset-only:
+
+| List | No. | Name | Inset position | In `sites.json`? |
+| --- | --- | --- | --- | --- |
+| Blast furnaces | 8 | Edgar Thomson A, B, C | Braddock | No (omitted in stage 2) |
+| Steel works | 14 | Edgar Thomson | Braddock | No (omitted in stage 2) |
+| Rolling mills | 34 | McKeesport | McKeesport | No (omitted in stage 2) |
+| Steel works | 13 | Glenwood | Glenwood station | Yes, `uncertain` placeholder |
+| Steel works | 15 | Pitt | below Saltsburgh station | Yes, `uncertain` placeholder |
+| Rolling mills | 32 | U. S. I. & T. P. Wks | below Saltsburgh station | Yes, `uncertain` placeholder |
+| Rolling mills | 33 | National Tube Works Co. | McKeesport | Yes, `uncertain` placeholder |
+
+Stage 2 gave the last four a point on the main map marked `approximate`. Nothing is printed at
+those points and the works did not stand there. They are now `uncertain`, with the reason in
+`content/research/locations.json`, until the owner decides how to treat inset-only works.

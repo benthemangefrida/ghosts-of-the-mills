@@ -226,6 +226,57 @@
       "sources": [
         "https://mps.lib.harvard.edu/assets/images/drs:11138734/full/1400,/0/default.jpg"
       ]
+    },
+    {
+      "id": "pitt-steel-works",
+      "location": [
+        -79.96425,
+        40.4359
+      ],
+      "confidence": "uncertain",
+      "basis": "The sheet prints this works only on its small-scale inset, as a ringed dot numbered 15 below Saltsburgh station, beside rolling mill no. 32. The inset is beyond the edge of the main map and is not georeferenced, so no coordinate can be read from the sheet. The stored point is the stage 2 placeholder on the main map; the works did not stand there.",
+      "sheet": {
+        "symbol": "ringed dot",
+        "number": "15",
+        "where": "inset"
+      },
+      "sources": [
+        "https://mps.lib.harvard.edu/assets/images/drs:11138734/full/1400,/0/default.jpg"
+      ]
+    },
+    {
+      "id": "u-s-i-and-t-p-wks-rolling-mills",
+      "location": [
+        -79.9612,
+        40.43075
+      ],
+      "confidence": "uncertain",
+      "basis": "The sheet prints this works only on its small-scale inset, as a cross numbered 32 below Saltsburgh station, on the right bank of the Monongahela. The inset is beyond the edge of the main map and is not georeferenced, so no coordinate can be read from the sheet. The stored point is the stage 2 placeholder on the main map; the works did not stand there.",
+      "sheet": {
+        "symbol": "cross",
+        "number": "32",
+        "where": "inset"
+      },
+      "sources": [
+        "https://mps.lib.harvard.edu/assets/images/drs:11138734/full/1400,/0/default.jpg"
+      ]
+    },
+    {
+      "id": "national-tube-works-co-rolling-mills",
+      "location": [
+        -79.95605,
+        40.42425
+      ],
+      "confidence": "uncertain",
+      "basis": "The sheet prints this works only on its small-scale inset, as a cross numbered 33 at McKeesport, beside rolling mill no. 34. The inset is beyond the edge of the main map and is not georeferenced, so no coordinate can be read from the sheet. The stored point is the stage 2 placeholder on the main map; the works did not stand there.",
+      "sheet": {
+        "symbol": "cross",
+        "number": "33",
+        "where": "inset"
+      },
+      "sources": [
+        "https://mps.lib.harvard.edu/assets/images/drs:11138734/full/1400,/0/default.jpg"
+      ]
     }
   ]
 }

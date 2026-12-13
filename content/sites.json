@@ -1106,7 +1106,7 @@
       -79.9612,
       40.43075
     ],
-    "location_confidence": "approximate",
+    "location_confidence": "uncertain",
     "opened": null,
     "closed": null,
     "fate": null,
@@ -1134,7 +1134,7 @@
       -79.95605,
       40.42425
     ],
-    "location_confidence": "approximate",
+    "location_confidence": "uncertain",
     "opened": 1879,
     "closed": null,
     "fate": null,
@@ -1554,7 +1554,7 @@
       -79.96425,
       40.4359
     ],
-    "location_confidence": "approximate",
+    "location_confidence": "uncertain",
     "opened": 1875,
     "closed": null,
     "fate": null,
