@@ -222,3 +222,12 @@ test('apply copies placement coordinates and confidence into sites', () => {
   assert.deepEqual(before[0].location, [-79.9, 40.4], 'input is not mutated');
   assert.deepEqual(checkResearch(after, [], { locations: [placement()] }).errors, []);
 });
+
+test('a journey stop with no ledger file is an error even when others are only warned', () => {
+  const stop = site({ journey: { chapter: 1, order: 1 } });
+  const other = site({ id: 'beta-works' });
+  const r = checkResearch([stop, other], []);
+  assert.ok(r.errors.some((e) => /alpha-works: journey stop has not been audited/.test(e)));
+  assert.ok(!r.errors.some((e) => /beta-works/.test(e)));
+  assert.deepEqual(checkResearch([stop], [ledger()]).errors, []);
+});

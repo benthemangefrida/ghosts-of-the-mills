@@ -85,7 +85,8 @@ export function checkResearch(sites, ledgers, { requireAll = false, locations = 
     const ledger = ledgerById.get(site.id);
     if (!ledger) {
       stats.notAudited += 1;
-      (requireAll ? errors : warnings).push(`${site.id}: not yet audited (no ledger file)`);
+      if (site.journey != null) errors.push(`${site.id}: journey stop has not been audited (no ledger file)`);
+      else (requireAll ? errors : warnings).push(`${site.id}: not yet audited (no ledger file)`);
       for (const field of RESEARCH_FIELDS) {
         if (site[field] != null) {
           errors.push(`${site.id}: ${field} has a value in sites.json but no ledger entry supports it`);
