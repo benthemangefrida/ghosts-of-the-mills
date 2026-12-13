@@ -23,7 +23,7 @@ This is a one-person project. The owner is often away for hours and reads result
 **Missing tools are not blockers.** Note the gap in one line and use the fallback:
 
 - `graphify` not installed: read `graphify-out/GRAPH_REPORT.md` and the files you need.
-- No GeoTIFF or 1879 tiles in the environment: expected. The tests stub tile requests. Say the overlay was not visually checked; do not hold work for it.
+- No GeoTIFF or 1879 tiles in the environment: run `npm run tiles:fetch` to download the prebuilt tiles. If that fails (network policy), the tests stub tile requests; say the overlay was not visually checked and do not hold work for it.
 - A web source refuses automated access: record it under `checked` and try another source.
 
 **Stop and ask only when** the next step needs a credential or a paid service, would delete or overwrite someone else's work, would publish or deploy, or two primary sources contradict each other about a journey stop and the issue gives no rule for it.
