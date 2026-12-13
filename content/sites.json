@@ -25,7 +25,8 @@
       "https://hgl.harvard.edu/catalog/harvard-g3824-p6h1-1879-m3",
       "https://archive.org/details/sim_chiltons-iron-age_1879-05-08_23_19",
       "https://curiosity.lib.harvard.edu/scanned-maps/catalog/44-990099657810203941",
-      "https://web.archive.org/web/20260206033648/https://historicpittsburgh.org/islandora/object/pitt:20230526-hpicasc-0022"
+      "https://web.archive.org/web/20260206033648/https://historicpittsburgh.org/islandora/object/pitt:20230526-hpicasc-0022",
+      "https://en.wikipedia.org/wiki/Isabella_Furnace_(Carnegie_Steel)"
     ],
     "journey": {
       "chapter": 1,
@@ -53,7 +54,7 @@
     "opened": 1872,
     "closed": 1930,
     "fate": "redeveloped",
-    "today_name": "Sears Roebuck warehouse, Lawrenceville",
+    "today_name": null,
     "today_summary": "A Sears Roebuck warehouse built in the 1940s occupies the furnace site, according to the 2018 Lawrenceville Historic District nomination.",
     "story": null,
     "photos": [],

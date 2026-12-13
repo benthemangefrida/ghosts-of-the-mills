@@ -114,11 +114,11 @@ archive.org identifiers under https://archive.org/details/.
 | Etna, old and new (RM 2, 3) | "Works at Etna"; the two mills are not located separately | directoryofirons1418unse, p. 119 |
 | Millvale (RM 4) | "Bennett, Millvale borough"; "Bennett Station, on W. P. R. R." | directoryofirons1418unse, p. 196; directoryironan00instgoog, p. 116 |
 | Solar (RM 5) | "Thirty-fifth st., A. V. R. R., and Allegheny river" | directoryofirons1418unse, p. 127 |
-| Fort Pitt (RM 6, SW 2) | "foot of Thirty-third street"; "Thirty-second st." | alleghenycountys00thur, pp. 149–150; directoryofirons1418unse, p. 116; directoryofirons1619unse, p. 248 |
+| Fort Pitt (RM 7, SW 2) | "foot of Thirty-third street"; "Thirty-second st." | alleghenycountys00thur, pp. 149–150; directoryofirons1418unse, p. 116; directoryofirons1619unse, p. 248 |
 | Union Forge (RM 8) | "Twenty-ninth and Railroad sts." | directoryironan00instgoog, p. 121 |
 | Wayne (RM 11, SW 7) | "cor. Tenth st. and Duquesne Way" | directoryofirons1418unse, p. 129; directoryofirons1619unse, p. 257 |
 | Star (RM 12) | "88 Rebecca st.", Allegheny | directoryofirons1418unse, p. 128 |
-| Superior (RM 13; BF 7) | Mill given only as "Pittsburgh"; the same owners' furnaces at "Wood's Run" | ironworksofunite00ameriala, p. 25 |
+| Superior (RM 13; BF 4) | Mill given only as "Pittsburgh"; the same owners' furnaces at "Wood's Run" | ironworksofunite00ameriala, p. 25 |
 | Allegheny (RM 14) | "Lower mills situated at Wood's Run Station, Allegheny City" | directoryironan00instgoog, p. 115 |
 | Pittsburgh Forge (RM 15) | "Works in the ninth ward, Allegheny" | directoryofirons1418unse, p. 123 |
 | Eagle (RM 16) | Friend's Eagle mill: "Carson st., Thirty-fourth ward, South Side" (identity with the 1825 mill unproven) | directorytoiron00assogoog; directoryofirons1418unse, p. 195 |
@@ -136,9 +136,9 @@ archive.org identifiers under https://archive.org/details/.
 | U. S. I. & T. P. Wks (RM 32) | "Demmler Station, McKeesport"; outside the city | directoryironan00instgoog, p. 122 |
 | National Tube Works Co. (RM 33) | Rolling Mill No. 1 "situated at McKeesport; built in 1879"; outside the city | directoryironan00instgoog, p. 119 |
 | Crescent (SW 1) | "Forty-ninth to Fifty-first sts." | directoryofirons1619unse, p. 145 |
-| Pittsburgh Steel Casting (SW 3) | "Twenty-sixth and Railroad sts." | directoryironan05instgoog, p. 119 |
-| Hussey, Howe & Co. (SW 5) | Howe, Brown: "Penn ave. and Seventeenth st." | directoryofirons1619unse, pp. 145–146 |
-| Hussey, Wells (see SW 4) | "17th Street between Smallman Street and Penn Avenue" | Strip Historic District nomination, Section 8 p. 19, https://npgallery.nps.gov/GetAsset/e19ba24d-6b24-4b6b-a296-baafd27b7486 |
+| Pittsburgh Steel Casting (SW 4) | "Twenty-sixth and Railroad sts." | directoryironan05instgoog, p. 119 |
+| Hussey, Howe & Co. (SW 6) | Howe, Brown: "Penn ave. and Seventeenth st." | directoryofirons1619unse, pp. 145–146 |
+| Hussey, Wells & Co. (firm; the researcher did not say which sheet record) | "17th Street between Smallman Street and Penn Avenue" | Strip Historic District nomination, Section 8 p. 19, https://npgallery.nps.gov/GetAsset/e19ba24d-6b24-4b6b-a296-baafd27b7486 |
 | Juniata steel (SW 6½) | "Fifteenth st. and Penn ave." | directoryofirons1619unse, p. 45 |
 | La Belle (SW 9) | "Ridge ave. and Rebecca st., Allegheny" | directoryofirons1619unse, p. 146 |
 | Sheffield (SW 10) | Singer, Nimick: "thirty-fourth ward"; "West Carson St." | directoryofirons1619unse, p. 147; directoryofirons2019unse |
@@ -153,8 +153,8 @@ These do not change what the sheet prints. They are for whoever writes the stori
 - **Pitt (SW 15).** The 1876 directory has "Pitt Steel Works, C. E. Jones & Co. … Works at McKeesport … Established in 1875". The sheet's owner "Isaac Jones" is not named.
 - **Anderson (SW 12).** No separate Anderson works built in 1879 appears in the 1882 or 1884 editions.
 - **Juniata steel (SW 6½).** 1879 is the steel department added to Shoenberger's 1824 works, not a separate site.
-- **Union Iron Mills (RM 7).** The sheet's "1862" is the Lower Union (29th Street) date; the Upper Union mill at 33rd Street was built in 1863–4.
+- **Union Iron Mills (RM 6).** The sheet's "1862" is the Lower Union (29th Street) date; the Upper Union mill at 33rd Street was built in 1863–4.
 - **Monongahela and Birmingham (RM 23, 25).** That Monongahela is the Tenth Street mill and Birmingham the Fifteenth Street mill is read from word order in the 1882 directory.
 - **Ormsby and Keystone (RM 28, 29).** The 1882 directory makes Ormsby, not Keystone, National Tube's Pittsburgh mill. The sheet prints Keystone against National Tube Works (re-read from the scan on 2026-12-13).
-- **Eagle (RM 16), Fort Pitt (RM 6).** The sheet's owners "Henry Savers" and "John Graff" appear in no directory.
+- **Eagle (RM 16), Fort Pitt (RM 7).** The sheet's owners "Henry Savers" and "John Graff" appear in no directory.
 - **Building years** that differ from the sheet: Clinton mill 1846 (sheet 1845), Anchor 1842 (1837), Pitts. Bolt Works 1862 (1864), Millvale 1850 (1856), Clinton Furnace "1851" in the 1926 edition only.

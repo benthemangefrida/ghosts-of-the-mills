@@ -25,6 +25,9 @@ npm run validate         # fails if sites.json and the ledger disagree
 or unresolved. A record with no ledger file fails `npm run validate`. To check ledger files
 before applying them: `node pipeline/check-research.mjs --ledger-only`.
 
+`closed` is the year a works stopped working. A source that says it was "abandoned" in a year
+counts; "dismantled" or "demolished" alone does not, and that date stays in the note.
+
 `research/locations.json` holds the position of each guided-journey stop and the basis for
 it (which printed symbol it was read from). `research:apply` copies those coordinates too.
 A journey stop must have a placement that is not `uncertain`, and none is ever `exact`.
