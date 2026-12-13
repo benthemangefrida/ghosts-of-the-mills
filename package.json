@@ -13,6 +13,7 @@
     "test": "node --test pipeline/checks/*.test.mjs && playwright test",
     "review:milestone": "node pipeline/milestone-review.mjs",
     "tiles": "python3 pipeline/tile-historic-map.py",
+    "tiles:fetch": "node pipeline/fetch-tiles.mjs",
     "tiles:pmtiles": "bash pipeline/package-pmtiles.sh"
   },
   "dependencies": {
