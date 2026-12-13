@@ -42,8 +42,8 @@ export interface Site {
   fate: SiteFate | null;
   today_name: string | null;
   today_summary: string | null;
-  /** Card text ≤90 words; empty string allowed for UI placeholder. */
-  story: string;
+  /** Card text ≤90 words; null/empty until S3 narrative is written. */
+  story: string | null;
   photos: SitePhoto[];
   sources: string[];
   /** null / omitted = explore-only */

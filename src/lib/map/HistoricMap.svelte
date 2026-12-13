@@ -4,26 +4,32 @@
   import 'maplibre-gl/dist/maplibre-gl.css';
   import type { Site } from '../types/site';
   import { flyDurationMs } from './motion';
-
-  /** Approx extent of the 1879 sheet (from GeoTIFF / spec). */
-  const BOUNDS: [[number, number], [number, number]] = [
-    [-80.082, 40.385],
-    [-79.913, 40.523],
-  ];
-
-  const DEFAULT_CAMERA = { zoom: 15, bearing: -35, pitch: 40 };
+  import {
+    BASEMAP_STYLE_URL,
+    DEFAULT_CAMERA,
+    DEFAULT_CENTER,
+    DEFAULT_HISTORIC_OPACITY,
+    DEFAULT_OVERVIEW_ZOOM,
+    HISTORIC_ATTRIBUTION,
+    HISTORIC_MAX_ZOOM,
+    HISTORIC_MIN_ZOOM,
+    HISTORIC_SOURCE_BOUNDS,
+    HISTORIC_TILE_URL,
+    MAP_MAX_BOUNDS,
+    SHEET_BOUNDS,
+  } from './mapConfig';
 
   interface Props {
     sites?: Site[];
     activeId?: string | null;
-    /** Historic raster opacity 0–1 (S5 will drive this from scroll). */
+    /** Historic raster opacity 0–1 (S5 scroll/swipe can drive this). */
     historicOpacity?: number;
   }
 
   let {
     sites = [],
     activeId = null,
-    historicOpacity = 0.72,
+    historicOpacity = DEFAULT_HISTORIC_OPACITY,
   }: Props = $props();
 
   let container: HTMLDivElement;
@@ -43,13 +49,12 @@
 
     m.addSource('historic', {
       type: 'raster',
-      tiles: ['/tiles/1879/{z}/{x}/{y}.png'],
+      tiles: [HISTORIC_TILE_URL],
       tileSize: 256,
-      minzoom: 11,
-      maxzoom: 17,
-      bounds: [-80.09, 40.38, -79.9, 40.53],
-      attribution:
-        '1879 Iron Age map — Harvard Map Collection (educational, non-commercial)',
+      minzoom: HISTORIC_MIN_ZOOM,
+      maxzoom: HISTORIC_MAX_ZOOM,
+      bounds: HISTORIC_SOURCE_BOUNDS,
+      attribution: HISTORIC_ATTRIBUTION,
     });
 
     m.addLayer({
@@ -121,17 +126,14 @@
     try {
       map = new maplibregl.Map({
         container,
-        style: 'https://tiles.openfreemap.org/styles/positron',
-        center: [-79.995, 40.44],
-        zoom: 12.5,
-        maxBounds: [
-          [-80.2, 40.3],
-          [-79.75, 40.6],
-        ],
-              });
+        style: BASEMAP_STYLE_URL,
+        center: DEFAULT_CENTER,
+        zoom: DEFAULT_OVERVIEW_ZOOM,
+        maxBounds: MAP_MAX_BOUNDS,
+      });
 
       map.addControl(new maplibregl.NavigationControl({ visualizePitch: false }), 'top-right');
-      map.fitBounds(BOUNDS, { padding: 48, duration: 0 });
+      map.fitBounds(SHEET_BOUNDS, { padding: 48, duration: 0 });
 
       map.on('load', () => {
         if (!map) return;

@@ -3,13 +3,17 @@
   import HistoricMap from '../map/HistoricMap.svelte';
   import StoryCard from '../card/StoryCard.svelte';
   import ProgressRail from './ProgressRail.svelte';
-  import { journeySites } from '../data/journey';
+  import { OpacityControl } from '../swipe';
+  import { journeySites, allSites } from '../data/journey';
+  import { DEFAULT_HISTORIC_OPACITY } from '../map/mapConfig';
   import { readSiteHash, replaceSiteHash } from './hash';
   import type { Site } from '../types/site';
 
   const sites: Site[] = journeySites();
+  const inventoryCount = allSites().length;
 
   let activeId = $state<string | null>(sites[0]?.id ?? null);
+  let historicOpacity = $state(DEFAULT_HISTORIC_OPACITY);
   let scroller: HTMLElement | undefined;
   let mapComp: HistoricMap | undefined;
   let observer: IntersectionObserver | undefined;
@@ -108,17 +112,21 @@
 
 <div class="journey">
   <div class="map-layer" aria-hidden="false">
-    <HistoricMap bind:this={mapComp} {sites} {activeId} />
+    <HistoricMap bind:this={mapComp} {sites} {activeId} {historicOpacity} />
   </div>
 
   <div class="scrim" aria-hidden="true"></div>
 
   <div class="scroller" bind:this={scroller}>
     <header class="intro">
+      <p class="eyebrow">Pittsburgh · 1879</p>
       <h1>Ghosts of the Mills</h1>
       <p>
-        Scroll through works named on the 1879 Iron Age map. The camera follows each card along the
-        rivers.
+        A scroll through iron and steel works on the 1879 Iron Age map. The camera follows each card
+        along the rivers — then fades toward the city that replaced them.
+      </p>
+      <p class="meta">
+        Guided journey: {sites.length} stops · {inventoryCount} works on the sheet inventory
       </p>
     </header>
 
@@ -129,8 +137,15 @@
     {/each}
 
     <footer class="outro">
-      <p>End of seed journey ({sites.length} sites). Full list arrives with Stage 2–3 content.</p>
+      <p>
+        End of the seed journey ({sites.length} stops). {inventoryCount} works from the 1879 printed
+        lists are in the inventory; stories and explore mode come next.
+      </p>
     </footer>
+  </div>
+
+  <div class="chrome">
+    <OpacityControl bind:value={historicOpacity} />
   </div>
 
   {#if sites.length > 0}
@@ -199,6 +214,16 @@
     pointer-events: auto;
   }
 
+  .intro .eyebrow {
+    margin: 0 0 0.4rem;
+    font-size: 0.72rem;
+    font-weight: 700;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: #c4a35a;
+    text-shadow: 0 1px 12px rgba(0, 0, 0, 0.5);
+  }
+
   .intro h1 {
     margin: 0 0 0.5rem;
     max-width: 22rem;
@@ -220,7 +245,33 @@
     text-shadow: 0 1px 12px rgba(0, 0, 0, 0.5);
   }
 
+  .intro .meta {
+    margin-top: 0.75rem;
+    font-size: 0.82rem;
+    color: #9a9286;
+  }
+
   .outro {
     min-height: 55vh;
+  }
+
+  .chrome {
+    position: fixed;
+    z-index: 4;
+    left: 1.1rem;
+    bottom: 1.1rem;
+    pointer-events: none;
+  }
+
+  .chrome :global(.opacity-control) {
+    pointer-events: auto;
+  }
+
+  @media (max-width: 640px) {
+    .chrome {
+      left: 50%;
+      transform: translateX(-50%);
+      bottom: 0.85rem;
+    }
   }
 </style>
