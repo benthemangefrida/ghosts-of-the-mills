@@ -102,6 +102,13 @@ Six Allegheny stops, five South Side stops, three Monongahela stops. The Point i
 - Stop 12 sits west of stop 11. Chapter 3 begins by crossing to the north bank, then runs upstream.
 - The other 41 records stay explore-only. They get the same audit.
 
+### Outcome (2026-12-13)
+
+The journey shipped with **13 stops**, ending at Eliza. Stop 14 (Glenwood, steel works no. 13) is
+printed only on the sheet's small inset, beyond the main map, and research found no more than
+"Works at Glenwood Station, on B. & O. R. R." for its position. Under D2 it stays out and stays
+`uncertain`. It is still an explore-only record with a full audit.
+
 ## Epilogue boundary
 
 Homestead → Carrie Furnaces → Edgar Thomson, in addition to the main-sheet stops. S3 records the approval and the leads [H], [R], [E] only. S6 owns the records, the modern-map rendering, the extent exception, the text and the photos. Do not add off-extent records or loosen the validator in S3.

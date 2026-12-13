@@ -25,7 +25,8 @@
       "https://hgl.harvard.edu/catalog/harvard-g3824-p6h1-1879-m3",
       "https://archive.org/details/sim_chiltons-iron-age_1879-05-08_23_19",
       "https://curiosity.lib.harvard.edu/scanned-maps/catalog/44-990099657810203941",
-      "https://web.archive.org/web/20260206033648/https://historicpittsburgh.org/islandora/object/pitt:20230526-hpicasc-0022"
+      "https://web.archive.org/web/20260206033648/https://historicpittsburgh.org/islandora/object/pitt:20230526-hpicasc-0022",
+      "https://en.wikipedia.org/wiki/Isabella_Furnace_(Carnegie_Steel)"
     ],
     "journey": {
       "chapter": 1,
@@ -53,7 +54,7 @@
     "opened": 1872,
     "closed": 1930,
     "fate": "redeveloped",
-    "today_name": "Sears Roebuck warehouse, Lawrenceville",
+    "today_name": null,
     "today_summary": "A Sears Roebuck warehouse built in the 1940s occupies the furnace site, according to the 2018 Lawrenceville Historic District nomination.",
     "story": null,
     "photos": [],
@@ -63,7 +64,10 @@
       "https://curiosity.lib.harvard.edu/scanned-maps/catalog/44-990099657810203941",
       "https://npgallery.nps.gov/GetAsset/0d299656-9d7a-4b68-851c-d66b85e3ea8e"
     ],
-    "journey": null,
+    "journey": {
+      "chapter": 1,
+      "order": 2
+    },
     "camera": null
   },
   {
@@ -148,7 +152,10 @@
       "https://curiosity.lib.harvard.edu/scanned-maps/catalog/44-990099657810203941",
       "https://explorepahistory.com/hmarker.php?markerId=1-A-2B8"
     ],
-    "journey": null,
+    "journey": {
+      "chapter": 2,
+      "order": 2
+    },
     "camera": null
   },
   {
@@ -176,7 +183,10 @@
       "https://archive.org/details/sim_chiltons-iron-age_1879-05-08_23_19",
       "https://curiosity.lib.harvard.edu/scanned-maps/catalog/44-990099657810203941"
     ],
-    "journey": null,
+    "journey": {
+      "chapter": 3,
+      "order": 1
+    },
     "camera": null
   },
   {
@@ -206,7 +216,10 @@
       "https://sah-archipedia.org/node/17019",
       "https://artsandculture.google.com/story/DAXhhtiCJN4ZCA"
     ],
-    "journey": null,
+    "journey": {
+      "chapter": 3,
+      "order": 2
+    },
     "camera": null
   },
   {
@@ -381,7 +394,7 @@
     ],
     "journey": {
       "chapter": 1,
-      "order": 2
+      "order": 3
     },
     "camera": {
       "zoom": 15.2,
@@ -470,7 +483,10 @@
       "https://archive.org/details/sim_chiltons-iron-age_1879-05-08_23_19",
       "https://curiosity.lib.harvard.edu/scanned-maps/catalog/44-990099657810203941"
     ],
-    "journey": null,
+    "journey": {
+      "chapter": 1,
+      "order": 5
+    },
     "camera": null
   },
   {
@@ -499,7 +515,10 @@
       "https://curiosity.lib.harvard.edu/scanned-maps/catalog/44-990099657810203941",
       "https://albrightpgh.com/2016/01/22/then-christopher-zugs-house-now-giant-eagle-market-district/"
     ],
-    "journey": null,
+    "journey": {
+      "chapter": 1,
+      "order": 6
+    },
     "camera": null
   },
   {
@@ -754,7 +773,10 @@
       "https://archive.org/details/sim_chiltons-iron-age_1879-05-08_23_19",
       "https://curiosity.lib.harvard.edu/scanned-maps/catalog/44-990099657810203941"
     ],
-    "journey": null,
+    "journey": {
+      "chapter": 2,
+      "order": 1
+    },
     "camera": null
   },
   {
@@ -867,7 +889,10 @@
       "https://archive.org/details/sim_chiltons-iron-age_1879-05-08_23_19",
       "https://curiosity.lib.harvard.edu/scanned-maps/catalog/44-990099657810203941"
     ],
-    "journey": null,
+    "journey": {
+      "chapter": 2,
+      "order": 3
+    },
     "camera": null
   },
   {
@@ -923,7 +948,10 @@
       "https://archive.org/details/sim_chiltons-iron-age_1879-05-08_23_19",
       "https://curiosity.lib.harvard.edu/scanned-maps/catalog/44-990099657810203941"
     ],
-    "journey": null,
+    "journey": {
+      "chapter": 2,
+      "order": 4
+    },
     "camera": null
   },
   {
@@ -1071,7 +1099,7 @@
     ],
     "journey": {
       "chapter": 2,
-      "order": 1
+      "order": 5
     },
     "camera": {
       "zoom": 15.5,
@@ -1247,7 +1275,10 @@
       "https://archive.org/details/sim_chiltons-iron-age_1879-05-08_23_19",
       "https://curiosity.lib.harvard.edu/scanned-maps/catalog/44-990099657810203941"
     ],
-    "journey": null,
+    "journey": {
+      "chapter": 1,
+      "order": 4
+    },
     "camera": null
   },
   {

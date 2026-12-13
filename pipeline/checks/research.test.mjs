@@ -222,3 +222,81 @@ test('apply copies placement coordinates and confidence into sites', () => {
   assert.deepEqual(before[0].location, [-79.9, 40.4], 'input is not mutated');
   assert.deepEqual(checkResearch(after, [], { locations: [placement()] }).errors, []);
 });
+
+test('a journey stop with no ledger file is an error even when others are only warned', () => {
+  const stop = site({ journey: { chapter: 1, order: 1 } });
+  const other = site({ id: 'beta-works' });
+  const r = checkResearch([stop, other], []);
+  assert.ok(r.errors.some((e) => /alpha-works: journey stop has not been audited/.test(e)));
+  assert.ok(!r.errors.some((e) => /beta-works/.test(e)));
+  assert.deepEqual(checkResearch([stop], [ledger()]).errors, []);
+});
+
+test('a supported field must quote its source', () => {
+  for (const quote of [undefined, '', '   ']) {
+    const bad = supported(1901);
+    bad.sources[0].quote = quote;
+    const r = checkResearch([site({ closed: 1901, sources: [MAP, SRC] })], [ledger({ closed: bad })]);
+    assert.ok(r.errors.some((e) => /alpha-works: closed: source needs a quote/.test(e)), `quote ${JSON.stringify(quote)}`);
+  }
+});
+
+test('a supporting source needs the date it was read', () => {
+  for (const accessed of [undefined, 'December 2026']) {
+    const bad = supported(1901);
+    bad.sources[0].accessed = accessed;
+    const r = checkResearch([site({ closed: 1901, sources: [MAP, SRC] })], [ledger({ closed: bad })]);
+    assert.ok(r.errors.some((e) => /accessed must be a YYYY-MM-DD date/.test(e)), `accessed ${accessed}`);
+  }
+});
+
+test('a supported field with no source is an error', () => {
+  const bad = supported(1901);
+  bad.sources = [];
+  const r = checkResearch([site({ closed: 1901 })], [ledger({ closed: bad })]);
+  assert.ok(r.errors.some((e) => /closed is supported but cites no source/.test(e)));
+});
+
+test('a supporting source must have an http(s) URL', () => {
+  const bad = supported(1901);
+  bad.sources[0].url = 'a book I read';
+  const r = checkResearch([site({ closed: 1901 })], [ledger({ closed: bad })]);
+  assert.ok(r.errors.some((e) => /source needs an http\(s\) url/.test(e)));
+});
+
+test('an unknown status is an error', () => {
+  const r = checkResearch([site()], [ledger({ fate: { ...unresolved(), status: 'probably' } })]);
+  assert.ok(r.errors.some((e) => /fate has invalid status "probably"/.test(e)));
+});
+
+test('an unresolved field must not carry a value in the ledger', () => {
+  const r = checkResearch([site()], [ledger({ closed: { ...unresolved(), value: 1901 } })]);
+  assert.ok(r.errors.some((e) => /closed is unresolved but the ledger carries a value/.test(e)));
+});
+
+test('the audited date must be a real ISO date', () => {
+  const r = checkResearch([site()], [{ ...ledger(), audited: 'last week' }]);
+  assert.ok(r.errors.some((e) => /audited must be a YYYY-MM-DD date/.test(e)));
+});
+
+test('journey order must be a positive integer', () => {
+  for (const order of [0, 1.5, '2']) {
+    const r = checkResearch([site({ journey: { chapter: 1, order } })], [ledger()]);
+    assert.ok(r.errors.some((e) => /journey order must be a positive integer/.test(e)), `order ${order}`);
+  }
+});
+
+test('placement confidence must be approximate or uncertain', () => {
+  const r = checkResearch([placedSite()], [], { locations: [placement({ confidence: 'rough' })] });
+  assert.ok(r.errors.some((e) => /placement confidence must be approximate or uncertain/.test(e)));
+});
+
+test('a ledger file must be named after its record', () => {
+  const r = checkResearch([site()], [{ ...ledger(), file: 'alpha.json' }]);
+  assert.ok(r.errors.some((e) => /ledger file is named alpha.json, expected alpha-works.json/.test(e)));
+});
+
+test('two ledger files for one record is an error', () => {
+  const r = checkResearch([site()], [ledger(), ledger()]);
+  assert.ok(r.errors.some((e) => /alpha-works: more than one ledger file/.test(e)));
+});

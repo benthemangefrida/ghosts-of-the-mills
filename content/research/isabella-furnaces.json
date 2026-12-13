@@ -12,10 +12,17 @@
           "quote": "Isabella Furnace ceased operation in 1953.",
           "published": "undated catalogue record, University of Pittsburgh",
           "accessed": "2026-12-13"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Isabella_Furnace_(Carnegie_Steel)",
+          "locator": "Last paragraph of the article body; it cites 'Close Down Isabella', Iron Age, vol. 172 (1953), p. 155",
+          "quote": "Isabella ceased operation in August 1953.",
+          "published": "undated web page",
+          "accessed": "2026-12-13"
         }
       ],
       "checked": [],
-      "note": "The live historicpittsburgh.org page is behind a bot check, so the archived snapshot was read instead. A personal local-history page (rootsweb, Etna history part 2) also says the Isabella Furnaces closed in 1953. Wikipedia gives August 1953, citing Iron Age vol. 172 (1953), which could not be opened, so no month is recorded here. The 1926 AISI directory still lists all three stacks as working plant of Carnegie Steel."
+      "note": "Two sources give 1953. The Historic Pittsburgh catalogue record was read from an archived snapshot because the live page is behind a bot check; the snapshot could not be re-opened at review, so a second source is cited. Wikipedia gives August 1953 and cites Iron Age vol. 172 (1953), p. 155, which was not opened, so no month is recorded here. A personal local-history page (rootsweb, Etna history part 2) also says 1953. The 1926 AISI directory still lists all three stacks as working plant of Carnegie Steel."
     },
     "fate": {
       "status": "unresolved",

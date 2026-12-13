@@ -59,11 +59,11 @@ Read from the [Harvard scan](https://mps.lib.harvard.edu/assets/images/drs:11138
 
 ## Locations
 
-All markers are **`approximate`** (sheet scale ~1:33,800; RMS georef ~85 ft), except the four inset-only works below, which are **`uncertain`**. Placed from prior seeds, neighborhood knowledge, and map geography — **not** yet pin-picked stack-by-stack on the GeoTIFF. Refining to `exact` is follow-up (optional S2 polish / S3).
+Every marker is **`approximate`** except the four inset-only works below, which are **`uncertain`**. The 13 journey stops were read from the printed symbols on the georeferenced sheet (see "Marker positions"). The other 38 main-map markers were placed in stage 2 from prior seeds, neighbourhood knowledge and map geography, and have not been checked against the sheet. Nothing is `exact`: the sheet is a schematic at about 1:33,800.
 
 ## Remaining gaps
 
-- Pin locations from GeoTIFF symbols → raise confidence where justified.
+- Re-read the remaining 38 main-map markers from the sheet's printed symbols.
 - Add omitted Edgar Thomson / McKeesport as epilogue or explore-only with extent exception.
 - S3: closed/fate/today/story/photos still empty for most records (by design). `opened` now carries the printed "When Built" year.
 
@@ -71,8 +71,9 @@ All markers are **`approximate`** (sheet scale ~1:33,800; RMS georef ~85 ft), ex
 
 The 13 journey stops on the main map were re-read from the georeferenced sheet at the centre of
 their printed symbols (`content/research/locations.json`). The stage 2 positions for those 13 were
-between 0.1 km and 2.2 km from the printed symbol. **The other 41 markers still carry stage 2
-positions and have not been checked against the sheet**; expect similar errors.
+between 0.1 km and 2.2 km from the printed symbol. **The other 38 main-map markers still carry
+stage 2 positions and have not been checked against the sheet**; expect similar errors. (The
+remaining four records are inset-only; see below.)
 
 ### Works printed only on the inset
 

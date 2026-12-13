@@ -85,7 +85,8 @@ export function checkResearch(sites, ledgers, { requireAll = false, locations = 
     const ledger = ledgerById.get(site.id);
     if (!ledger) {
       stats.notAudited += 1;
-      (requireAll ? errors : warnings).push(`${site.id}: not yet audited (no ledger file)`);
+      if (site.journey != null) errors.push(`${site.id}: journey stop has not been audited (no ledger file)`);
+      else (requireAll ? errors : warnings).push(`${site.id}: not yet audited (no ledger file)`);
       for (const field of RESEARCH_FIELDS) {
         if (site[field] != null) {
           errors.push(`${site.id}: ${field} has a value in sites.json but no ledger entry supports it`);
@@ -118,10 +119,12 @@ export function checkResearch(sites, ledgers, { requireAll = false, locations = 
         for (const src of sources) {
           if (!isUrl(src?.url)) errors.push(`${at}: source needs an http(s) url`);
           if (!isText(src?.locator)) errors.push(`${at}: source needs a locator (page, section or heading)`);
-          if (src?.quote != null && words(src.quote) > MAX_QUOTE_WORDS) {
+          if (!isText(src?.quote)) {
+            errors.push(`${at}: source needs a quote (the words that support the value)`);
+          } else if (words(src.quote) > MAX_QUOTE_WORDS) {
             errors.push(`${at}: quote is longer than ${MAX_QUOTE_WORDS} words`);
           }
-          if (src?.accessed != null && !isIsoDate(src.accessed)) {
+          if (!isIsoDate(src?.accessed)) {
             errors.push(`${at}: accessed must be a YYYY-MM-DD date`);
           }
           if (isUrl(src?.url) && !(site.sources ?? []).includes(src.url)) {

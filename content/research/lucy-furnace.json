@@ -33,19 +33,13 @@
       "note": "The source is the Lawrenceville Historic District National Register nomination, written in 2018. It says the 1940s Sears Roebuck warehouse \"still occupies the property\"; the building's present owner or tenant was not checked."
     },
     "today_name": {
-      "status": "supported",
-      "value": "Sears Roebuck warehouse, Lawrenceville",
-      "sources": [
-        {
-          "url": "https://npgallery.nps.gov/GetAsset/0d299656-9d7a-4b68-851c-d66b85e3ea8e",
-          "locator": "Section 8, page 34 (PDF p. 39), paragraph beginning \"By 1872, substantial parts of Lawrenceville's Allegheny River frontage\"",
-          "quote": "The site was briefly used as a circus grounds before the Sears Roebucks warehouse that still occupies the property was built in the 1940s.",
-          "published": "2018 (form dated 20 July 2018; listed 2019)",
-          "accessed": "2026-12-13"
-        }
+      "status": "unresolved",
+      "value": null,
+      "sources": [],
+      "checked": [
+        "https://npgallery.nps.gov/GetAsset/0d299656-9d7a-4b68-851c-d66b85e3ea8e"
       ],
-      "checked": [],
-      "note": "The source is the Lawrenceville Historic District National Register nomination, written in 2018. It says the 1940s Sears Roebuck warehouse \"still occupies the property\"; the building's present owner or tenant was not checked."
+      "note": "The 2018 Lawrenceville Historic District nomination says a Sears Roebuck warehouse built in the 1940s 'still occupies the property'. That names the building as of 2018, not who occupies it now, and the present owner or tenant was not checked. The dated statement is kept in the summary; a present-day name needs a current source."
     },
     "today_summary": {
       "status": "supported",
