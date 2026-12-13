@@ -27,45 +27,37 @@
     map?.setPaintProperty('historic-1879', 'raster-opacity', value);
   }
 
+  function addHistoricOverlay(m: maplibregl.Map) {
+    if (m.getSource('historic')) return;
+
+    m.addSource('historic', {
+      type: 'raster',
+      tiles: ['/tiles/1879/{z}/{x}/{y}.png'],
+      tileSize: 256,
+      minzoom: 11,
+      maxzoom: 17,
+      bounds: [-80.09, 40.38, -79.9, 40.53],
+      attribution:
+        '1879 Iron Age map — Harvard Map Collection (educational, non-commercial)',
+    });
+
+    m.addLayer({
+      id: 'historic-1879',
+      type: 'raster',
+      source: 'historic',
+      paint: {
+        'raster-opacity': opacity,
+        'raster-fade-duration': 0,
+      },
+    });
+  }
+
   onMount(() => {
     try {
+      // OpenFreeMap: free vector basemap, no API key (CARTO raster now requires a key).
       map = new maplibregl.Map({
         container,
-        style: {
-          version: 8,
-          sources: {
-            basemap: {
-              type: 'raster',
-              tiles: [
-                'https://a.basemaps.cartocdn.com/light_all/{z}/{x}/{y}.png',
-                'https://b.basemaps.cartocdn.com/light_all/{z}/{x}/{y}.png',
-                'https://c.basemaps.cartocdn.com/light_all/{z}/{x}/{y}.png',
-              ],
-              tileSize: 256,
-              attribution:
-                '© <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> © <a href="https://carto.com/attributions">CARTO</a>',
-            },
-            historic: {
-              type: 'raster',
-              tiles: ['/tiles/1879/{z}/{x}/{y}.png'],
-              tileSize: 256,
-              minzoom: 11,
-              maxzoom: 17,
-              bounds: [-80.09, 40.38, -79.9, 40.53],
-              attribution:
-                '1879 Iron Age map — Harvard Map Collection (educational, non-commercial)',
-            },
-          },
-          layers: [
-            { id: 'basemap', type: 'raster', source: 'basemap' },
-            {
-              id: 'historic-1879',
-              type: 'raster',
-              source: 'historic',
-              paint: { 'raster-opacity': opacity, 'raster-fade-duration': 0 },
-            },
-          ],
-        },
+        style: 'https://tiles.openfreemap.org/styles/positron',
         center: [-79.995, 40.44],
         zoom: 12.5,
         maxBounds: [
@@ -85,6 +77,8 @@
       }
 
       map.on('load', () => {
+        if (!map) return;
+        addHistoricOverlay(map);
         ready = true;
       });
       map.on('error', (e) => {
