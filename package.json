@@ -10,7 +10,7 @@
     "check": "svelte-check --tsconfig ./tsconfig.app.json && tsc -p tsconfig.node.json",
     "validate": "node pipeline/validate-sites.mjs && node pipeline/check-research.mjs --require-all",
     "research:apply": "node pipeline/apply-research.mjs",
-    "test": "node --test pipeline/checks/ && playwright test",
+    "test": "node --test pipeline/checks/*.test.mjs && playwright test",
     "review:milestone": "node pipeline/milestone-review.mjs",
     "tiles": "python3 pipeline/tile-historic-map.py",
     "tiles:pmtiles": "bash pipeline/package-pmtiles.sh"
