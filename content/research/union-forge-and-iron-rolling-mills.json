@@ -1,0 +1,49 @@
+{
+  "id": "union-forge-and-iron-rolling-mills",
+  "audited": "2026-12-13",
+  "fields": {
+    "closed": {
+      "status": "unresolved",
+      "value": null,
+      "sources": [],
+      "checked": [
+        "https://archive.org/details/directoryironan00instgoog",
+        "https://archive.org/details/directoryofirons1418unse",
+        "https://archive.org/details/directoryofirons1910unse",
+        "https://archive.org/details/directoryofirons2019unse",
+        "https://archive.org/details/alleghenycountys00thur"
+      ],
+      "note": "Dismantling is dated; the last year of operation is not. The works became Carnegie's Lower Union Mills. AISA/AISI Directory of Iron and Steel Works 1882 (p. 121): 'Union Forge and Iron Mill, Wilson, Walker & Co. Limited, Twenty-ninth and Railroad sts., Pittsburgh. Built in 1862'. Thurston 1888 (p. 148): the Lower Union Mills, built 1861-2 by Kloman & Phipps, passed to Wilson, Walker & Co. in 1875 and were sold to Carnegie, Phipps & Co., Limited, January 1st, 1886. 1898 edition (p. 117): 'Lower Union Mills, at Twenty-ninth street, Pittsburgh, on the Allegheny Valley Railroad; built in 1861-2 by Kloman & Phipps and enlarged by Wilson, Walker & Co., Limited'. The 1910 supplement still lists the Lower Union Mill rolling steel. 1926 edition (p. 96): 'Lower Union Mills, 29th St., Pittsburgh, Pa.; blt. 1861-62; dismantled February, 1924.' So the works stopped between 1910 and February 1924; the sale to Carnegie in 1886 is not a closure."
+    },
+    "fate": {
+      "status": "unresolved",
+      "value": null,
+      "sources": [],
+      "checked": [
+        "https://archive.org/details/directoryofirons2019unse",
+        "https://archive.org/details/alleghenycountys00thur"
+      ],
+      "note": "No source read ties the Twenty-ninth Street works site to a present-day occupant or use; one web search on the Lower Union Mills returned nothing usable."
+    },
+    "today_name": {
+      "status": "unresolved",
+      "value": null,
+      "sources": [],
+      "checked": [
+        "https://archive.org/details/directoryofirons2019unse",
+        "https://archive.org/details/alleghenycountys00thur"
+      ],
+      "note": "No source read ties the Twenty-ninth Street works site to a present-day occupant or use; one web search on the Lower Union Mills returned nothing usable."
+    },
+    "today_summary": {
+      "status": "unresolved",
+      "value": null,
+      "sources": [],
+      "checked": [
+        "https://archive.org/details/directoryofirons2019unse",
+        "https://archive.org/details/alleghenycountys00thur"
+      ],
+      "note": "No source read ties the Twenty-ninth Street works site to a present-day occupant or use; one web search on the Lower Union Mills returned nothing usable."
+    }
+  }
+}

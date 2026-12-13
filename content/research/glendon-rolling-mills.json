@@ -1,0 +1,47 @@
+{
+  "id": "glendon-rolling-mills",
+  "audited": "2026-12-13",
+  "fields": {
+    "closed": {
+      "status": "unresolved",
+      "value": null,
+      "sources": [],
+      "checked": [
+        "https://archive.org/download/directoryofirons1619unse/directoryofirons1619unse_djvu.txt",
+        "https://archive.org/download/directoryofirons2019unse/directoryofirons2019unse_djvu.txt",
+        "https://npgallery.nps.gov/NRHP/GetAsset/NRHP/64500532_text"
+      ],
+      "note": "Not closed within the period the directories cover. The 1904 AISA directory (p. 251) says the mill was 'partly destroyed by fire in November, 1901, and rebuilt in 1902'; the 1926 edition (p. 134) still lists 'Glendon Rolling Mill, Pittsburgh: blt. 1857, reblt. 1902' of Dilworth, Porter & Co., Inc., making spike rods and tie-plate bars. Web searches found no citable statement of when the works finally shut."
+    },
+    "fate": {
+      "status": "unresolved",
+      "value": null,
+      "sources": [],
+      "checked": [
+        "https://archive.org/download/directoryofirons2019unse/directoryofirons2019unse_djvu.txt",
+        "https://npgallery.nps.gov/NRHP/GetAsset/NRHP/64500532_text"
+      ],
+      "note": "The 1926 directory gives the works address as 4th & Bingham Sts., Pittsburgh (South Side). No source opened says what stands there now; the National Register 'Iron and Steel Resources of Pennsylvania' context statement does not mention the works."
+    },
+    "today_name": {
+      "status": "unresolved",
+      "value": null,
+      "sources": [],
+      "checked": [
+        "https://archive.org/download/directoryofirons2019unse/directoryofirons2019unse_djvu.txt",
+        "https://npgallery.nps.gov/NRHP/GetAsset/NRHP/64500532_text"
+      ],
+      "note": "The 1926 directory gives the works address as 4th & Bingham Sts., Pittsburgh (South Side). No source opened says what stands there now; the National Register 'Iron and Steel Resources of Pennsylvania' context statement does not mention the works."
+    },
+    "today_summary": {
+      "status": "unresolved",
+      "value": null,
+      "sources": [],
+      "checked": [
+        "https://archive.org/download/directoryofirons2019unse/directoryofirons2019unse_djvu.txt",
+        "https://npgallery.nps.gov/NRHP/GetAsset/NRHP/64500532_text"
+      ],
+      "note": "The 1926 directory gives the works address as 4th & Bingham Sts., Pittsburgh (South Side). No source opened says what stands there now; the National Register 'Iron and Steel Resources of Pennsylvania' context statement does not mention the works."
+    }
+  }
+}

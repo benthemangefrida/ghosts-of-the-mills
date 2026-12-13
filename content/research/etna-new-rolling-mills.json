@@ -1,0 +1,61 @@
+{
+  "id": "etna-new-rolling-mills",
+  "audited": "2026-12-13",
+  "fields": {
+    "closed": {
+      "status": "unresolved",
+      "value": null,
+      "sources": [],
+      "checked": [
+        "https://archive.org/details/ironworksofunite00ameriala",
+        "https://archive.org/details/directoryofirons1418unse",
+        "https://archive.org/details/directoryofirons2019unse",
+        "https://archive.org/details/alleghenycountys00thur",
+        "https://historicaletna.myportfolio.com/the-mill",
+        "https://www.etnaborough.org/index.php/about-etna/history",
+        "https://allegheny.pagenweb.org/Individual_Boroughs/Etna.html",
+        "https://towns-and-nature.blogspot.com/2023/07/etna-pa-spang-chalfant-pipe-mill.html"
+      ],
+      "note": "This record is the 'new mill added in 1873-4'; no source read says when that mill, as distinct from the old one, stopped. AISA/AISI Directory of Iron and Steel Works 1876 (p. 88): 'Etna Rolling Mill, Spang, Chalfant & Co., Pittsburgh. Built in 1828 ; new mill added in 1873-4 ; old mill has 24 single puddling furnaces ... new mill has 5 Siemens puddling furnaces, 1 Siemens heating furnace, and 2 trains of rolls'. Every later edition read (1882-1926) describes one 'Etna Iron Works' / 'Etna Iron and Tube Works ... Built in 1828' at Etna and never separates the old mill from the new. The 1926 edition (p. 328) still lists the works: 'Etna Iron & Tube Works, Etna, Pa.: blt. 1828; 4 trains 16\" and 12\" skelp mills (annual cap., 90,000 tons) idle since 1921', with the pipe furnaces in use; it does not say which mill those idle trains were. A hobby blog states 'The Spang Mill closed in 1960', citing a RootsWeb page that was not read; that is a lead only and also speaks of the works as a whole. Thurston 1888, the Etna borough history page, the Historical Etna page and Cushing 1889 (PAGenWeb transcription) give no closure."
+    },
+    "fate": {
+      "status": "unresolved",
+      "value": null,
+      "sources": [],
+      "checked": [
+        "https://archive.org/details/directoryofirons2019unse",
+        "https://historicaletna.myportfolio.com/the-mill",
+        "https://www.etnaborough.org/index.php/about-etna/history",
+        "https://allegheny.pagenweb.org/Individual_Boroughs/Etna.html",
+        "https://towns-and-nature.blogspot.com/2023/07/etna-pa-spang-chalfant-pipe-mill.html"
+      ],
+      "note": "No source read ties either Etna mill to a present-day occupant or use. The borough history page and the Historical Etna page say nothing of the site today; a blog comment that 'the buildings are still standing' rests on an unsourced satellite view and names neither mill."
+    },
+    "today_name": {
+      "status": "unresolved",
+      "value": null,
+      "sources": [],
+      "checked": [
+        "https://archive.org/details/directoryofirons2019unse",
+        "https://historicaletna.myportfolio.com/the-mill",
+        "https://www.etnaborough.org/index.php/about-etna/history",
+        "https://allegheny.pagenweb.org/Individual_Boroughs/Etna.html",
+        "https://towns-and-nature.blogspot.com/2023/07/etna-pa-spang-chalfant-pipe-mill.html"
+      ],
+      "note": "No source read ties either Etna mill to a present-day occupant or use. The borough history page and the Historical Etna page say nothing of the site today; a blog comment that 'the buildings are still standing' rests on an unsourced satellite view and names neither mill."
+    },
+    "today_summary": {
+      "status": "unresolved",
+      "value": null,
+      "sources": [],
+      "checked": [
+        "https://archive.org/details/directoryofirons2019unse",
+        "https://historicaletna.myportfolio.com/the-mill",
+        "https://www.etnaborough.org/index.php/about-etna/history",
+        "https://allegheny.pagenweb.org/Individual_Boroughs/Etna.html",
+        "https://towns-and-nature.blogspot.com/2023/07/etna-pa-spang-chalfant-pipe-mill.html"
+      ],
+      "note": "No source read ties either Etna mill to a present-day occupant or use. The borough history page and the Historical Etna page say nothing of the site today; a blog comment that 'the buildings are still standing' rests on an unsourced satellite view and names neither mill."
+    }
+  }
+}

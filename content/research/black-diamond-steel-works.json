@@ -1,0 +1,62 @@
+{
+  "id": "black-diamond-steel-works",
+  "audited": "2026-12-13",
+  "fields": {
+    "closed": {
+      "status": "unresolved",
+      "value": null,
+      "sources": [],
+      "checked": [
+        "https://archive.org/download/directoryofirons2019unse/directoryofirons2019unse_djvu.txt",
+        "https://web.archive.org/web/20150614172434/http://journals.psu.edu/wph/article/viewFile/1412/1260",
+        "https://web.archive.org/web/20150613054714/http://journals.psu.edu/wph/article/viewFile/2428/2261",
+        "https://npgallery.nps.gov/GetAsset/0d299656-9d7a-4b68-851c-d66b85e3ea8e",
+        "https://npgallery.nps.gov/GetAsset/e19ba24d-6b24-4b6b-a296-baafd27b7486",
+        "https://web.archive.org/web/20260127141418/https://historicpittsburgh.org/islandora/object/pitt:20180220-hpichswp-0013"
+      ],
+      "note": "No closure year found. The works was still running long after 1879: the 1926 AISI directory lists \"Black Diamond (Park) Works, 30th St.\" under the Crucible Steel Company of America; Siebert (Western Pennsylvania Historical Magazine, p. 174) says the works \"are still in operation as a plant of the Crucible Steel Company\"; and Gilmer (same magazine, 1953, p. 31) says the 1862 site was \"still occupied by the Park Works of Crucible Steel\". The 2018 Lawrenceville nomination lists Crucible Steel among plants that closed after the Second World War, without a year and without naming the Park Works."
+    },
+    "fate": {
+      "status": "unresolved",
+      "value": null,
+      "sources": [],
+      "checked": [
+        "https://archive.org/download/directoryofirons2019unse/directoryofirons2019unse_djvu.txt",
+        "https://web.archive.org/web/20150614172434/http://journals.psu.edu/wph/article/viewFile/1412/1260",
+        "https://web.archive.org/web/20150613054714/http://journals.psu.edu/wph/article/viewFile/2428/2261",
+        "https://npgallery.nps.gov/GetAsset/0d299656-9d7a-4b68-851c-d66b85e3ea8e",
+        "https://npgallery.nps.gov/GetAsset/e19ba24d-6b24-4b6b-a296-baafd27b7486",
+        "https://web.archive.org/web/20260127141418/https://historicpittsburgh.org/islandora/object/pitt:20180220-hpichswp-0013"
+      ],
+      "note": "No source opened ties the Black Diamond / Park Works site at 30th Street and the Allegheny River to a present-day use. The Strip Historic District nomination covers 15th to 22nd Streets only and does not mention the works."
+    },
+    "today_name": {
+      "status": "unresolved",
+      "value": null,
+      "sources": [],
+      "checked": [
+        "https://archive.org/download/directoryofirons2019unse/directoryofirons2019unse_djvu.txt",
+        "https://web.archive.org/web/20150614172434/http://journals.psu.edu/wph/article/viewFile/1412/1260",
+        "https://web.archive.org/web/20150613054714/http://journals.psu.edu/wph/article/viewFile/2428/2261",
+        "https://npgallery.nps.gov/GetAsset/0d299656-9d7a-4b68-851c-d66b85e3ea8e",
+        "https://npgallery.nps.gov/GetAsset/e19ba24d-6b24-4b6b-a296-baafd27b7486",
+        "https://web.archive.org/web/20260127141418/https://historicpittsburgh.org/islandora/object/pitt:20180220-hpichswp-0013"
+      ],
+      "note": "No source opened ties the Black Diamond / Park Works site at 30th Street and the Allegheny River to a present-day use. The Strip Historic District nomination covers 15th to 22nd Streets only and does not mention the works."
+    },
+    "today_summary": {
+      "status": "unresolved",
+      "value": null,
+      "sources": [],
+      "checked": [
+        "https://archive.org/download/directoryofirons2019unse/directoryofirons2019unse_djvu.txt",
+        "https://web.archive.org/web/20150614172434/http://journals.psu.edu/wph/article/viewFile/1412/1260",
+        "https://web.archive.org/web/20150613054714/http://journals.psu.edu/wph/article/viewFile/2428/2261",
+        "https://npgallery.nps.gov/GetAsset/0d299656-9d7a-4b68-851c-d66b85e3ea8e",
+        "https://npgallery.nps.gov/GetAsset/e19ba24d-6b24-4b6b-a296-baafd27b7486",
+        "https://web.archive.org/web/20260127141418/https://historicpittsburgh.org/islandora/object/pitt:20180220-hpichswp-0013"
+      ],
+      "note": "No source opened ties the Black Diamond / Park Works site at 30th Street and the Allegheny River to a present-day use. The Strip Historic District nomination covers 15th to 22nd Streets only and does not mention the works."
+    }
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "id": "anchor-rolling-mills",
+  "audited": "2026-12-13",
+  "fields": {
+    "closed": {
+      "status": "unresolved",
+      "value": null,
+      "sources": [],
+      "checked": [
+        "https://archive.org/download/directoryironan01instgoog/directoryironan01instgoog_djvu.txt",
+        "https://archive.org/download/directoryofirons1418unse/directoryofirons1418unse_djvu.txt",
+        "https://archive.org/download/directoryofirons1619unse/directoryofirons1619unse_djvu.txt",
+        "https://archive.org/download/directoryofirons2019unse/directoryofirons2019unse_djvu.txt"
+      ],
+      "note": "No closure year found. Anchor Nail and Tack Works (Chess, Cook & Co., later Chess Brothers), 'works on Nineteenth St., South Side'. The 1896 and 1898 AISA directories say 'rolling mill and nail machines idle'. The 1904 edition (p. 247) shows the mill running again, leased to Neal Brothers as 'Anchor Mills' (muck bar, skelp, sheets), the 90 cut-nail machines 'dismantled' and a tack department continuing. No Anchor works on Nineteenth St. appears in the 1926 edition. The end therefore falls between 1904 and 1926, undated."
+    },
+    "fate": {
+      "status": "unresolved",
+      "value": null,
+      "sources": [],
+      "checked": [
+        "https://archive.org/download/directoryofirons1619unse/directoryofirons1619unse_djvu.txt",
+        "https://archive.org/download/directoryofirons2019unse/directoryofirons2019unse_djvu.txt"
+      ],
+      "note": "AISA directories (1896-1904) place the works on Nineteenth St., South Side. No source opened ties that site to a present-day use or occupant."
+    },
+    "today_name": {
+      "status": "unresolved",
+      "value": null,
+      "sources": [],
+      "checked": [
+        "https://archive.org/download/directoryofirons1619unse/directoryofirons1619unse_djvu.txt",
+        "https://archive.org/download/directoryofirons2019unse/directoryofirons2019unse_djvu.txt"
+      ],
+      "note": "AISA directories (1896-1904) place the works on Nineteenth St., South Side. No source opened ties that site to a present-day use or occupant."
+    },
+    "today_summary": {
+      "status": "unresolved",
+      "value": null,
+      "sources": [],
+      "checked": [
+        "https://archive.org/download/directoryofirons1619unse/directoryofirons1619unse_djvu.txt",
+        "https://archive.org/download/directoryofirons2019unse/directoryofirons2019unse_djvu.txt"
+      ],
+      "note": "AISA directories (1896-1904) place the works on Nineteenth St., South Side. No source opened ties that site to a present-day use or occupant."
+    }
+  }
+}

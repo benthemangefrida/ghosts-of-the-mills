@@ -1,0 +1,49 @@
+{
+  "id": "millvale-rolling-mills",
+  "audited": "2026-12-13",
+  "fields": {
+    "closed": {
+      "status": "unresolved",
+      "value": null,
+      "sources": [],
+      "checked": [
+        "https://archive.org/details/directoryironan00instgoog",
+        "https://archive.org/details/directoryironan06instgoog",
+        "https://archive.org/details/directoryironan01instgoog",
+        "https://archive.org/details/directoryofirons1418unse",
+        "https://archive.org/details/alleghenycountys00thur"
+      ],
+      "note": "Dismantling is dated; the last year of operation is not. AISA/AISI Directory of Iron and Steel Works 1898 (corrected to April 1, 1898), list of rolling mills long inactive or recently abandoned (p. 196): 'Millvale Rolling Mill, Bennett, Millvale borough, Allegheny county. Built in 1850, burned December 11, 1881, and rebuilt in 1882; product, iron and steel plates; dismantled in 1898.' The edition corrected to January 1, 1896 still lists it as a plate mill and open-hearth works under 'Millvale Iron Company Limited, lessee', not marked idle (the 1890 edition already shows that lessee). So it stopped between January 1896 and April 1898 and was dismantled in 1898. Identity: 1882 edition (p. 116) 'Clinton and Millvale Rolling Mills, Graff, Bennett & Co. ... Millvale at Bennett Station, on W. P. R. R.'; Thurston 1888 (p. 146) says the mill, first the Mechanic Iron Works of about 1849-50, was bought by Graff, Bennett & Co. in 1861. Note the sheet prints 1856 as the building year; the directories print 1850."
+    },
+    "fate": {
+      "status": "unresolved",
+      "value": null,
+      "sources": [],
+      "checked": [
+        "https://archive.org/details/directoryofirons1418unse",
+        "https://archive.org/details/alleghenycountys00thur"
+      ],
+      "note": "No source read ties the mill site at Bennett Station, Millvale borough, to a present-day occupant or use. The directories and Thurston stop at 1898."
+    },
+    "today_name": {
+      "status": "unresolved",
+      "value": null,
+      "sources": [],
+      "checked": [
+        "https://archive.org/details/directoryofirons1418unse",
+        "https://archive.org/details/alleghenycountys00thur"
+      ],
+      "note": "No source read ties the mill site at Bennett Station, Millvale borough, to a present-day occupant or use. The directories and Thurston stop at 1898."
+    },
+    "today_summary": {
+      "status": "unresolved",
+      "value": null,
+      "sources": [],
+      "checked": [
+        "https://archive.org/details/directoryofirons1418unse",
+        "https://archive.org/details/alleghenycountys00thur"
+      ],
+      "note": "No source read ties the mill site at Bennett Station, Millvale borough, to a present-day occupant or use. The directories and Thurston stop at 1898."
+    }
+  }
+}

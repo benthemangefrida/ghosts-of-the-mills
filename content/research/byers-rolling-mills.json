@@ -1,0 +1,53 @@
+{
+  "id": "byers-rolling-mills",
+  "audited": "2026-12-13",
+  "fields": {
+    "closed": {
+      "status": "conflicting",
+      "value": null,
+      "sources": [],
+      "checked": [
+        "https://beavercountyradio.com/?p=63575",
+        "https://digital.library.pitt.edu/islandora/object/pitt:US-PPiU-ais197431",
+        "https://snaccooperative.org/view/39213307",
+        "https://indarch.mtu.edu/node/278",
+        "https://bcpahistory.org/beavercounty/BeaverCountyTopical/Industry/AMByersCo/AMByersMSP84.html",
+        "https://archive.org/download/directoryofirons2019unse/directoryofirons2019unse_djvu.txt"
+      ],
+      "note": "Two accounts, neither from a primary source. (1) A Beaver County Radio local-history page states: 'In 1969, A.M. Byers closed The Pittsburgh and Ambridge plants'. (2) A University of Pittsburgh archival description of the A.M. Byers Company records, seen only as a search-result summary, gives 1966 for the South Side plant; the Pitt and SNAC pages returned bot-check screens and could not be read, so that account is unverified. The 1926 AISA directory (p. 78) shows the 'South Side Plant, 6th & Bingham Sts., Pittsburgh: orig. blt. 1862-63' still puddling iron and making pipe. The Michigan Tech and Beaver County history pages cover Ambridge only."
+    },
+    "fate": {
+      "status": "unresolved",
+      "value": null,
+      "sources": [],
+      "checked": [
+        "https://archive.org/download/directoryofirons2019unse/directoryofirons2019unse_djvu.txt",
+        "https://archive.org/download/directoryofirons1418unse/directoryofirons1418unse_djvu.txt",
+        "https://beavercountyradio.com/?p=63575"
+      ],
+      "note": "AISA directories place the works on Sixth St., South Side (1898, 1904) and at '6th & Bingham Sts.' (1926). No source opened says what occupies that site now; the pages found on A. M. Byers describe only the Ambridge plant."
+    },
+    "today_name": {
+      "status": "unresolved",
+      "value": null,
+      "sources": [],
+      "checked": [
+        "https://archive.org/download/directoryofirons2019unse/directoryofirons2019unse_djvu.txt",
+        "https://archive.org/download/directoryofirons1418unse/directoryofirons1418unse_djvu.txt",
+        "https://beavercountyradio.com/?p=63575"
+      ],
+      "note": "AISA directories place the works on Sixth St., South Side (1898, 1904) and at '6th & Bingham Sts.' (1926). No source opened says what occupies that site now; the pages found on A. M. Byers describe only the Ambridge plant."
+    },
+    "today_summary": {
+      "status": "unresolved",
+      "value": null,
+      "sources": [],
+      "checked": [
+        "https://archive.org/download/directoryofirons2019unse/directoryofirons2019unse_djvu.txt",
+        "https://archive.org/download/directoryofirons1418unse/directoryofirons1418unse_djvu.txt",
+        "https://beavercountyradio.com/?p=63575"
+      ],
+      "note": "AISA directories place the works on Sixth St., South Side (1898, 1904) and at '6th & Bingham Sts.' (1926). No source opened says what occupies that site now; the pages found on A. M. Byers describe only the Ambridge plant."
+    }
+  }
+}

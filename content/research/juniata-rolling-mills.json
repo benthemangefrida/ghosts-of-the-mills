@@ -1,0 +1,66 @@
+{
+  "id": "juniata-rolling-mills",
+  "audited": "2026-12-13",
+  "fields": {
+    "closed": {
+      "status": "unresolved",
+      "value": null,
+      "sources": [],
+      "checked": [
+        "https://archive.org/download/directoryofirons2019unse/directoryofirons2019unse_djvu.txt",
+        "https://archive.org/download/directoryofirons1910unse/directoryofirons1910unse_djvu.txt",
+        "https://archive.org/download/directoryofirons1418unse/directoryofirons1418unse_djvu.txt",
+        "https://web.archive.org/web/20150614172434/http://journals.psu.edu/wph/article/viewFile/1412/1260",
+        "https://web.archive.org/web/20200825141712/https://journals.psu.edu/wph/article/download/2295/2128/",
+        "https://www.oldsaintlukes.org/wp-content/uploads/2014/03/A-PITTSBURGH-BENEFACTOR1.pdf",
+        "https://npgallery.nps.gov/GetAsset/e19ba24d-6b24-4b6b-a296-baafd27b7486"
+      ],
+      "note": "The 1926 AISI directory, under American Steel & Wire Co., says \"Shoenberger Works, Pittsburgh, Pa.: dismantled July 1, 1925\". That dates the dismantling; no source opened says when the works last ran, so no closure year is given. The works was active as the Shoenberger Works of American Steel and Wire in the 1910 directory supplement, and as Shoenberger Steel Company (Juniata Iron and Steel Works), Fifteenth and Etna Streets, in 1898. The 1898 directory gives \"Established in 1824\"; the 1879 sheet prints the range 1824–57."
+    },
+    "fate": {
+      "status": "unresolved",
+      "value": null,
+      "sources": [],
+      "checked": [
+        "https://archive.org/download/directoryofirons2019unse/directoryofirons2019unse_djvu.txt",
+        "https://archive.org/download/directoryofirons1910unse/directoryofirons1910unse_djvu.txt",
+        "https://archive.org/download/directoryofirons1418unse/directoryofirons1418unse_djvu.txt",
+        "https://web.archive.org/web/20150614172434/http://journals.psu.edu/wph/article/viewFile/1412/1260",
+        "https://web.archive.org/web/20200825141712/https://journals.psu.edu/wph/article/download/2295/2128/",
+        "https://www.oldsaintlukes.org/wp-content/uploads/2014/03/A-PITTSBURGH-BENEFACTOR1.pdf",
+        "https://npgallery.nps.gov/GetAsset/e19ba24d-6b24-4b6b-a296-baafd27b7486"
+      ],
+      "note": "No source opened says what stands on the site now. Location statements only: Siebert (p. 172) puts the mill from Fourteenth to Sixteenth Street between Pike Street and the river; Beck puts it between 15th and 16th Streets, between Penn Street and the Allegheny River; the 1898 directory gives Fifteenth and Etna Streets. The Strip Historic District nomination does not mention the works."
+    },
+    "today_name": {
+      "status": "unresolved",
+      "value": null,
+      "sources": [],
+      "checked": [
+        "https://archive.org/download/directoryofirons2019unse/directoryofirons2019unse_djvu.txt",
+        "https://archive.org/download/directoryofirons1910unse/directoryofirons1910unse_djvu.txt",
+        "https://archive.org/download/directoryofirons1418unse/directoryofirons1418unse_djvu.txt",
+        "https://web.archive.org/web/20150614172434/http://journals.psu.edu/wph/article/viewFile/1412/1260",
+        "https://web.archive.org/web/20200825141712/https://journals.psu.edu/wph/article/download/2295/2128/",
+        "https://www.oldsaintlukes.org/wp-content/uploads/2014/03/A-PITTSBURGH-BENEFACTOR1.pdf",
+        "https://npgallery.nps.gov/GetAsset/e19ba24d-6b24-4b6b-a296-baafd27b7486"
+      ],
+      "note": "No source opened says what stands on the site now. Location statements only: Siebert (p. 172) puts the mill from Fourteenth to Sixteenth Street between Pike Street and the river; Beck puts it between 15th and 16th Streets, between Penn Street and the Allegheny River; the 1898 directory gives Fifteenth and Etna Streets. The Strip Historic District nomination does not mention the works."
+    },
+    "today_summary": {
+      "status": "unresolved",
+      "value": null,
+      "sources": [],
+      "checked": [
+        "https://archive.org/download/directoryofirons2019unse/directoryofirons2019unse_djvu.txt",
+        "https://archive.org/download/directoryofirons1910unse/directoryofirons1910unse_djvu.txt",
+        "https://archive.org/download/directoryofirons1418unse/directoryofirons1418unse_djvu.txt",
+        "https://web.archive.org/web/20150614172434/http://journals.psu.edu/wph/article/viewFile/1412/1260",
+        "https://web.archive.org/web/20200825141712/https://journals.psu.edu/wph/article/download/2295/2128/",
+        "https://www.oldsaintlukes.org/wp-content/uploads/2014/03/A-PITTSBURGH-BENEFACTOR1.pdf",
+        "https://npgallery.nps.gov/GetAsset/e19ba24d-6b24-4b6b-a296-baafd27b7486"
+      ],
+      "note": "No source opened says what stands on the site now. Location statements only: Siebert (p. 172) puts the mill from Fourteenth to Sixteenth Street between Pike Street and the river; Beck puts it between 15th and 16th Streets, between Penn Street and the Allegheny River; the 1898 directory gives Fifteenth and Etna Streets. The Strip Historic District nomination does not mention the works."
+    }
+  }
+}

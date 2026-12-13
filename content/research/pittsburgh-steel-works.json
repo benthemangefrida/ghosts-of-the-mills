@@ -1,0 +1,52 @@
+{
+  "id": "pittsburgh-steel-works",
+  "audited": "2026-12-13",
+  "fields": {
+    "closed": {
+      "status": "unresolved",
+      "value": null,
+      "sources": [],
+      "checked": [
+        "https://archive.org/details/ironworksofunite00ameriala",
+        "https://archive.org/details/directoryironan00instgoog",
+        "https://archive.org/details/directoryironan05instgoog",
+        "https://archive.org/details/directorytoiron01assogoog",
+        "https://archive.org/details/alleghenycountys00thur"
+      ],
+      "note": "The 1879 works stood at Ross Street and First Avenue and was given up when the firm moved. AISA/AISI Directory of Iron and Steel Works 1882: 'Pittsburgh Steel Works, creditors of Siemens-Anderson Steel Company, Ross st. and First avenue, Pittsburgh. Built in 1845'. 1884 (p. 119): new 'Pittsburgh Steel Works ... Works at Chartiers ... Built in 1882-3, and first crucible steel made April 11, 1883'; the same edition's 'Recently abandoned steel works' list (p. 158) has the Ross Street works as 'Dismantled'. So the old works ended between July 1882 and September 1884; no exact year is printed."
+    },
+    "fate": {
+      "status": "unresolved",
+      "value": null,
+      "sources": [],
+      "checked": [
+        "https://archive.org/details/directoryironan05instgoog",
+        "https://archive.org/details/directorytoiron01assogoog",
+        "https://www.sia-web.org/wordpress/wp-content/uploads/2025/02/SIAPittsburghGuideBook1993.pdf"
+      ],
+      "note": "No source read ties the Ross Street and First Avenue site to a present-day occupant or use. (The successor works at McKees Rocks is a different site.)"
+    },
+    "today_name": {
+      "status": "unresolved",
+      "value": null,
+      "sources": [],
+      "checked": [
+        "https://archive.org/details/directoryironan05instgoog",
+        "https://archive.org/details/directorytoiron01assogoog",
+        "https://www.sia-web.org/wordpress/wp-content/uploads/2025/02/SIAPittsburghGuideBook1993.pdf"
+      ],
+      "note": "No source read ties the Ross Street and First Avenue site to a present-day occupant or use. (The successor works at McKees Rocks is a different site.)"
+    },
+    "today_summary": {
+      "status": "unresolved",
+      "value": null,
+      "sources": [],
+      "checked": [
+        "https://archive.org/details/directoryironan05instgoog",
+        "https://archive.org/details/directorytoiron01assogoog",
+        "https://www.sia-web.org/wordpress/wp-content/uploads/2025/02/SIAPittsburghGuideBook1993.pdf"
+      ],
+      "note": "No source read ties the Ross Street and First Avenue site to a present-day occupant or use. (The successor works at McKees Rocks is a different site.)"
+    }
+  }
+}

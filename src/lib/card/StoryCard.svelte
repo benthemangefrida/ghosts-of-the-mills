@@ -17,6 +17,7 @@
     if (site.closed != null) bits.push(String(site.closed));
     if (bits.length === 0) return '1879 map';
     if (bits.length === 1 && site.opened == null) return `closed ${bits[0]}`;
+    if (bits.length === 1) return `built ${bits[0]}`;
     return bits.join(' – ');
   });
 

@@ -1,0 +1,50 @@
+{
+  "id": "fort-pitt-rolling-mills",
+  "audited": "2026-12-13",
+  "fields": {
+    "closed": {
+      "status": "unresolved",
+      "value": null,
+      "sources": [],
+      "checked": [
+        "https://archive.org/details/ironworksofunite00ameriala",
+        "https://archive.org/details/directoryironan00instgoog",
+        "https://archive.org/details/directoryironan03instgoog",
+        "https://archive.org/details/directoryofirons1418unse",
+        "https://archive.org/details/directoryofirons2019unse",
+        "https://archive.org/details/alleghenycountys00thur"
+      ],
+      "note": "The works outlived the Fort Pitt name and its end is given only as a range. Thurston 1888 (pp. 149-150): Reese, Graff & Dull built the Fort Pitt Iron & Steel Works in 1862 'at the foot of Thirty-third street'; 'the works passed into the occupancy of Graff, Bennett & Co., and where by them sold to the Carbon Iron Co.' AISA/AISI Directory of Iron and Steel Works 1882 (p. 117): 'Fort Pitt Iron and Steel Works, Graff, Bennett & Co., Pittsburgh. Built in 1862'; 1888 lists the Fort Pitt works under Carbon Iron Company; 1898 (p. 116): 'Carbon Steel Works, Carbon Steel Company, Thirty-second st., Pittsburgh. Built in 1862 and rebuilt in 1888'. 1926 (p. 87): 'Carbon Steel Co., Pittsburgh, Pa. Directors voted Jan. 23, 1923 to dissolve the company and liquidate its assets. Works at Pittsburgh were gradually dismantled and buildings and machinery sold in 1923 and 1924.' The last year of operation is not stated. The 1888 rebuild is not a closure. (The sheet's owner 'John Graff' is not the firm name in any directory read; the 1876 edition has Reese, Graff & Woods.)"
+    },
+    "fate": {
+      "status": "unresolved",
+      "value": null,
+      "sources": [],
+      "checked": [
+        "https://archive.org/details/directoryofirons2019unse",
+        "https://archive.org/details/alleghenycountys00thur"
+      ],
+      "note": "No source read ties the Thirty-second Street works site to a present-day occupant or use; one web search on the Carbon Steel Company returned nothing usable."
+    },
+    "today_name": {
+      "status": "unresolved",
+      "value": null,
+      "sources": [],
+      "checked": [
+        "https://archive.org/details/directoryofirons2019unse",
+        "https://archive.org/details/alleghenycountys00thur"
+      ],
+      "note": "No source read ties the Thirty-second Street works site to a present-day occupant or use; one web search on the Carbon Steel Company returned nothing usable."
+    },
+    "today_summary": {
+      "status": "unresolved",
+      "value": null,
+      "sources": [],
+      "checked": [
+        "https://archive.org/details/directoryofirons2019unse",
+        "https://archive.org/details/alleghenycountys00thur"
+      ],
+      "note": "No source read ties the Thirty-second Street works site to a present-day occupant or use; one web search on the Carbon Steel Company returned nothing usable."
+    }
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "id": "pittsbrgh-st-cast-steel-works",
+  "audited": "2026-12-13",
+  "fields": {
+    "closed": {
+      "status": "unresolved",
+      "value": null,
+      "sources": [],
+      "checked": [
+        "https://archive.org/details/directoryironan05instgoog",
+        "https://archive.org/details/directoryironan06instgoog",
+        "https://archive.org/details/directoryironan01instgoog",
+        "https://archive.org/details/directoryofirons1418unse",
+        "https://archive.org/details/directoryofirons1619unse"
+      ],
+      "note": "AISA/AISI Directory of Iron and Steel Works 1884 (p. 119): 'Pittsburgh Steel Casting Company, Twenty-sixth and Railroad sts., Pittsburgh. Built in 1871'. Its 1881 Bessemer plant passed to Hainsworth Steel Company (1890 edition). 1898 (p. 125): 'Pittsburgh Works, The American Steel Casting Company ... Works at Twenty-sixth and Railroad sts. ... Crucible steel department abandoned in 1897. Formerly operated by the Pittsburgh Steel Casting Company.' By 1904 American Steel Foundries' only Pittsburgh Works is the former Reliance plant at Thirty-sixth st. The foundry at 26th St therefore dropped out between 1898 and 1904; no year is given."
+    },
+    "fate": {
+      "status": "unresolved",
+      "value": null,
+      "sources": [],
+      "checked": [
+        "https://archive.org/details/directoryofirons2019unse",
+        "https://npgallery.nps.gov/GetAsset/e19ba24d-6b24-4b6b-a296-baafd27b7486",
+        "https://www.sia-web.org/wordpress/wp-content/uploads/2025/02/SIAPittsburghGuideBook1993.pdf"
+      ],
+      "note": "No source read ties the Twenty-sixth and Railroad streets site to a present-day occupant. AISA/AISI Directory of Iron and Steel Works 1926 lists a different firm there (Pittsburgh Valve, Foundry & Construction Co., '26th St. & A. V. R. R.', steel foundry built 1916), which is not evidence of today's use."
+    },
+    "today_name": {
+      "status": "unresolved",
+      "value": null,
+      "sources": [],
+      "checked": [
+        "https://archive.org/details/directoryofirons2019unse",
+        "https://npgallery.nps.gov/GetAsset/e19ba24d-6b24-4b6b-a296-baafd27b7486",
+        "https://www.sia-web.org/wordpress/wp-content/uploads/2025/02/SIAPittsburghGuideBook1993.pdf"
+      ],
+      "note": "No source read ties the Twenty-sixth and Railroad streets site to a present-day occupant. AISA/AISI Directory of Iron and Steel Works 1926 lists a different firm there (Pittsburgh Valve, Foundry & Construction Co., '26th St. & A. V. R. R.', steel foundry built 1916), which is not evidence of today's use."
+    },
+    "today_summary": {
+      "status": "unresolved",
+      "value": null,
+      "sources": [],
+      "checked": [
+        "https://archive.org/details/directoryofirons2019unse",
+        "https://npgallery.nps.gov/GetAsset/e19ba24d-6b24-4b6b-a296-baafd27b7486",
+        "https://www.sia-web.org/wordpress/wp-content/uploads/2025/02/SIAPittsburghGuideBook1993.pdf"
+      ],
+      "note": "No source read ties the Twenty-sixth and Railroad streets site to a present-day occupant. AISA/AISI Directory of Iron and Steel Works 1926 lists a different firm there (Pittsburgh Valve, Foundry & Construction Co., '26th St. & A. V. R. R.', steel foundry built 1916), which is not evidence of today's use."
+    }
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "id": "superior-rolling-mills",
+  "audited": "2026-12-13",
+  "fields": {
+    "closed": {
+      "status": "unresolved",
+      "value": null,
+      "sources": [],
+      "checked": [
+        "https://archive.org/details/ironworksofunite00ameriala",
+        "https://archive.org/details/directoryironan00instgoog",
+        "https://archive.org/details/directorytoiron00assogoog",
+        "https://archive.org/details/directoryironan04instgoog"
+      ],
+      "note": "Dismantling is dated; the last year of operation is not, and the mill stood idle first. AISA/AISI Directory of Iron and Steel Works 1876 (p. 91): 'Superior Rolling Mill, Harbaugh, Mathias & Owens, Pittsburgh. Built in 1865 ; product, rails. In hands of assignees'. 1882 (corrected to July 25, 1882; p. 121): 'Superior Rolling Mill, executors of Andrew Kloman, lessees ... now run on structural material only'. 1884 (corrected to September 1, 1884; p. 121): 'Superior Rolling Mill, Manchester Iron and Steel Company, Henry Stanton, Assignee ... Idle.' 1886, recently abandoned rolling mills (p. 151): 'Superior Rolling Mill, Pittsburgh. Built in 1865 to make rails ; altered to make iron and steel structural material. Dismantled in 1886.' So it last ran between July 1882 and September 1884 and was dismantled in 1886."
+    },
+    "fate": {
+      "status": "unresolved",
+      "value": null,
+      "sources": [],
+      "checked": [
+        "https://archive.org/details/ironworksofunite00ameriala",
+        "https://archive.org/details/directorytoiron00assogoog",
+        "https://archive.org/details/directoryironan04instgoog"
+      ],
+      "note": "No source read gives the street or ward of the rolling mill, so no present-day use can be tied to it. (The directories give only 'Pittsburgh'; the 1876 owners' Superior Furnaces were at Wood's Run, which is not proof for the mill.)"
+    },
+    "today_name": {
+      "status": "unresolved",
+      "value": null,
+      "sources": [],
+      "checked": [
+        "https://archive.org/details/ironworksofunite00ameriala",
+        "https://archive.org/details/directorytoiron00assogoog",
+        "https://archive.org/details/directoryironan04instgoog"
+      ],
+      "note": "No source read gives the street or ward of the rolling mill, so no present-day use can be tied to it. (The directories give only 'Pittsburgh'; the 1876 owners' Superior Furnaces were at Wood's Run, which is not proof for the mill.)"
+    },
+    "today_summary": {
+      "status": "unresolved",
+      "value": null,
+      "sources": [],
+      "checked": [
+        "https://archive.org/details/ironworksofunite00ameriala",
+        "https://archive.org/details/directorytoiron00assogoog",
+        "https://archive.org/details/directoryironan04instgoog"
+      ],
+      "note": "No source read gives the street or ward of the rolling mill, so no present-day use can be tied to it. (The directories give only 'Pittsburgh'; the 1876 owners' Superior Furnaces were at Wood's Run, which is not proof for the mill.)"
+    }
+  }
+}
