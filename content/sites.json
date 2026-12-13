@@ -16,9 +16,9 @@
     "location_confidence": "approximate",
     "opened": 1872,
     "closed": null,
-    "fate": "redeveloped",
-    "today_name": "Etna riverfront (Allegheny)",
-    "today_summary": "The Etna riverfront has been redeveloped; exact parcel use varies by block.",
+    "fate": null,
+    "today_name": null,
+    "today_summary": null,
     "story": "Named on the 1879 Iron Age sheet among Pittsburgh-area blast furnaces, on the Allegheny at Etna. Marker placement is approximate from the historic sheet.",
     "photos": [],
     "sources": [
@@ -361,9 +361,9 @@
     "location_confidence": "approximate",
     "opened": 1862,
     "closed": null,
-    "fate": "redeveloped",
-    "today_name": "Lawrenceville riverfront",
-    "today_summary": "Residential and commercial blocks along the Allegheny in Lawrenceville.",
+    "fate": null,
+    "today_name": null,
+    "today_summary": null,
     "story": "Union Iron Mills, associated with Carnegie Brothers, is listed among rolling mills on the 1879 map along the Allegheny at Lawrenceville. Marker position is approximate from the sheet.",
     "photos": [],
     "sources": [
@@ -558,7 +558,7 @@
     "owner_1879": "Andrew Kloman",
     "later_names": [],
     "location": [
-      -80.0,
+      -80,
       40.44585
     ],
     "location_confidence": "approximate",
@@ -1042,17 +1042,19 @@
     ],
     "location_confidence": "approximate",
     "opened": 1852,
-    "closed": 1985,
+    "closed": null,
     "fate": "redeveloped",
     "today_name": "SouthSide Works",
-    "today_summary": "A mixed-use riverfront district on the former mill site.",
+    "today_summary": "A mixed-use riverfront development of offices, shops and housing on the 123-acre former LTV Steel mill site, bought by the Urban Redevelopment Authority in 1993.",
     "story": "Jones & Laughlins' American works appears on the 1879 sheet on the south bank of the Monongahela. After steelmaking ended, the site became SouthSide Works. Location on this map is approximate.",
     "photos": [],
     "sources": [
       "https://hgl.harvard.edu/catalog/harvard-g3824-p6h1-1879-m3",
       "https://archive.org/details/sim_chiltons-iron-age_1879-05-08_23_19",
       "https://curiosity.lib.harvard.edu/scanned-maps/catalog/44-990099657810203941",
-      "https://www.ura.org/pages/southside-works"
+      "https://www.ura.org/pages/southside-works",
+      "https://files.dep.state.pa.us/environmentalcleanupbrownfields/BrownfieldRedevelopment/BrownfieldRedevelopmentPortalFiles/success_stories/2022/Southside%20Works.pdf",
+      "https://www.hmdb.org/m.asp?m=174472"
     ],
     "journey": {
       "chapter": 2,
