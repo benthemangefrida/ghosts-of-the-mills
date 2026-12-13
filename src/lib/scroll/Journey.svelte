@@ -3,9 +3,8 @@
   import HistoricMap from '../map/HistoricMap.svelte';
   import StoryCard from '../card/StoryCard.svelte';
   import ProgressRail from './ProgressRail.svelte';
-  import { OpacityControl } from '../swipe';
+  import { ComparisonControls, SwipeDivider } from '../swipe';
   import { journeySites, allSites } from '../data/journey';
-  import { DEFAULT_HISTORIC_OPACITY } from '../map/mapConfig';
   import { readSiteHash, replaceSiteHash } from './hash';
   import type { Site } from '../types/site';
 
@@ -15,12 +14,42 @@
   const initialSite = sites.find((site) => site.id === initialHash);
 
   let activeId = $state<string | null>(initialSite?.id ?? null);
-  let historicOpacity = $state(DEFAULT_HISTORIC_OPACITY);
+  let comparing = $state(false);
+  let dividerPosition = $state(0.5);
+  let scrollOpacity = $state(1);
+  let reducedMotion = $state(false);
+  let showThen = $state(true);
+  const historicOpacity = $derived(
+    comparing ? 1 : reducedMotion ? (showThen ? 1 : 0) : scrollOpacity,
+  );
   let scroller: HTMLElement | undefined;
   let observer: IntersectionObserver | undefined;
+  let progressFrame: number | undefined;
   /** Skip observer-driven hash thrash while programmatically scrolling. */
   let suppressObserver = false;
   let bootstrapped = false;
+
+  function updateScrollOpacity() {
+    progressFrame = undefined;
+    const card = activeId
+      ? scroller?.querySelector<HTMLElement>(`[data-site-id="${CSS.escape(activeId)}"]`)
+      : undefined;
+    if (!card) {
+      scrollOpacity = 1;
+      return;
+    }
+    const bounds = card.getBoundingClientRect();
+    const height = window.innerHeight;
+    const center = bounds.top + bounds.height / 2;
+    const progress = Math.max(0, Math.min(1, (0.65 * height - center) / (0.3 * height)));
+    scrollOpacity = 1 - progress;
+  }
+
+  function scheduleProgress() {
+    if (progressFrame === undefined) {
+      progressFrame = window.requestAnimationFrame(updateScrollOpacity);
+    }
+  }
 
   function setActive(id: string, opts?: { scroll?: boolean; instantScroll?: boolean }) {
     if (!sites.some((s) => s.id === id)) return;
@@ -84,6 +113,7 @@
     }
     bindObserver();
     bootstrapped = true;
+    scheduleProgress();
   }
 
   function onHashChange() {
@@ -95,22 +125,55 @@
   }
 
   onMount(() => {
+    const preference = window.matchMedia('(prefers-reduced-motion: reduce)');
+    function updatePreference() {
+      if (preference.matches && !reducedMotion && !comparing) {
+        showThen = scrollOpacity >= 0.5;
+      }
+      reducedMotion = preference.matches;
+      scheduleProgress();
+    }
+    updatePreference();
     void bootstrapFromHash();
     window.addEventListener('hashchange', onHashChange);
+    window.addEventListener('scroll', scheduleProgress, { passive: true });
+    window.addEventListener('resize', scheduleProgress);
+    preference.addEventListener('change', updatePreference);
+
+    return () => {
+      window.removeEventListener('scroll', scheduleProgress);
+      window.removeEventListener('resize', scheduleProgress);
+      preference.removeEventListener('change', updatePreference);
+    };
   });
 
   onDestroy(() => {
     observer?.disconnect();
     window.removeEventListener('hashchange', onHashChange);
+    if (progressFrame !== undefined) window.cancelAnimationFrame(progressFrame);
+  });
+
+  $effect(() => {
+    activeId;
+    scheduleProgress();
   });
 </script>
 
 <div class="journey">
   <div class="map-layer" aria-hidden="false">
-    <HistoricMap {sites} {activeId} {historicOpacity} />
+    <HistoricMap
+      {sites}
+      {activeId}
+      {historicOpacity}
+      comparisonPosition={comparing ? dividerPosition : null}
+    />
   </div>
 
   <div class="scrim" aria-hidden="true"></div>
+
+  {#if comparing}
+    <SwipeDivider value={dividerPosition} onchange={(value) => (dividerPosition = value)} />
+  {/if}
 
   <div class="scroller" bind:this={scroller}>
     <header class="intro">
@@ -140,7 +203,18 @@
   </div>
 
   <div class="chrome">
-    <OpacityControl bind:value={historicOpacity} />
+    <ComparisonControls
+      {comparing}
+      {reducedMotion}
+      {showThen}
+      oncompare={() => (comparing = true)}
+      onresume={() => {
+        if (progressFrame !== undefined) window.cancelAnimationFrame(progressFrame);
+        updateScrollOpacity();
+        comparing = false;
+      }}
+      ontoggle={(value) => (showThen = value)}
+    />
   </div>
 
   {#if sites.length > 0}
@@ -258,7 +332,7 @@
     pointer-events: none;
   }
 
-  .chrome :global(.opacity-control) {
+  .chrome :global(.comparison-controls) {
     pointer-events: auto;
   }
 
