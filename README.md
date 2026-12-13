@@ -1,0 +1,43 @@
+# Ghosts of the Mills
+
+Scroll-driven web story of Pittsburgh’s 19th-century iron and steel works, laid over a modern map.
+
+Personal, static, no backend. Spec: [`specs/Ghosts of the Mills end-state spec.md`](specs/Ghosts%20of%20the%20Mills%20end-state%20spec.md).
+
+## Stack
+
+- Vite + TypeScript + Svelte
+- MapLibre GL JS (added in Stage 1+)
+- Content in `content/sites.json` + photos
+- One-time GIS pipeline in `pipeline/`
+
+## Repo layout
+
+```
+pipeline/   # reproject, tile, resize photos, validate sites.json
+content/    # sites.json, photos/, credits
+src/        # map, scroll, cards, swipe, explore, list view
+tests/      # data validation and e2e journey tests
+specs/      # end-state product spec
+```
+
+## Develop
+
+```bash
+npm install
+npm run dev
+```
+
+```bash
+npm run build    # static files in dist/
+npm run check    # typecheck
+npm run validate # content validation (Stage 2+)
+```
+
+## Hosting
+
+Private repo for now. Ship later via GitHub Pages or Cloudflare Pages (static only, no paid map keys).
+
+## Sources as-of
+
+Content and “Today” lines are checked at build time. Credits page will state the as-of date when content ships.
