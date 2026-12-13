@@ -9,6 +9,7 @@
     "preview": "vite preview",
     "check": "svelte-check --tsconfig ./tsconfig.app.json && tsc -p tsconfig.node.json",
     "validate": "node pipeline/validate-sites.mjs",
+    "test": "playwright test",
     "review:milestone": "node pipeline/milestone-review.mjs",
     "tiles": "python3 pipeline/tile-historic-map.py",
     "tiles:pmtiles": "bash pipeline/package-pmtiles.sh"

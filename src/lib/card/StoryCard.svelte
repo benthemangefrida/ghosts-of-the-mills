@@ -32,7 +32,6 @@
 <article
   class="card"
   class:is-active={active}
-  id={site.id}
   data-site-id={site.id}
   aria-current={active ? 'true' : undefined}
 >

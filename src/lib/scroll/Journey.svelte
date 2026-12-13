@@ -11,17 +11,18 @@
 
   const sites: Site[] = journeySites();
   const inventoryCount = allSites().length;
+  const initialHash = readSiteHash();
+  const initialSite = sites.find((site) => site.id === initialHash);
 
-  let activeId = $state<string | null>(sites[0]?.id ?? null);
+  let activeId = $state<string | null>(initialSite?.id ?? null);
   let historicOpacity = $state(DEFAULT_HISTORIC_OPACITY);
   let scroller: HTMLElement | undefined;
-  let mapComp: HistoricMap | undefined;
   let observer: IntersectionObserver | undefined;
   /** Skip observer-driven hash thrash while programmatically scrolling. */
   let suppressObserver = false;
   let bootstrapped = false;
 
-  function setActive(id: string, opts?: { scroll?: boolean; instantMap?: boolean }) {
+  function setActive(id: string, opts?: { scroll?: boolean; instantScroll?: boolean }) {
     if (!sites.some((s) => s.id === id)) return;
     activeId = id;
     replaceSiteHash(id);
@@ -30,17 +31,11 @@
       const el = scroller.querySelector<HTMLElement>(`[data-site-id="${CSS.escape(id)}"]`);
       if (el) {
         suppressObserver = true;
-        el.scrollIntoView({ behavior: 'smooth', block: 'center' });
+        el.scrollIntoView({ behavior: opts?.instantScroll ? 'instant' : 'smooth', block: 'center' });
         window.setTimeout(() => {
           suppressObserver = false;
         }, 600);
       }
-    }
-
-    // Map $effect also flies on activeId; instant path for deep links once ready.
-    if (opts?.instantMap && mapComp) {
-      const site = sites.find((s) => s.id === id);
-      if (site) mapComp.flyToSite(site, { instant: true });
     }
   }
 
@@ -80,14 +75,12 @@
 
   async function bootstrapFromHash() {
     await tick();
-    bindObserver();
-    const hashId = readSiteHash();
-    if (hashId && sites.some((s) => s.id === hashId)) {
-      setActive(hashId, { scroll: true, instantMap: true });
-    } else if (sites[0]) {
-      replaceSiteHash(sites[0].id);
-      activeId = sites[0].id;
+    if (initialSite) {
+      setActive(initialSite.id, { scroll: true, instantScroll: true });
+    } else if (initialHash) {
+      replaceSiteHash(null);
     }
+    bindObserver();
     bootstrapped = true;
   }
 
@@ -112,7 +105,7 @@
 
 <div class="journey">
   <div class="map-layer" aria-hidden="false">
-    <HistoricMap bind:this={mapComp} {sites} {activeId} {historicOpacity} />
+    <HistoricMap {sites} {activeId} {historicOpacity} />
   </div>
 
   <div class="scrim" aria-hidden="true"></div>
