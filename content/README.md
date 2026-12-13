@@ -22,7 +22,7 @@ npm run validate         # fails if sites.json and the ledger disagree
 ```
 
 `npm run validate` prints how many records are audited and how many fields are supported
-or unresolved. A record with no ledger file is "not yet audited". To check ledger files
+or unresolved. A record with no ledger file fails `npm run validate`. To check ledger files
 before applying them: `node pipeline/check-research.mjs --ledger-only`.
 
 `research/locations.json` holds the position of each guided-journey stop and the basis for
