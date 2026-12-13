@@ -64,8 +64,8 @@ MapLibre pulls JS ~289 KB gzip in production build — under 400 KB budget for l
 
 ## Follow-ups to file in Linear
 
-- [ ] Improvement: package historic tiles as PMTiles for deploy (S8-adjacent)
-- [ ] Chore: remove or archive `download-hgl-map.mjs`
+- [ ] Improvement: package historic tiles as PMTiles for deploy (S8-adjacent; stub `npm run tiles:pmtiles` added)
+- [x] Chore: remove or archive `download-hgl-map.mjs`
 
 ## Reviewer notes
 

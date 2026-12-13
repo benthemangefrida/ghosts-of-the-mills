@@ -10,7 +10,8 @@
     "check": "svelte-check --tsconfig ./tsconfig.app.json && tsc -p tsconfig.node.json",
     "validate": "node pipeline/validate-sites.mjs",
     "review:milestone": "node pipeline/milestone-review.mjs",
-    "tiles": "python3 pipeline/tile-historic-map.py"
+    "tiles": "python3 pipeline/tile-historic-map.py",
+    "tiles:pmtiles": "bash pipeline/package-pmtiles.sh"
   },
   "dependencies": {
     "maplibre-gl": "^5.24.1"

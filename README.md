@@ -28,6 +28,15 @@ npm install
 npm run dev
 ```
 
+Historic map tiles are gitignored. After placing the GeoTIFF under `pipeline/raw/` (see `pipeline/raw/SOURCES.md`):
+
+```bash
+brew install gdal   # once
+npm run tiles       # → public/tiles/1879/{z}/{x}/{y}.png
+```
+
+Optional PMTiles pack (CLI install notes in `pipeline/package-pmtiles.sh`; app still uses PNG XYZ until S8): `npm run tiles:pmtiles`.
+
 ```bash
 npm run build    # static files in dist/
 npm run check    # typecheck
