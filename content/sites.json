@@ -1,8 +1,19 @@
 [
   {
+    "id": "isabella-furnaces",
+    "name_1879": "Isabella, No. 1 and No. 2",
+    "list": "blast_furnaces",
+    "list_number": 1,
+    "type": "blast_furnace",
+    "owner_1879": "Isabella Furnace Co.",
     "later_names": [
       "Isabella Furnaces, Etna"
     ],
+    "location": [
+      -79.94225,
+      40.4972
+    ],
+    "location_confidence": "approximate",
     "opened": null,
     "closed": null,
     "fate": "redeveloped",
@@ -10,6 +21,11 @@
     "today_summary": "The Etna riverfront has been redeveloped; exact parcel use varies by block.",
     "story": "Named on the 1879 Iron Age sheet among Pittsburgh-area blast furnaces, on the Allegheny at Etna. Marker placement is approximate from the historic sheet.",
     "photos": [],
+    "sources": [
+      "https://hgl.harvard.edu/catalog/harvard-g3824-p6h1-1879-m3",
+      "https://archive.org/details/sim_chiltons-iron-age_1879-05-08_23_19",
+      "https://curiosity.lib.harvard.edu/scanned-maps/catalog/44-990099657810203941"
+    ],
     "journey": {
       "chapter": 1,
       "order": 1
@@ -18,54 +34,21 @@
       "zoom": 14.8,
       "bearing": -50,
       "pitch": 42
-    },
-    "list_number": null,
-    "location_confidence": "approximate",
-    "sources": [
-      "https://hgl.harvard.edu/catalog/harvard-g3824-p6h1-1879-m3",
-      "https://archive.org/details/ironworksofunite00ameriala",
-      "https://curiosity.lib.harvard.edu/scanned-maps/catalog/44-990099657810203941"
-    ],
-    "id": "isabella-furnaces",
-    "name_1879": "Isabella Furnaces",
-    "list": "blast_furnaces",
-    "type": "blast_furnace",
-    "owner_1879": "Isabella Furnace Co.",
-    "location": [
-      -79.943,
-      40.496
-    ]
+    }
   },
   {
-    "later_names": [],
-    "opened": null,
-    "closed": null,
-    "fate": null,
-    "today_name": null,
-    "today_summary": null,
-    "story": null,
-    "photos": [],
-    "journey": null,
-    "camera": null,
-    "list_number": null,
-    "location_confidence": "approximate",
-    "sources": [
-      "https://hgl.harvard.edu/catalog/harvard-g3824-p6h1-1879-m3",
-      "https://archive.org/details/ironworksofunite00ameriala",
-      "https://curiosity.lib.harvard.edu/scanned-maps/catalog/44-990099657810203941"
-    ],
     "id": "lucy-furnace",
-    "name_1879": "Lucy Furnace",
+    "name_1879": "Lucy, No. 1 and No. 2",
     "list": "blast_furnaces",
+    "list_number": 2,
     "type": "blast_furnace",
-    "owner_1879": "Carnegie Brothers & Co.",
-    "location": [
-      -79.965,
-      40.478
-    ]
-  },
-  {
+    "owner_1879": "Lucy Furnace Co.",
     "later_names": [],
+    "location": [
+      -79.96575,
+      40.4789
+    ],
+    "location_confidence": "approximate",
     "opened": null,
     "closed": null,
     "fate": null,
@@ -73,113 +56,309 @@
     "today_summary": null,
     "story": null,
     "photos": [],
-    "journey": null,
-    "camera": null,
-    "list_number": null,
-    "location_confidence": "approximate",
     "sources": [
       "https://hgl.harvard.edu/catalog/harvard-g3824-p6h1-1879-m3",
-      "https://archive.org/details/ironworksofunite00ameriala",
+      "https://archive.org/details/sim_chiltons-iron-age_1879-05-08_23_19",
       "https://curiosity.lib.harvard.edu/scanned-maps/catalog/44-990099657810203941"
     ],
-    "id": "eliza-furnaces",
-    "name_1879": "Eliza Furnaces",
-    "list": "blast_furnaces",
-    "type": "blast_furnace",
-    "owner_1879": "Laughlin & Co.",
-    "location": [
-      -80.008,
-      40.452
-    ]
+    "journey": null,
+    "camera": null
   },
   {
-    "later_names": [],
-    "opened": null,
-    "closed": null,
-    "fate": null,
-    "today_name": null,
-    "today_summary": null,
-    "story": null,
-    "photos": [],
-    "journey": null,
-    "camera": null,
-    "list_number": null,
-    "location_confidence": "approximate",
-    "sources": [
-      "https://hgl.harvard.edu/catalog/harvard-g3824-p6h1-1879-m3",
-      "https://archive.org/details/ironworksofunite00ameriala",
-      "https://curiosity.lib.harvard.edu/scanned-maps/catalog/44-990099657810203941"
-    ],
-    "id": "clinton-furnace",
-    "name_1879": "Clinton Furnace",
-    "list": "blast_furnaces",
-    "type": "blast_furnace",
-    "owner_1879": "Graff, Bennett & Co.",
-    "location": [
-      -80.004,
-      40.433
-    ]
-  },
-  {
-    "later_names": [],
-    "opened": null,
-    "closed": null,
-    "fate": null,
-    "today_name": null,
-    "today_summary": null,
-    "story": null,
-    "photos": [],
-    "journey": null,
-    "camera": null,
-    "list_number": null,
-    "location_confidence": "approximate",
-    "sources": [
-      "https://hgl.harvard.edu/catalog/harvard-g3824-p6h1-1879-m3",
-      "https://archive.org/details/ironworksofunite00ameriala",
-      "https://curiosity.lib.harvard.edu/scanned-maps/catalog/44-990099657810203941"
-    ],
-    "id": "soho-furnace",
-    "name_1879": "Soho Furnace",
-    "list": "blast_furnaces",
-    "type": "blast_furnace",
-    "owner_1879": "Moorhead, McCleane & Co.",
-    "location": [
-      -79.978,
-      40.434
-    ]
-  },
-  {
-    "later_names": [],
-    "opened": null,
-    "closed": null,
-    "fate": null,
-    "today_name": null,
-    "today_summary": null,
-    "story": null,
-    "photos": [],
-    "journey": null,
-    "camera": null,
-    "list_number": null,
-    "location_confidence": "approximate",
-    "sources": [
-      "https://hgl.harvard.edu/catalog/harvard-g3824-p6h1-1879-m3",
-      "https://archive.org/details/ironworksofunite00ameriala",
-      "https://curiosity.lib.harvard.edu/scanned-maps/catalog/44-990099657810203941"
-    ],
     "id": "shoenberger-furnaces",
-    "name_1879": "Shoenberger Furnaces",
+    "name_1879": "Shoenberger, No. 1 and No. 2",
     "list": "blast_furnaces",
+    "list_number": 3,
     "type": "blast_furnace",
     "owner_1879": "Shoenberger, Blair & Co.",
+    "later_names": [],
     "location": [
-      -80.015,
-      40.455
-    ]
+      -80.0138,
+      40.4541
+    ],
+    "location_confidence": "approximate",
+    "opened": null,
+    "closed": null,
+    "fate": null,
+    "today_name": null,
+    "today_summary": null,
+    "story": null,
+    "photos": [],
+    "sources": [
+      "https://hgl.harvard.edu/catalog/harvard-g3824-p6h1-1879-m3",
+      "https://archive.org/details/sim_chiltons-iron-age_1879-05-08_23_19",
+      "https://curiosity.lib.harvard.edu/scanned-maps/catalog/44-990099657810203941"
+    ],
+    "journey": null,
+    "camera": null
   },
   {
+    "id": "superior-furnaces",
+    "name_1879": "Superior, No. 1 and No. 2",
+    "list": "blast_furnaces",
+    "list_number": 4,
+    "type": "blast_furnace",
+    "owner_1879": "Superior Iron Co.",
+    "later_names": [],
+    "location": [
+      -80.0047,
+      40.44875
+    ],
+    "location_confidence": "approximate",
+    "opened": null,
+    "closed": null,
+    "fate": null,
+    "today_name": null,
+    "today_summary": null,
+    "story": null,
+    "photos": [],
+    "sources": [
+      "https://hgl.harvard.edu/catalog/harvard-g3824-p6h1-1879-m3",
+      "https://archive.org/details/sim_chiltons-iron-age_1879-05-08_23_19",
+      "https://curiosity.lib.harvard.edu/scanned-maps/catalog/44-990099657810203941"
+    ],
+    "journey": null,
+    "camera": null
+  },
+  {
+    "id": "clinton-furnace",
+    "name_1879": "Clinton",
+    "list": "blast_furnaces",
+    "list_number": 5,
+    "type": "blast_furnace",
+    "owner_1879": "Graff, Bennett & Co.",
+    "later_names": [],
+    "location": [
+      -80.0028,
+      40.4327
+    ],
+    "location_confidence": "approximate",
+    "opened": null,
+    "closed": null,
+    "fate": null,
+    "today_name": null,
+    "today_summary": null,
+    "story": null,
+    "photos": [],
+    "sources": [
+      "https://hgl.harvard.edu/catalog/harvard-g3824-p6h1-1879-m3",
+      "https://archive.org/details/sim_chiltons-iron-age_1879-05-08_23_19",
+      "https://curiosity.lib.harvard.edu/scanned-maps/catalog/44-990099657810203941"
+    ],
+    "journey": null,
+    "camera": null
+  },
+  {
+    "id": "soho-furnace",
+    "name_1879": "Soho",
+    "list": "blast_furnaces",
+    "list_number": 6,
+    "type": "blast_furnace",
+    "owner_1879": "Moorhead, McCleane & Co.",
+    "later_names": [],
+    "location": [
+      -79.9792,
+      40.43295
+    ],
+    "location_confidence": "approximate",
+    "opened": null,
+    "closed": null,
+    "fate": null,
+    "today_name": null,
+    "today_summary": null,
+    "story": null,
+    "photos": [],
+    "sources": [
+      "https://hgl.harvard.edu/catalog/harvard-g3824-p6h1-1879-m3",
+      "https://archive.org/details/sim_chiltons-iron-age_1879-05-08_23_19",
+      "https://curiosity.lib.harvard.edu/scanned-maps/catalog/44-990099657810203941"
+    ],
+    "journey": null,
+    "camera": null
+  },
+  {
+    "id": "eliza-furnaces",
+    "name_1879": "Eliza, No. 1 and No. 2",
+    "list": "blast_furnaces",
+    "list_number": 7,
+    "type": "blast_furnace",
+    "owner_1879": "Laughlins & Co.",
+    "later_names": [],
+    "location": [
+      -79.96815,
+      40.4391
+    ],
+    "location_confidence": "approximate",
+    "opened": null,
+    "closed": null,
+    "fate": null,
+    "today_name": null,
+    "today_summary": null,
+    "story": null,
+    "photos": [],
+    "sources": [
+      "https://hgl.harvard.edu/catalog/harvard-g3824-p6h1-1879-m3",
+      "https://archive.org/details/sim_chiltons-iron-age_1879-05-08_23_19",
+      "https://curiosity.lib.harvard.edu/scanned-maps/catalog/44-990099657810203941"
+    ],
+    "journey": null,
+    "camera": null
+  },
+  {
+    "id": "vesuvius-rolling-mills",
+    "name_1879": "Vesuvius",
+    "list": "rolling_mills",
+    "list_number": 1,
+    "type": "rolling_mill",
+    "owner_1879": "Lewis, Dalzell & Co.",
+    "later_names": [],
+    "location": [
+      -79.9917,
+      40.4471
+    ],
+    "location_confidence": "approximate",
+    "opened": null,
+    "closed": null,
+    "fate": null,
+    "today_name": null,
+    "today_summary": null,
+    "story": null,
+    "photos": [],
+    "sources": [
+      "https://hgl.harvard.edu/catalog/harvard-g3824-p6h1-1879-m3",
+      "https://archive.org/details/sim_chiltons-iron-age_1879-05-08_23_19",
+      "https://curiosity.lib.harvard.edu/scanned-maps/catalog/44-990099657810203941"
+    ],
+    "journey": null,
+    "camera": null
+  },
+  {
+    "id": "etna-new-rolling-mills",
+    "name_1879": "Etna, New",
+    "list": "rolling_mills",
+    "list_number": 2,
+    "type": "rolling_mill",
+    "owner_1879": "Spang, Chalfant & Co.",
+    "later_names": [],
+    "location": [
+      -79.9474,
+      40.49485
+    ],
+    "location_confidence": "approximate",
+    "opened": null,
+    "closed": null,
+    "fate": null,
+    "today_name": null,
+    "today_summary": null,
+    "story": null,
+    "photos": [],
+    "sources": [
+      "https://hgl.harvard.edu/catalog/harvard-g3824-p6h1-1879-m3",
+      "https://archive.org/details/sim_chiltons-iron-age_1879-05-08_23_19",
+      "https://curiosity.lib.harvard.edu/scanned-maps/catalog/44-990099657810203941"
+    ],
+    "journey": null,
+    "camera": null
+  },
+  {
+    "id": "etna-old-rolling-mills",
+    "name_1879": "Etna, Old",
+    "list": "rolling_mills",
+    "list_number": 3,
+    "type": "rolling_mill",
+    "owner_1879": "Spang, Chalfant & Co.",
+    "later_names": [],
+    "location": [
+      -79.95015,
+      40.4943
+    ],
+    "location_confidence": "approximate",
+    "opened": null,
+    "closed": null,
+    "fate": null,
+    "today_name": null,
+    "today_summary": null,
+    "story": null,
+    "photos": [],
+    "sources": [
+      "https://hgl.harvard.edu/catalog/harvard-g3824-p6h1-1879-m3",
+      "https://archive.org/details/sim_chiltons-iron-age_1879-05-08_23_19",
+      "https://curiosity.lib.harvard.edu/scanned-maps/catalog/44-990099657810203941"
+    ],
+    "journey": null,
+    "camera": null
+  },
+  {
+    "id": "millvale-rolling-mills",
+    "name_1879": "Millvale",
+    "list": "rolling_mills",
+    "list_number": 4,
+    "type": "rolling_mill",
+    "owner_1879": "Graff, Bennett & Co.",
+    "later_names": [],
+    "location": [
+      -80.00095,
+      40.4353
+    ],
+    "location_confidence": "approximate",
+    "opened": null,
+    "closed": null,
+    "fate": null,
+    "today_name": null,
+    "today_summary": null,
+    "story": null,
+    "photos": [],
+    "sources": [
+      "https://hgl.harvard.edu/catalog/harvard-g3824-p6h1-1879-m3",
+      "https://archive.org/details/sim_chiltons-iron-age_1879-05-08_23_19",
+      "https://curiosity.lib.harvard.edu/scanned-maps/catalog/44-990099657810203941"
+    ],
+    "journey": null,
+    "camera": null
+  },
+  {
+    "id": "solar-rolling-mills",
+    "name_1879": "Solar",
+    "list": "rolling_mills",
+    "list_number": 5,
+    "type": "rolling_mill",
+    "owner_1879": "Wm. Clark & Co.",
+    "later_names": [],
+    "location": [
+      -79.9886,
+      40.45215
+    ],
+    "location_confidence": "approximate",
+    "opened": null,
+    "closed": null,
+    "fate": null,
+    "today_name": null,
+    "today_summary": null,
+    "story": null,
+    "photos": [],
+    "sources": [
+      "https://hgl.harvard.edu/catalog/harvard-g3824-p6h1-1879-m3",
+      "https://archive.org/details/sim_chiltons-iron-age_1879-05-08_23_19",
+      "https://curiosity.lib.harvard.edu/scanned-maps/catalog/44-990099657810203941"
+    ],
+    "journey": null,
+    "camera": null
+  },
+  {
+    "id": "union-iron-mills",
+    "name_1879": "Union Iron",
+    "list": "rolling_mills",
+    "list_number": 6,
+    "type": "rolling_mill",
+    "owner_1879": "Carnegie Bros. & Co.",
     "later_names": [
       "Carnegie Steel, Lawrenceville"
     ],
+    "location": [
+      -79.9645,
+      40.4665
+    ],
+    "location_confidence": "approximate",
     "opened": null,
     "closed": null,
     "fate": "redeveloped",
@@ -187,6 +366,11 @@
     "today_summary": "Residential and commercial blocks along the Allegheny in Lawrenceville.",
     "story": "Union Iron Mills, associated with Carnegie Brothers, is listed among rolling mills on the 1879 map along the Allegheny at Lawrenceville. Marker position is approximate from the sheet.",
     "photos": [],
+    "sources": [
+      "https://hgl.harvard.edu/catalog/harvard-g3824-p6h1-1879-m3",
+      "https://archive.org/details/sim_chiltons-iron-age_1879-05-08_23_19",
+      "https://curiosity.lib.harvard.edu/scanned-maps/catalog/44-990099657810203941"
+    ],
     "journey": {
       "chapter": 1,
       "order": 2
@@ -195,36 +379,681 @@
       "zoom": 15.2,
       "bearing": -55,
       "pitch": 40
-    },
-    "list_number": null,
-    "location_confidence": "approximate",
-    "sources": [
-      "https://hgl.harvard.edu/catalog/harvard-g3824-p6h1-1879-m3",
-      "https://archive.org/details/ironworksofunite00ameriala",
-      "https://curiosity.lib.harvard.edu/scanned-maps/catalog/44-990099657810203941"
-    ],
-    "id": "union-iron-mills",
-    "name_1879": "Union Iron Mills",
-    "list": "rolling_mills",
-    "type": "rolling_mill",
-    "owner_1879": "Carnegie Brothers & Co.",
-    "location": [
-      -79.9645,
-      40.4665
-    ]
+    }
   },
   {
+    "id": "fort-pitt-rolling-mills",
+    "name_1879": "Fort Pitt",
+    "list": "rolling_mills",
+    "list_number": 7,
+    "type": "rolling_mill",
+    "owner_1879": "John Graff",
+    "later_names": [],
+    "location": [
+      -80.0094,
+      40.4403
+    ],
+    "location_confidence": "approximate",
+    "opened": null,
+    "closed": null,
+    "fate": null,
+    "today_name": null,
+    "today_summary": null,
+    "story": null,
+    "photos": [],
+    "sources": [
+      "https://hgl.harvard.edu/catalog/harvard-g3824-p6h1-1879-m3",
+      "https://archive.org/details/sim_chiltons-iron-age_1879-05-08_23_19",
+      "https://curiosity.lib.harvard.edu/scanned-maps/catalog/44-990099657810203941"
+    ],
+    "journey": null,
+    "camera": null
+  },
+  {
+    "id": "union-forge-and-iron-rolling-mills",
+    "name_1879": "Union Forge & Iron",
+    "list": "rolling_mills",
+    "list_number": 8,
+    "type": "rolling_mill",
+    "owner_1879": "Wilson, Walker & Co.",
+    "later_names": [],
+    "location": [
+      -80.0108,
+      40.44275
+    ],
+    "location_confidence": "approximate",
+    "opened": null,
+    "closed": null,
+    "fate": null,
+    "today_name": null,
+    "today_summary": null,
+    "story": null,
+    "photos": [],
+    "sources": [
+      "https://hgl.harvard.edu/catalog/harvard-g3824-p6h1-1879-m3",
+      "https://archive.org/details/sim_chiltons-iron-age_1879-05-08_23_19",
+      "https://curiosity.lib.harvard.edu/scanned-maps/catalog/44-990099657810203941"
+    ],
+    "journey": null,
+    "camera": null
+  },
+  {
+    "id": "juniata-rolling-mills",
+    "name_1879": "Juniata",
+    "list": "rolling_mills",
+    "list_number": 9,
+    "type": "rolling_mill",
+    "owner_1879": "Shoenberger & Co.",
+    "later_names": [],
+    "location": [
+      -80.0146,
+      40.4523
+    ],
+    "location_confidence": "approximate",
+    "opened": null,
+    "closed": null,
+    "fate": null,
+    "today_name": null,
+    "today_summary": null,
+    "story": null,
+    "photos": [],
+    "sources": [
+      "https://hgl.harvard.edu/catalog/harvard-g3824-p6h1-1879-m3",
+      "https://archive.org/details/sim_chiltons-iron-age_1879-05-08_23_19",
+      "https://curiosity.lib.harvard.edu/scanned-maps/catalog/44-990099657810203941"
+    ],
+    "journey": null,
+    "camera": null
+  },
+  {
+    "id": "sable-rolling-mills",
+    "name_1879": "Sable",
+    "list": "rolling_mills",
+    "list_number": 10,
+    "type": "rolling_mill",
+    "owner_1879": "Zug & Co.",
+    "later_names": [],
+    "location": [
+      -79.9759,
+      40.45015
+    ],
+    "location_confidence": "approximate",
+    "opened": null,
+    "closed": null,
+    "fate": null,
+    "today_name": null,
+    "today_summary": null,
+    "story": null,
+    "photos": [],
+    "sources": [
+      "https://hgl.harvard.edu/catalog/harvard-g3824-p6h1-1879-m3",
+      "https://archive.org/details/sim_chiltons-iron-age_1879-05-08_23_19",
+      "https://curiosity.lib.harvard.edu/scanned-maps/catalog/44-990099657810203941"
+    ],
+    "journey": null,
+    "camera": null
+  },
+  {
+    "id": "wayne-rolling-mills",
+    "name_1879": "Wayne",
+    "list": "rolling_mills",
+    "list_number": 11,
+    "type": "rolling_mill",
+    "owner_1879": "Brown & Co.",
+    "later_names": [],
+    "location": [
+      -79.98045,
+      40.44815
+    ],
+    "location_confidence": "approximate",
+    "opened": null,
+    "closed": null,
+    "fate": null,
+    "today_name": null,
+    "today_summary": null,
+    "story": null,
+    "photos": [],
+    "sources": [
+      "https://hgl.harvard.edu/catalog/harvard-g3824-p6h1-1879-m3",
+      "https://archive.org/details/sim_chiltons-iron-age_1879-05-08_23_19",
+      "https://curiosity.lib.harvard.edu/scanned-maps/catalog/44-990099657810203941"
+    ],
+    "journey": null,
+    "camera": null
+  },
+  {
+    "id": "star-rolling-mills",
+    "name_1879": "Star",
+    "list": "rolling_mills",
+    "list_number": 12,
+    "type": "rolling_mill",
+    "owner_1879": "Lindsay & McCutcheon",
+    "later_names": [],
+    "location": [
+      -80.0153,
+      40.44985
+    ],
+    "location_confidence": "approximate",
+    "opened": null,
+    "closed": null,
+    "fate": null,
+    "today_name": null,
+    "today_summary": null,
+    "story": null,
+    "photos": [],
+    "sources": [
+      "https://hgl.harvard.edu/catalog/harvard-g3824-p6h1-1879-m3",
+      "https://archive.org/details/sim_chiltons-iron-age_1879-05-08_23_19",
+      "https://curiosity.lib.harvard.edu/scanned-maps/catalog/44-990099657810203941"
+    ],
+    "journey": null,
+    "camera": null
+  },
+  {
+    "id": "superior-rolling-mills",
+    "name_1879": "Superior",
+    "list": "rolling_mills",
+    "list_number": 13,
+    "type": "rolling_mill",
+    "owner_1879": "Andrew Kloman",
+    "later_names": [],
+    "location": [
+      -80.0,
+      40.44585
+    ],
+    "location_confidence": "approximate",
+    "opened": null,
+    "closed": null,
+    "fate": null,
+    "today_name": null,
+    "today_summary": null,
+    "story": null,
+    "photos": [],
+    "sources": [
+      "https://hgl.harvard.edu/catalog/harvard-g3824-p6h1-1879-m3",
+      "https://archive.org/details/sim_chiltons-iron-age_1879-05-08_23_19",
+      "https://curiosity.lib.harvard.edu/scanned-maps/catalog/44-990099657810203941"
+    ],
+    "journey": null,
+    "camera": null
+  },
+  {
+    "id": "allegheny-rolling-mills",
+    "name_1879": "Allegheny",
+    "list": "rolling_mills",
+    "list_number": 14,
+    "type": "rolling_mill",
+    "owner_1879": "Lewis, Oliver & Phillips",
+    "later_names": [],
+    "location": [
+      -80.00455,
+      40.4489
+    ],
+    "location_confidence": "approximate",
+    "opened": null,
+    "closed": null,
+    "fate": null,
+    "today_name": null,
+    "today_summary": null,
+    "story": null,
+    "photos": [],
+    "sources": [
+      "https://hgl.harvard.edu/catalog/harvard-g3824-p6h1-1879-m3",
+      "https://archive.org/details/sim_chiltons-iron-age_1879-05-08_23_19",
+      "https://curiosity.lib.harvard.edu/scanned-maps/catalog/44-990099657810203941"
+    ],
+    "journey": null,
+    "camera": null
+  },
+  {
+    "id": "pittsburgh-forge-rolling-mills",
+    "name_1879": "Pittsburgh Forge",
+    "list": "rolling_mills",
+    "list_number": 15,
+    "type": "rolling_mill",
+    "owner_1879": "Pittsburgh Forge and Iron Co.",
+    "later_names": [],
+    "location": [
+      -80.02075,
+      40.4488
+    ],
+    "location_confidence": "approximate",
+    "opened": null,
+    "closed": null,
+    "fate": null,
+    "today_name": null,
+    "today_summary": null,
+    "story": null,
+    "photos": [],
+    "sources": [
+      "https://hgl.harvard.edu/catalog/harvard-g3824-p6h1-1879-m3",
+      "https://archive.org/details/sim_chiltons-iron-age_1879-05-08_23_19",
+      "https://curiosity.lib.harvard.edu/scanned-maps/catalog/44-990099657810203941"
+    ],
+    "journey": null,
+    "camera": null
+  },
+  {
+    "id": "eagle-rolling-mills",
+    "name_1879": "Eagle",
+    "list": "rolling_mills",
+    "list_number": 16,
+    "type": "rolling_mill",
+    "owner_1879": "Henry Savers",
+    "later_names": [],
+    "location": [
+      -79.99075,
+      40.44605
+    ],
+    "location_confidence": "approximate",
+    "opened": null,
+    "closed": null,
+    "fate": null,
+    "today_name": null,
+    "today_summary": null,
+    "story": null,
+    "photos": [],
+    "sources": [
+      "https://hgl.harvard.edu/catalog/harvard-g3824-p6h1-1879-m3",
+      "https://archive.org/details/sim_chiltons-iron-age_1879-05-08_23_19",
+      "https://curiosity.lib.harvard.edu/scanned-maps/catalog/44-990099657810203941"
+    ],
+    "journey": null,
+    "camera": null
+  },
+  {
+    "id": "pittsbgh-i-works-rolling-mills",
+    "name_1879": "Pittsb'gh I. Works",
+    "list": "rolling_mills",
+    "list_number": 17,
+    "type": "rolling_mill",
+    "owner_1879": "J. Painter & Sons",
+    "later_names": [],
+    "location": [
+      -79.98925,
+      40.44425
+    ],
+    "location_confidence": "approximate",
+    "opened": null,
+    "closed": null,
+    "fate": null,
+    "today_name": null,
+    "today_summary": null,
+    "story": null,
+    "photos": [],
+    "sources": [
+      "https://hgl.harvard.edu/catalog/harvard-g3824-p6h1-1879-m3",
+      "https://archive.org/details/sim_chiltons-iron-age_1879-05-08_23_19",
+      "https://curiosity.lib.harvard.edu/scanned-maps/catalog/44-990099657810203941"
+    ],
+    "journey": null,
+    "camera": null
+  },
+  {
+    "id": "clinton-rolling-mills",
+    "name_1879": "Clinton",
+    "list": "rolling_mills",
+    "list_number": 18,
+    "type": "rolling_mill",
+    "owner_1879": "Graff, Bennett & Co.",
+    "later_names": [],
+    "location": [
+      -80.002,
+      40.43395
+    ],
+    "location_confidence": "approximate",
+    "opened": null,
+    "closed": null,
+    "fate": null,
+    "today_name": null,
+    "today_summary": null,
+    "story": null,
+    "photos": [],
+    "sources": [
+      "https://hgl.harvard.edu/catalog/harvard-g3824-p6h1-1879-m3",
+      "https://archive.org/details/sim_chiltons-iron-age_1879-05-08_23_19",
+      "https://curiosity.lib.harvard.edu/scanned-maps/catalog/44-990099657810203941"
+    ],
+    "journey": null,
+    "camera": null
+  },
+  {
+    "id": "sligo-rolling-mills",
+    "name_1879": "Sligo",
+    "list": "rolling_mills",
+    "list_number": 19,
+    "type": "rolling_mill",
+    "owner_1879": "Phillips, Nimick & Co.",
+    "later_names": [],
+    "location": [
+      -80.0083,
+      40.4383
+    ],
+    "location_confidence": "approximate",
+    "opened": null,
+    "closed": null,
+    "fate": null,
+    "today_name": null,
+    "today_summary": null,
+    "story": null,
+    "photos": [],
+    "sources": [
+      "https://hgl.harvard.edu/catalog/harvard-g3824-p6h1-1879-m3",
+      "https://archive.org/details/sim_chiltons-iron-age_1879-05-08_23_19",
+      "https://curiosity.lib.harvard.edu/scanned-maps/catalog/44-990099657810203941"
+    ],
+    "journey": null,
+    "camera": null
+  },
+  {
+    "id": "glendon-rolling-mills",
+    "name_1879": "Glendon",
+    "list": "rolling_mills",
+    "list_number": 20,
+    "type": "rolling_mill",
+    "owner_1879": "Dilworth, Porter & Co.",
+    "later_names": [],
+    "location": [
+      -79.98985,
+      40.4194
+    ],
+    "location_confidence": "approximate",
+    "opened": null,
+    "closed": null,
+    "fate": null,
+    "today_name": null,
+    "today_summary": null,
+    "story": null,
+    "photos": [],
+    "sources": [
+      "https://hgl.harvard.edu/catalog/harvard-g3824-p6h1-1879-m3",
+      "https://archive.org/details/sim_chiltons-iron-age_1879-05-08_23_19",
+      "https://curiosity.lib.harvard.edu/scanned-maps/catalog/44-990099657810203941"
+    ],
+    "journey": null,
+    "camera": null
+  },
+  {
+    "id": "byers-rolling-mills",
+    "name_1879": "Byers",
+    "list": "rolling_mills",
+    "list_number": 21,
+    "type": "rolling_mill",
+    "owner_1879": "A. M. Byers & Co.",
+    "later_names": [],
+    "location": [
+      -80.015,
+      40.44815
+    ],
+    "location_confidence": "approximate",
+    "opened": null,
+    "closed": null,
+    "fate": null,
+    "today_name": null,
+    "today_summary": null,
+    "story": null,
+    "photos": [],
+    "sources": [
+      "https://hgl.harvard.edu/catalog/harvard-g3824-p6h1-1879-m3",
+      "https://archive.org/details/sim_chiltons-iron-age_1879-05-08_23_19",
+      "https://curiosity.lib.harvard.edu/scanned-maps/catalog/44-990099657810203941"
+    ],
+    "journey": null,
+    "camera": null
+  },
+  {
+    "id": "kensington-rolling-mills",
+    "name_1879": "Kensington",
+    "list": "rolling_mills",
+    "list_number": 22,
+    "type": "rolling_mill",
+    "owner_1879": "Henry Lloyd, Son & Co.",
+    "later_names": [],
+    "location": [
+      -79.9691,
+      40.4606
+    ],
+    "location_confidence": "approximate",
+    "opened": null,
+    "closed": null,
+    "fate": null,
+    "today_name": null,
+    "today_summary": null,
+    "story": null,
+    "photos": [],
+    "sources": [
+      "https://hgl.harvard.edu/catalog/harvard-g3824-p6h1-1879-m3",
+      "https://archive.org/details/sim_chiltons-iron-age_1879-05-08_23_19",
+      "https://curiosity.lib.harvard.edu/scanned-maps/catalog/44-990099657810203941"
+    ],
+    "journey": null,
+    "camera": null
+  },
+  {
+    "id": "monongahela-rolling-mills",
+    "name_1879": "Monongahela",
+    "list": "rolling_mills",
+    "list_number": 23,
+    "type": "rolling_mill",
+    "owner_1879": "Lewis, Oliver & Phillips",
+    "later_names": [],
+    "location": [
+      -79.9838,
+      40.42875
+    ],
+    "location_confidence": "approximate",
+    "opened": null,
+    "closed": null,
+    "fate": null,
+    "today_name": null,
+    "today_summary": null,
+    "story": null,
+    "photos": [],
+    "sources": [
+      "https://hgl.harvard.edu/catalog/harvard-g3824-p6h1-1879-m3",
+      "https://archive.org/details/sim_chiltons-iron-age_1879-05-08_23_19",
+      "https://curiosity.lib.harvard.edu/scanned-maps/catalog/44-990099657810203941"
+    ],
+    "journey": null,
+    "camera": null
+  },
+  {
+    "id": "pennsylvania-rolling-mills",
+    "name_1879": "Pennsylvania",
+    "list": "rolling_mills",
+    "list_number": 24,
+    "type": "rolling_mill",
+    "owner_1879": "Everson, Macrum & Co.",
+    "later_names": [],
+    "location": [
+      -79.96045,
+      40.4347
+    ],
+    "location_confidence": "approximate",
+    "opened": null,
+    "closed": null,
+    "fate": null,
+    "today_name": null,
+    "today_summary": null,
+    "story": null,
+    "photos": [],
+    "sources": [
+      "https://hgl.harvard.edu/catalog/harvard-g3824-p6h1-1879-m3",
+      "https://archive.org/details/sim_chiltons-iron-age_1879-05-08_23_19",
+      "https://curiosity.lib.harvard.edu/scanned-maps/catalog/44-990099657810203941"
+    ],
+    "journey": null,
+    "camera": null
+  },
+  {
+    "id": "birmingham-rolling-mills",
+    "name_1879": "Birmingham",
+    "list": "rolling_mills",
+    "list_number": 25,
+    "type": "rolling_mill",
+    "owner_1879": "Lewis, Oliver & Phillips",
+    "later_names": [],
+    "location": [
+      -79.97895,
+      40.42575
+    ],
+    "location_confidence": "approximate",
+    "opened": null,
+    "closed": null,
+    "fate": null,
+    "today_name": null,
+    "today_summary": null,
+    "story": null,
+    "photos": [],
+    "sources": [
+      "https://hgl.harvard.edu/catalog/harvard-g3824-p6h1-1879-m3",
+      "https://archive.org/details/sim_chiltons-iron-age_1879-05-08_23_19",
+      "https://curiosity.lib.harvard.edu/scanned-maps/catalog/44-990099657810203941"
+    ],
+    "journey": null,
+    "camera": null
+  },
+  {
+    "id": "anchor-rolling-mills",
+    "name_1879": "Anchor",
+    "list": "rolling_mills",
+    "list_number": 26,
+    "type": "rolling_mill",
+    "owner_1879": "Chess, Smyth & Co.",
+    "later_names": [],
+    "location": [
+      -79.98925,
+      40.4309
+    ],
+    "location_confidence": "approximate",
+    "opened": null,
+    "closed": null,
+    "fate": null,
+    "today_name": null,
+    "today_summary": null,
+    "story": null,
+    "photos": [],
+    "sources": [
+      "https://hgl.harvard.edu/catalog/harvard-g3824-p6h1-1879-m3",
+      "https://archive.org/details/sim_chiltons-iron-age_1879-05-08_23_19",
+      "https://curiosity.lib.harvard.edu/scanned-maps/catalog/44-990099657810203941"
+    ],
+    "journey": null,
+    "camera": null
+  },
+  {
+    "id": "soho-rolling-mills",
+    "name_1879": "Soho",
+    "list": "rolling_mills",
+    "list_number": 27,
+    "type": "rolling_mill",
+    "owner_1879": "Moorhead & Co.",
+    "later_names": [],
+    "location": [
+      -79.97785,
+      40.4311
+    ],
+    "location_confidence": "approximate",
+    "opened": null,
+    "closed": null,
+    "fate": null,
+    "today_name": null,
+    "today_summary": null,
+    "story": null,
+    "photos": [],
+    "sources": [
+      "https://hgl.harvard.edu/catalog/harvard-g3824-p6h1-1879-m3",
+      "https://archive.org/details/sim_chiltons-iron-age_1879-05-08_23_19",
+      "https://curiosity.lib.harvard.edu/scanned-maps/catalog/44-990099657810203941"
+    ],
+    "journey": null,
+    "camera": null
+  },
+  {
+    "id": "ormsby-rolling-mills",
+    "name_1879": "Ormsby",
+    "list": "rolling_mills",
+    "list_number": 28,
+    "type": "rolling_mill",
+    "owner_1879": "Boatman's Insurance Co.",
+    "later_names": [],
+    "location": [
+      -79.97,
+      40.42045
+    ],
+    "location_confidence": "approximate",
+    "opened": null,
+    "closed": null,
+    "fate": null,
+    "today_name": null,
+    "today_summary": null,
+    "story": null,
+    "photos": [],
+    "sources": [
+      "https://hgl.harvard.edu/catalog/harvard-g3824-p6h1-1879-m3",
+      "https://archive.org/details/sim_chiltons-iron-age_1879-05-08_23_19",
+      "https://curiosity.lib.harvard.edu/scanned-maps/catalog/44-990099657810203941"
+    ],
+    "journey": null,
+    "camera": null
+  },
+  {
+    "id": "keystone-rolling-mills",
+    "name_1879": "Keystone",
+    "list": "rolling_mills",
+    "list_number": 29,
+    "type": "rolling_mill",
+    "owner_1879": "National Tube Works",
+    "later_names": [],
+    "location": [
+      -79.9712,
+      40.43925
+    ],
+    "location_confidence": "approximate",
+    "opened": null,
+    "closed": null,
+    "fate": null,
+    "today_name": null,
+    "today_summary": null,
+    "story": null,
+    "photos": [],
+    "sources": [
+      "https://hgl.harvard.edu/catalog/harvard-g3824-p6h1-1879-m3",
+      "https://archive.org/details/sim_chiltons-iron-age_1879-05-08_23_19",
+      "https://curiosity.lib.harvard.edu/scanned-maps/catalog/44-990099657810203941"
+    ],
+    "journey": null,
+    "camera": null
+  },
+  {
+    "id": "american-iron-works",
+    "name_1879": "American",
+    "list": "rolling_mills",
+    "list_number": 30,
+    "type": "rolling_mill",
+    "owner_1879": "Jones & Laughlins",
     "later_names": [
       "J&L Pittsburgh Works",
       "LTV South Side Works"
     ],
+    "location": [
+      -79.9659,
+      40.4292
+    ],
+    "location_confidence": "approximate",
     "opened": null,
     "closed": 1985,
     "fate": "redeveloped",
     "today_name": "SouthSide Works",
     "today_summary": "A mixed-use riverfront district on the former mill site.",
-    "story": "Jones & Laughlins' American Iron Works appears on the 1879 sheet on the south bank of the Monongahela. After steelmaking ended, the site became SouthSide Works. Location on this map is approximate.",
+    "story": "Jones & Laughlins' American works appears on the 1879 sheet on the south bank of the Monongahela. After steelmaking ended, the site became SouthSide Works. Location on this map is approximate.",
     "photos": [],
+    "sources": [
+      "https://hgl.harvard.edu/catalog/harvard-g3824-p6h1-1879-m3",
+      "https://archive.org/details/sim_chiltons-iron-age_1879-05-08_23_19",
+      "https://curiosity.lib.harvard.edu/scanned-maps/catalog/44-990099657810203941",
+      "https://www.ura.org/pages/southside-works"
+    ],
     "journey": {
       "chapter": 2,
       "order": 1
@@ -233,27 +1062,21 @@
       "zoom": 15.5,
       "bearing": -30,
       "pitch": 45
-    },
-    "list_number": null,
-    "location_confidence": "approximate",
-    "sources": [
-      "https://hgl.harvard.edu/catalog/harvard-g3824-p6h1-1879-m3",
-      "https://archive.org/details/ironworksofunite00ameriala",
-      "https://curiosity.lib.harvard.edu/scanned-maps/catalog/44-990099657810203941",
-      "https://www.ura.org/pages/southside-works"
-    ],
-    "id": "american-iron-works",
-    "name_1879": "American Iron Works",
-    "list": "rolling_mills",
-    "type": "rolling_mill",
-    "owner_1879": "Jones & Laughlins",
-    "location": [
-      -79.965,
-      40.428
-    ]
+    }
   },
   {
+    "id": "pitts-bolt-works-rolling-mills",
+    "name_1879": "Pitts. Bolt Works",
+    "list": "rolling_mills",
+    "list_number": 31,
+    "type": "rolling_mill",
+    "owner_1879": "By Creditors",
     "later_names": [],
+    "location": [
+      -79.9744,
+      40.43395
+    ],
+    "location_confidence": "approximate",
     "opened": null,
     "closed": null,
     "fate": null,
@@ -261,27 +1084,27 @@
     "today_summary": null,
     "story": null,
     "photos": [],
-    "journey": null,
-    "camera": null,
-    "list_number": null,
-    "location_confidence": "approximate",
     "sources": [
       "https://hgl.harvard.edu/catalog/harvard-g3824-p6h1-1879-m3",
-      "https://archive.org/details/ironworksofunite00ameriala",
+      "https://archive.org/details/sim_chiltons-iron-age_1879-05-08_23_19",
       "https://curiosity.lib.harvard.edu/scanned-maps/catalog/44-990099657810203941"
     ],
-    "id": "clinton-millvale-rolling-mills",
-    "name_1879": "Clinton and Millvale Rolling Mills",
-    "list": "rolling_mills",
-    "type": "rolling_mill",
-    "owner_1879": "Graff, Bennett & Co.",
-    "location": [
-      -80.002,
-      40.435
-    ]
+    "journey": null,
+    "camera": null
   },
   {
+    "id": "u-s-i-and-t-p-wks-rolling-mills",
+    "name_1879": "U. S. I. & T. P. Wks",
+    "list": "rolling_mills",
+    "list_number": 32,
+    "type": "rolling_mill",
+    "owner_1879": "U. S. Iron and Tin Plate Co.",
     "later_names": [],
+    "location": [
+      -79.9612,
+      40.43075
+    ],
+    "location_confidence": "approximate",
     "opened": null,
     "closed": null,
     "fate": null,
@@ -289,27 +1112,27 @@
     "today_summary": null,
     "story": null,
     "photos": [],
-    "journey": null,
-    "camera": null,
-    "list_number": null,
-    "location_confidence": "approximate",
     "sources": [
       "https://hgl.harvard.edu/catalog/harvard-g3824-p6h1-1879-m3",
-      "https://archive.org/details/ironworksofunite00ameriala",
+      "https://archive.org/details/sim_chiltons-iron-age_1879-05-08_23_19",
       "https://curiosity.lib.harvard.edu/scanned-maps/catalog/44-990099657810203941"
     ],
-    "id": "etna-rolling-mill",
-    "name_1879": "Etna Rolling Mill",
-    "list": "rolling_mills",
-    "type": "rolling_mill",
-    "owner_1879": "Spang, Chalfant & Co.",
-    "location": [
-      -79.948,
-      40.495
-    ]
+    "journey": null,
+    "camera": null
   },
   {
+    "id": "national-tube-works-co-rolling-mills",
+    "name_1879": "National Tube Works Co.",
+    "list": "rolling_mills",
+    "list_number": 33,
+    "type": "rolling_mill",
+    "owner_1879": "National Tube Works Co.",
     "later_names": [],
+    "location": [
+      -79.95605,
+      40.42425
+    ],
+    "location_confidence": "approximate",
     "opened": null,
     "closed": null,
     "fate": null,
@@ -317,27 +1140,27 @@
     "today_summary": null,
     "story": null,
     "photos": [],
-    "journey": null,
-    "camera": null,
-    "list_number": null,
-    "location_confidence": "approximate",
     "sources": [
       "https://hgl.harvard.edu/catalog/harvard-g3824-p6h1-1879-m3",
-      "https://archive.org/details/ironworksofunite00ameriala",
+      "https://archive.org/details/sim_chiltons-iron-age_1879-05-08_23_19",
       "https://curiosity.lib.harvard.edu/scanned-maps/catalog/44-990099657810203941"
     ],
-    "id": "fort-pitt-iron-and-steel-works",
-    "name_1879": "Fort Pitt Iron and Steel Works",
+    "journey": null,
+    "camera": null
+  },
+  {
+    "id": "crescent-steel-works",
+    "name_1879": "Crescent",
     "list": "steel_works",
+    "list_number": 1,
     "type": "steel_works",
-    "owner_1879": "Reese, Graff & Woods",
-    "location": [
-      -80.01,
-      40.44
-    ]
-  },
-  {
+    "owner_1879": "Miller, Metcalf & Parkin",
     "later_names": [],
+    "location": [
+      -79.9841,
+      40.4444
+    ],
+    "location_confidence": "approximate",
     "opened": null,
     "closed": null,
     "fate": null,
@@ -345,27 +1168,167 @@
     "today_summary": null,
     "story": null,
     "photos": [],
-    "journey": null,
-    "camera": null,
-    "list_number": null,
-    "location_confidence": "approximate",
     "sources": [
       "https://hgl.harvard.edu/catalog/harvard-g3824-p6h1-1879-m3",
-      "https://archive.org/details/ironworksofunite00ameriala",
+      "https://archive.org/details/sim_chiltons-iron-age_1879-05-08_23_19",
       "https://curiosity.lib.harvard.edu/scanned-maps/catalog/44-990099657810203941"
     ],
-    "id": "juniata-iron-works",
-    "name_1879": "Juniata Iron Works",
-    "list": "rolling_mills",
-    "type": "rolling_mill",
+    "journey": null,
+    "camera": null
+  },
+  {
+    "id": "fort-pitt-steel-works",
+    "name_1879": "Fort Pitt",
+    "list": "steel_works",
+    "list_number": 2,
+    "type": "steel_works",
+    "owner_1879": "John Graff",
+    "later_names": [],
+    "location": [
+      -80.00985,
+      40.4391
+    ],
+    "location_confidence": "approximate",
+    "opened": null,
+    "closed": null,
+    "fate": null,
+    "today_name": null,
+    "today_summary": null,
+    "story": null,
+    "photos": [],
+    "sources": [
+      "https://hgl.harvard.edu/catalog/harvard-g3824-p6h1-1879-m3",
+      "https://archive.org/details/sim_chiltons-iron-age_1879-05-08_23_19",
+      "https://curiosity.lib.harvard.edu/scanned-maps/catalog/44-990099657810203941"
+    ],
+    "journey": null,
+    "camera": null
+  },
+  {
+    "id": "black-diamond-steel-works",
+    "name_1879": "Black Diamond",
+    "list": "steel_works",
+    "list_number": 3,
+    "type": "steel_works",
+    "owner_1879": "Park, Brother & Co.",
+    "later_names": [],
+    "location": [
+      -79.9808,
+      40.44715
+    ],
+    "location_confidence": "approximate",
+    "opened": null,
+    "closed": null,
+    "fate": null,
+    "today_name": null,
+    "today_summary": null,
+    "story": null,
+    "photos": [],
+    "sources": [
+      "https://hgl.harvard.edu/catalog/harvard-g3824-p6h1-1879-m3",
+      "https://archive.org/details/sim_chiltons-iron-age_1879-05-08_23_19",
+      "https://curiosity.lib.harvard.edu/scanned-maps/catalog/44-990099657810203941"
+    ],
+    "journey": null,
+    "camera": null
+  },
+  {
+    "id": "pittsbrgh-st-cast-steel-works",
+    "name_1879": "Pittsb'rgh St. Cast.",
+    "list": "steel_works",
+    "list_number": 4,
+    "type": "steel_works",
+    "owner_1879": "Pittsburgh Steel Casting Co.",
+    "later_names": [],
+    "location": [
+      -79.978,
+      40.44425
+    ],
+    "location_confidence": "approximate",
+    "opened": null,
+    "closed": null,
+    "fate": null,
+    "today_name": null,
+    "today_summary": null,
+    "story": null,
+    "photos": [],
+    "sources": [
+      "https://hgl.harvard.edu/catalog/harvard-g3824-p6h1-1879-m3",
+      "https://archive.org/details/sim_chiltons-iron-age_1879-05-08_23_19",
+      "https://curiosity.lib.harvard.edu/scanned-maps/catalog/44-990099657810203941"
+    ],
+    "journey": null,
+    "camera": null
+  },
+  {
+    "id": "hussey-binns-and-co-steel-works",
+    "name_1879": "Hussey, Binns & Co.",
+    "list": "steel_works",
+    "list_number": 5,
+    "type": "steel_works",
+    "owner_1879": "Hussey, Binns & Co.",
+    "later_names": [],
+    "location": [
+      -79.97545,
+      40.4477
+    ],
+    "location_confidence": "approximate",
+    "opened": null,
+    "closed": null,
+    "fate": null,
+    "today_name": null,
+    "today_summary": null,
+    "story": null,
+    "photos": [],
+    "sources": [
+      "https://hgl.harvard.edu/catalog/harvard-g3824-p6h1-1879-m3",
+      "https://archive.org/details/sim_chiltons-iron-age_1879-05-08_23_19",
+      "https://curiosity.lib.harvard.edu/scanned-maps/catalog/44-990099657810203941"
+    ],
+    "journey": null,
+    "camera": null
+  },
+  {
+    "id": "hussey-howe-and-co-steel-works",
+    "name_1879": "Hussey, Howe & Co.",
+    "list": "steel_works",
+    "list_number": 6,
+    "type": "steel_works",
+    "owner_1879": "Hussey, Howe & Co.",
+    "later_names": [],
+    "location": [
+      -79.97415,
+      40.4458
+    ],
+    "location_confidence": "approximate",
+    "opened": null,
+    "closed": null,
+    "fate": null,
+    "today_name": null,
+    "today_summary": null,
+    "story": null,
+    "photos": [],
+    "sources": [
+      "https://hgl.harvard.edu/catalog/harvard-g3824-p6h1-1879-m3",
+      "https://archive.org/details/sim_chiltons-iron-age_1879-05-08_23_19",
+      "https://curiosity.lib.harvard.edu/scanned-maps/catalog/44-990099657810203941"
+    ],
+    "journey": null,
+    "camera": null
+  },
+  {
+    "id": "juniata-steel-works",
+    "name_1879": "Juniata",
+    "list": "steel_works",
+    "list_number": 6.5,
+    "type": "steel_works",
     "owner_1879": "Shoenberger & Co.",
+    "later_names": [],
     "location": [
       -80.014,
       40.452
-    ]
-  },
-  {
-    "later_names": [],
+    ],
+    "location_confidence": "approximate",
     "opened": null,
     "closed": null,
     "fate": null,
@@ -373,27 +1336,27 @@
     "today_summary": null,
     "story": null,
     "photos": [],
-    "journey": null,
-    "camera": null,
-    "list_number": null,
-    "location_confidence": "approximate",
     "sources": [
       "https://hgl.harvard.edu/catalog/harvard-g3824-p6h1-1879-m3",
-      "https://archive.org/details/ironworksofunite00ameriala",
+      "https://archive.org/details/sim_chiltons-iron-age_1879-05-08_23_19",
       "https://curiosity.lib.harvard.edu/scanned-maps/catalog/44-990099657810203941"
     ],
-    "id": "kensington-rolling-mill",
-    "name_1879": "Kensington Rolling Mill",
-    "list": "rolling_mills",
-    "type": "rolling_mill",
-    "owner_1879": "H. Lloyd, Son & Co.",
-    "location": [
-      -79.97,
-      40.46
-    ]
+    "journey": null,
+    "camera": null
   },
   {
+    "id": "wayne-steel-works",
+    "name_1879": "Wayne",
+    "list": "steel_works",
+    "list_number": 7,
+    "type": "steel_works",
+    "owner_1879": "Brown & Co.",
     "later_names": [],
+    "location": [
+      -79.9812,
+      40.4489
+    ],
+    "location_confidence": "approximate",
     "opened": null,
     "closed": null,
     "fate": null,
@@ -401,27 +1364,27 @@
     "today_summary": null,
     "story": null,
     "photos": [],
-    "journey": null,
-    "camera": null,
-    "list_number": null,
-    "location_confidence": "approximate",
     "sources": [
       "https://hgl.harvard.edu/catalog/harvard-g3824-p6h1-1879-m3",
-      "https://archive.org/details/ironworksofunite00ameriala",
+      "https://archive.org/details/sim_chiltons-iron-age_1879-05-08_23_19",
       "https://curiosity.lib.harvard.edu/scanned-maps/catalog/44-990099657810203941"
     ],
-    "id": "pittsburgh-forge-and-iron",
-    "name_1879": "Pittsburgh Forge and Iron Co.",
-    "list": "rolling_mills",
-    "type": "rolling_mill",
-    "owner_1879": "Pittsburgh Forge and Iron Co.",
-    "location": [
-      -80.02,
-      40.45
-    ]
+    "journey": null,
+    "camera": null
   },
   {
+    "id": "nellis-agricultural-steel-works",
+    "name_1879": "Nellis Agricultural",
+    "list": "steel_works",
+    "list_number": 8,
+    "type": "steel_works",
+    "owner_1879": "A. J. Nellis",
     "later_names": [],
+    "location": [
+      -79.97045,
+      40.4429
+    ],
+    "location_confidence": "approximate",
     "opened": null,
     "closed": null,
     "fate": null,
@@ -429,27 +1392,27 @@
     "today_summary": null,
     "story": null,
     "photos": [],
-    "journey": null,
-    "camera": null,
-    "list_number": null,
-    "location_confidence": "approximate",
     "sources": [
       "https://hgl.harvard.edu/catalog/harvard-g3824-p6h1-1879-m3",
-      "https://archive.org/details/ironworksofunite00ameriala",
+      "https://archive.org/details/sim_chiltons-iron-age_1879-05-08_23_19",
       "https://curiosity.lib.harvard.edu/scanned-maps/catalog/44-990099657810203941"
     ],
-    "id": "pittsburgh-iron-works",
-    "name_1879": "Pittsburgh Iron Works",
-    "list": "rolling_mills",
-    "type": "rolling_mill",
-    "owner_1879": "Jacob Painter & Sons",
-    "location": [
-      -79.99,
-      40.445
-    ]
+    "journey": null,
+    "camera": null
   },
   {
+    "id": "la-belle-steel-works",
+    "name_1879": "La Belle",
+    "list": "steel_works",
+    "list_number": 9,
+    "type": "steel_works",
+    "owner_1879": "Smith, Sutton & Co.",
     "later_names": [],
+    "location": [
+      -79.9597,
+      40.4326
+    ],
+    "location_confidence": "approximate",
     "opened": null,
     "closed": null,
     "fate": null,
@@ -457,55 +1420,27 @@
     "today_summary": null,
     "story": null,
     "photos": [],
-    "journey": null,
-    "camera": null,
-    "list_number": null,
-    "location_confidence": "approximate",
     "sources": [
       "https://hgl.harvard.edu/catalog/harvard-g3824-p6h1-1879-m3",
-      "https://archive.org/details/ironworksofunite00ameriala",
+      "https://archive.org/details/sim_chiltons-iron-age_1879-05-08_23_19",
       "https://curiosity.lib.harvard.edu/scanned-maps/catalog/44-990099657810203941"
     ],
-    "id": "sable-iron-and-nail-works",
-    "name_1879": "Sable Iron and Nail Works",
-    "list": "rolling_mills",
-    "type": "rolling_mill",
-    "owner_1879": "Zug & Co.",
+    "journey": null,
+    "camera": null
+  },
+  {
+    "id": "sheffield-steel-works",
+    "name_1879": "Sheffield",
+    "list": "steel_works",
+    "list_number": 10,
+    "type": "steel_works",
+    "owner_1879": "Singer, Nimick & Co.",
+    "later_names": [],
     "location": [
-      -79.975,
+      -79.958,
       40.43
-    ]
-  },
-  {
-    "later_names": [],
-    "opened": null,
-    "closed": null,
-    "fate": null,
-    "today_name": null,
-    "today_summary": null,
-    "story": null,
-    "photos": [],
-    "journey": null,
-    "camera": null,
-    "list_number": null,
+    ],
     "location_confidence": "approximate",
-    "sources": [
-      "https://hgl.harvard.edu/catalog/harvard-g3824-p6h1-1879-m3",
-      "https://archive.org/details/ironworksofunite00ameriala",
-      "https://curiosity.lib.harvard.edu/scanned-maps/catalog/44-990099657810203941"
-    ],
-    "id": "birmingham-iron-works",
-    "name_1879": "Birmingham Iron Works",
-    "list": "rolling_mills",
-    "type": "rolling_mill",
-    "owner_1879": "McKnight, Duncan & Co.",
-    "location": [
-      -79.98,
-      40.425
-    ]
-  },
-  {
-    "later_names": [],
     "opened": null,
     "closed": null,
     "fate": null,
@@ -513,27 +1448,27 @@
     "today_summary": null,
     "story": null,
     "photos": [],
+    "sources": [
+      "https://hgl.harvard.edu/catalog/harvard-g3824-p6h1-1879-m3",
+      "https://archive.org/details/sim_chiltons-iron-age_1879-05-08_23_19",
+      "https://curiosity.lib.harvard.edu/scanned-maps/catalog/44-990099657810203941"
+    ],
     "journey": null,
-    "camera": null,
-    "list_number": null,
+    "camera": null
+  },
+  {
+    "id": "pittsburgh-steel-works",
+    "name_1879": "Pittsburgh",
+    "list": "steel_works",
+    "list_number": 11,
+    "type": "steel_works",
+    "owner_1879": "Anderson & Co.",
+    "later_names": [],
+    "location": [
+      -79.9709,
+      40.44045
+    ],
     "location_confidence": "approximate",
-    "sources": [
-      "https://hgl.harvard.edu/catalog/harvard-g3824-p6h1-1879-m3",
-      "https://archive.org/details/ironworksofunite00ameriala",
-      "https://curiosity.lib.harvard.edu/scanned-maps/catalog/44-990099657810203941"
-    ],
-    "id": "glendon-rolling-mill",
-    "name_1879": "Glendon Rolling Mill",
-    "list": "rolling_mills",
-    "type": "rolling_mill",
-    "owner_1879": "Dilworth, Porter & Co.",
-    "location": [
-      -79.99,
-      40.42
-    ]
-  },
-  {
-    "later_names": [],
     "opened": null,
     "closed": null,
     "fate": null,
@@ -541,139 +1476,27 @@
     "today_summary": null,
     "story": null,
     "photos": [],
-    "journey": null,
-    "camera": null,
-    "list_number": null,
-    "location_confidence": "approximate",
     "sources": [
       "https://hgl.harvard.edu/catalog/harvard-g3824-p6h1-1879-m3",
-      "https://archive.org/details/ironworksofunite00ameriala",
+      "https://archive.org/details/sim_chiltons-iron-age_1879-05-08_23_19",
       "https://curiosity.lib.harvard.edu/scanned-maps/catalog/44-990099657810203941"
     ],
-    "id": "pennsylvania-iron-works",
-    "name_1879": "Pennsylvania Iron Works",
-    "list": "rolling_mills",
-    "type": "rolling_mill",
-    "owner_1879": "Everson, Macrum & Co.",
-    "location": [
-      -79.96,
-      40.435
-    ]
+    "journey": null,
+    "camera": null
   },
   {
+    "id": "anderson-steel-works",
+    "name_1879": "Anderson",
+    "list": "steel_works",
+    "list_number": 12,
+    "type": "steel_works",
+    "owner_1879": "Anderson & Co.",
     "later_names": [],
-    "opened": null,
-    "closed": null,
-    "fate": null,
-    "today_name": null,
-    "today_summary": null,
-    "story": null,
-    "photos": [],
-    "journey": null,
-    "camera": null,
-    "list_number": null,
-    "location_confidence": "approximate",
-    "sources": [
-      "https://hgl.harvard.edu/catalog/harvard-g3824-p6h1-1879-m3",
-      "https://archive.org/details/ironworksofunite00ameriala",
-      "https://curiosity.lib.harvard.edu/scanned-maps/catalog/44-990099657810203941"
-    ],
-    "id": "keystone-iron-works",
-    "name_1879": "Keystone Iron Works",
-    "list": "rolling_mills",
-    "type": "rolling_mill",
-    "owner_1879": "Glass, Neely & Co.",
     "location": [
-      -79.97,
-      40.44
-    ]
-  },
-  {
-    "later_names": [],
-    "opened": null,
-    "closed": null,
-    "fate": null,
-    "today_name": null,
-    "today_summary": null,
-    "story": null,
-    "photos": [],
-    "journey": null,
-    "camera": null,
-    "list_number": null,
-    "location_confidence": "uncertain",
-    "sources": [
-      "https://hgl.harvard.edu/catalog/harvard-g3824-p6h1-1879-m3",
-      "https://archive.org/details/ironworksofunite00ameriala",
-      "https://curiosity.lib.harvard.edu/scanned-maps/catalog/44-990099657810203941"
-    ],
-    "id": "star-iron-works",
-    "name_1879": "Star Iron Works",
-    "list": "rolling_mills",
-    "type": "rolling_mill",
-    "owner_1879": "(Allegheny City)",
-    "location": [
-      -80.015,
-      40.45
-    ]
-  },
-  {
-    "later_names": [],
-    "opened": null,
-    "closed": null,
-    "fate": null,
-    "today_name": null,
-    "today_summary": null,
-    "story": null,
-    "photos": [],
-    "journey": null,
-    "camera": null,
-    "list_number": null,
-    "location_confidence": "approximate",
-    "sources": [
-      "https://hgl.harvard.edu/catalog/harvard-g3824-p6h1-1879-m3",
-      "https://archive.org/details/ironworksofunite00ameriala",
-      "https://curiosity.lib.harvard.edu/scanned-maps/catalog/44-990099657810203941"
-    ],
-    "id": "ormsby-iron-works",
-    "name_1879": "Ormsby Iron Works",
-    "list": "rolling_mills",
-    "type": "rolling_mill",
-    "owner_1879": "Wharton, Brothers & Co.",
-    "location": [
-      -79.97,
-      40.42
-    ]
-  },
-  {
-    "later_names": [],
-    "opened": null,
-    "closed": null,
-    "fate": null,
-    "today_name": null,
-    "today_summary": null,
-    "story": null,
-    "photos": [],
-    "journey": null,
-    "camera": null,
-    "list_number": null,
-    "location_confidence": "uncertain",
-    "sources": [
-      "https://hgl.harvard.edu/catalog/harvard-g3824-p6h1-1879-m3",
-      "https://archive.org/details/ironworksofunite00ameriala",
-      "https://curiosity.lib.harvard.edu/scanned-maps/catalog/44-990099657810203941"
-    ],
-    "id": "eagle-rolling-mill",
-    "name_1879": "Eagle Rolling Mill",
-    "list": "rolling_mills",
-    "type": "rolling_mill",
-    "owner_1879": "Mullen & Maloney",
-    "location": [
-      -79.985,
+      -79.96905,
       40.438
-    ]
-  },
-  {
-    "later_names": [],
+    ],
+    "location_confidence": "approximate",
     "opened": null,
     "closed": null,
     "fate": null,
@@ -681,27 +1504,27 @@
     "today_summary": null,
     "story": null,
     "photos": [],
-    "journey": null,
-    "camera": null,
-    "list_number": null,
-    "location_confidence": "uncertain",
     "sources": [
       "https://hgl.harvard.edu/catalog/harvard-g3824-p6h1-1879-m3",
-      "https://archive.org/details/ironworksofunite00ameriala",
+      "https://archive.org/details/sim_chiltons-iron-age_1879-05-08_23_19",
       "https://curiosity.lib.harvard.edu/scanned-maps/catalog/44-990099657810203941"
     ],
-    "id": "anchor-nail-and-tack-works",
-    "name_1879": "Anchor Nail and Tack Works",
-    "list": "rolling_mills",
-    "type": "rolling_mill",
-    "owner_1879": "Chess, Smyth & Co.",
-    "location": [
-      -79.99,
-      40.43
-    ]
+    "journey": null,
+    "camera": null
   },
   {
+    "id": "blair-steel-works",
+    "name_1879": "Blair",
+    "list": "steel_works",
+    "list_number": 13,
+    "type": "steel_works",
+    "owner_1879": "Blair Iron & Steel Co.",
     "later_names": [],
+    "location": [
+      -79.9506,
+      40.40895
+    ],
+    "location_confidence": "approximate",
     "opened": null,
     "closed": null,
     "fate": null,
@@ -709,23 +1532,40 @@
     "today_summary": null,
     "story": null,
     "photos": [],
-    "journey": null,
-    "camera": null,
-    "list_number": null,
-    "location_confidence": "uncertain",
     "sources": [
       "https://hgl.harvard.edu/catalog/harvard-g3824-p6h1-1879-m3",
-      "https://archive.org/details/ironworksofunite00ameriala",
+      "https://archive.org/details/sim_chiltons-iron-age_1879-05-08_23_19",
       "https://curiosity.lib.harvard.edu/scanned-maps/catalog/44-990099657810203941"
     ],
-    "id": "allegheny-and-monongahela-iron-works",
-    "name_1879": "Allegheny and Monongahela Iron Works",
-    "list": "rolling_mills",
-    "type": "rolling_mill",
-    "owner_1879": "Lewis, Oliver & Phillips",
+    "journey": null,
+    "camera": null
+  },
+  {
+    "id": "pitt-steel-works",
+    "name_1879": "Pitt",
+    "list": "steel_works",
+    "list_number": 15,
+    "type": "steel_works",
+    "owner_1879": "Isaac Jones",
+    "later_names": [],
     "location": [
-      -80.0,
-      40.445
-    ]
+      -79.96425,
+      40.4359
+    ],
+    "location_confidence": "approximate",
+    "opened": null,
+    "closed": null,
+    "fate": null,
+    "today_name": null,
+    "today_summary": null,
+    "story": null,
+    "photos": [],
+    "sources": [
+      "https://hgl.harvard.edu/catalog/harvard-g3824-p6h1-1879-m3",
+      "https://archive.org/details/sim_chiltons-iron-age_1879-05-08_23_19",
+      "https://curiosity.lib.harvard.edu/scanned-maps/catalog/44-990099657810203941"
+    ],
+    "journey": null,
+    "camera": null
   }
 ]
