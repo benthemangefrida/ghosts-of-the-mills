@@ -25,6 +25,11 @@ test('the journey has at least three stops', () => {
   expect(journey.length).toBeGreaterThanOrEqual(3);
 });
 
+test('missing historic tiles return a not-found response', async ({ request }) => {
+  const response = await request.get('/tiles/1879/17/0/0.png');
+  expect(response.status()).toBe(404);
+});
+
 test('a fresh visit keeps the opening visible until the reader scrolls', async ({ page }) => {
   await page.goto('/');
   await expect(page.locator('.site-marker')).toHaveCount(journey.length);

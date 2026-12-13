@@ -54,6 +54,8 @@
       pitch: map.getPitch(),
       padding: map.getPadding(),
     });
+    // Paint this camera now rather than one animation frame behind the primary map.
+    historicMap.redraw();
   }
 
   function onMapError(event: { error?: Error }) {
