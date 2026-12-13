@@ -1,0 +1,52 @@
+{
+  "id": "pittsburgh-forge-rolling-mills",
+  "audited": "2026-12-13",
+  "fields": {
+    "closed": {
+      "status": "unresolved",
+      "value": null,
+      "sources": [],
+      "checked": [
+        "https://archive.org/details/ironworksofunite00ameriala",
+        "https://archive.org/details/directoryofirons1418unse",
+        "https://archive.org/details/directoryofirons1619unse",
+        "https://archive.org/details/directoryofirons2019unse",
+        "https://archive.org/details/alleghenycountys00thur"
+      ],
+      "note": "Still working in the last directory read; no later source found. AISA/AISI Directory of Iron and Steel Works 1898 (p. 123): 'Pittsburgh Forge and Iron Company, Tenth st. near Penn ave., Pittsburgh. Works in the ninth ward, Allegheny. Built in 1864'. 1926 (p. 284): 'PITTSBURGH FORGE & IRON CO. ... Inc. 1867; reinc. 1919 in Pennsylvania ... Works at North Side, Pittsburgh, Pa.: blt. 1864; 27 single puddling fur.', listed as a going works. Thurston 1888 (p. 150) has the company putting up its works 'in Allegheny city' in 1864. One web search for the later history returned nothing usable."
+    },
+    "fate": {
+      "status": "unresolved",
+      "value": null,
+      "sources": [],
+      "checked": [
+        "https://archive.org/details/directoryofirons1418unse",
+        "https://archive.org/details/directoryofirons2019unse",
+        "https://archive.org/details/alleghenycountys00thur"
+      ],
+      "note": "No source read ties the works site in the ninth ward of Allegheny (North Side) to a present-day occupant or use. The Tenth Street and Penn Avenue address in the directories is the company office, not the works."
+    },
+    "today_name": {
+      "status": "unresolved",
+      "value": null,
+      "sources": [],
+      "checked": [
+        "https://archive.org/details/directoryofirons1418unse",
+        "https://archive.org/details/directoryofirons2019unse",
+        "https://archive.org/details/alleghenycountys00thur"
+      ],
+      "note": "No source read ties the works site in the ninth ward of Allegheny (North Side) to a present-day occupant or use. The Tenth Street and Penn Avenue address in the directories is the company office, not the works."
+    },
+    "today_summary": {
+      "status": "unresolved",
+      "value": null,
+      "sources": [],
+      "checked": [
+        "https://archive.org/details/directoryofirons1418unse",
+        "https://archive.org/details/directoryofirons2019unse",
+        "https://archive.org/details/alleghenycountys00thur"
+      ],
+      "note": "No source read ties the works site in the ninth ward of Allegheny (North Side) to a present-day occupant or use. The Tenth Street and Penn Avenue address in the directories is the company office, not the works."
+    }
+  }
+}

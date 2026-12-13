@@ -7,6 +7,8 @@ One-time and CI scripts (Python/GDAL + Node):
 | `tile-historic-map.py` | Reproject GeoTIFF → Web Mercator, XYZ z11–17 under `public/tiles/1879/` | 1 |
 | `package-pmtiles.sh` | Optional: pack XYZ folder → single `.pmtiles` (needs `pmtiles` CLI) | 8 |
 | `validate-sites.mjs` | Fail on missing sources/rights, long stories, bad coords | 2+ |
+| `check-research.mjs` | Fail when `content/research/` and `sites.json` disagree (part of `npm run validate`) | 3+ |
+| `apply-research.mjs` | Copy supported ledger values into `sites.json` (`npm run research:apply`) | 3+ |
 | `milestone-review.mjs` | Machine gate + report skeleton after each stage | all |
 | `resize-photos.py` | WebP ≤200 KB | 6 |
 

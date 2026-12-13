@@ -1,0 +1,58 @@
+{
+  "id": "union-iron-mills",
+  "audited": "2026-12-13",
+  "fields": {
+    "closed": {
+      "status": "unresolved",
+      "value": null,
+      "sources": [],
+      "checked": [
+        "https://npgallery.nps.gov/GetAsset/0d299656-9d7a-4b68-851c-d66b85e3ea8e",
+        "https://archive.org/download/directoryofirons2019unse/directoryofirons2019unse_djvu.txt",
+        "https://archive.org/download/directoryofirons1619unse/directoryofirons1619unse_djvu.txt",
+        "https://www.lawrencevillehistoricalsociety.org/andrew-carnegie-1835-1919/",
+        "https://archive.org/download/directoryironan00instgoog/directoryironan00instgoog_djvu.txt"
+      ],
+      "note": "No source gives the year the mill stopped work. The Lawrenceville Historic District nomination (Section 8, page 39) says the Upper Union Mill \"was demolished in 1926\", which is a demolition date, not a closure. The 1926 AISI directory still describes Upper Union Mills, 33rd St., with its furnaces, mills and capacity, and says only that Lower Union Mills, 29th St., were \"dismantled February, 1924\". The 1904 directory lists both mills as working Carnegie Steel plants."
+    },
+    "fate": {
+      "status": "unresolved",
+      "value": null,
+      "sources": [],
+      "checked": [
+        "https://npgallery.nps.gov/GetAsset/0d299656-9d7a-4b68-851c-d66b85e3ea8e",
+        "https://archive.org/download/directoryofirons2019unse/directoryofirons2019unse_djvu.txt",
+        "https://archive.org/download/directoryofirons1619unse/directoryofirons1619unse_djvu.txt",
+        "https://www.lawrencevillehistoricalsociety.org/andrew-carnegie-1835-1919/",
+        "https://archive.org/download/directoryironan00instgoog/directoryironan00instgoog_djvu.txt"
+      ],
+      "note": "No source opened says what stands on the mill site now. The nomination places the Upper Union Mills \"at 33rd and 34th streets\" on one page and \"at 34th and 35th streets\" on another, so even the extent of the site is not settled. The Lawrenceville Historical Society page gives only \"33rd Street in Lawrenceville along the railroad line\"."
+    },
+    "today_name": {
+      "status": "unresolved",
+      "value": null,
+      "sources": [],
+      "checked": [
+        "https://npgallery.nps.gov/GetAsset/0d299656-9d7a-4b68-851c-d66b85e3ea8e",
+        "https://archive.org/download/directoryofirons2019unse/directoryofirons2019unse_djvu.txt",
+        "https://archive.org/download/directoryofirons1619unse/directoryofirons1619unse_djvu.txt",
+        "https://www.lawrencevillehistoricalsociety.org/andrew-carnegie-1835-1919/",
+        "https://archive.org/download/directoryironan00instgoog/directoryironan00instgoog_djvu.txt"
+      ],
+      "note": "No source opened says what stands on the mill site now. The nomination places the Upper Union Mills \"at 33rd and 34th streets\" on one page and \"at 34th and 35th streets\" on another, so even the extent of the site is not settled. The Lawrenceville Historical Society page gives only \"33rd Street in Lawrenceville along the railroad line\"."
+    },
+    "today_summary": {
+      "status": "unresolved",
+      "value": null,
+      "sources": [],
+      "checked": [
+        "https://npgallery.nps.gov/GetAsset/0d299656-9d7a-4b68-851c-d66b85e3ea8e",
+        "https://archive.org/download/directoryofirons2019unse/directoryofirons2019unse_djvu.txt",
+        "https://archive.org/download/directoryofirons1619unse/directoryofirons1619unse_djvu.txt",
+        "https://www.lawrencevillehistoricalsociety.org/andrew-carnegie-1835-1919/",
+        "https://archive.org/download/directoryironan00instgoog/directoryironan00instgoog_djvu.txt"
+      ],
+      "note": "No source opened says what stands on the mill site now. The nomination places the Upper Union Mills \"at 33rd and 34th streets\" on one page and \"at 34th and 35th streets\" on another, so even the extent of the site is not settled. The Lawrenceville Historical Society page gives only \"33rd Street in Lawrenceville along the railroad line\"."
+    }
+  }
+}

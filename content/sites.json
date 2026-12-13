@@ -10,21 +10,22 @@
       "Isabella Furnaces, Etna"
     ],
     "location": [
-      -79.94225,
-      40.4972
+      -79.9489,
+      40.4899
     ],
     "location_confidence": "approximate",
-    "opened": null,
-    "closed": null,
-    "fate": "redeveloped",
-    "today_name": "Etna riverfront (Allegheny)",
-    "today_summary": "The Etna riverfront has been redeveloped; exact parcel use varies by block.",
+    "opened": 1872,
+    "closed": 1953,
+    "fate": null,
+    "today_name": null,
+    "today_summary": null,
     "story": "Named on the 1879 Iron Age sheet among Pittsburgh-area blast furnaces, on the Allegheny at Etna. Marker placement is approximate from the historic sheet.",
     "photos": [],
     "sources": [
       "https://hgl.harvard.edu/catalog/harvard-g3824-p6h1-1879-m3",
       "https://archive.org/details/sim_chiltons-iron-age_1879-05-08_23_19",
-      "https://curiosity.lib.harvard.edu/scanned-maps/catalog/44-990099657810203941"
+      "https://curiosity.lib.harvard.edu/scanned-maps/catalog/44-990099657810203941",
+      "https://web.archive.org/web/20260206033648/https://historicpittsburgh.org/islandora/object/pitt:20230526-hpicasc-0022"
     ],
     "journey": {
       "chapter": 1,
@@ -45,21 +46,22 @@
     "owner_1879": "Lucy Furnace Co.",
     "later_names": [],
     "location": [
-      -79.96575,
-      40.4789
+      -79.9576,
+      40.4818
     ],
     "location_confidence": "approximate",
-    "opened": null,
-    "closed": null,
-    "fate": null,
-    "today_name": null,
-    "today_summary": null,
+    "opened": 1872,
+    "closed": 1930,
+    "fate": "redeveloped",
+    "today_name": "Sears Roebuck warehouse, Lawrenceville",
+    "today_summary": "A Sears Roebuck warehouse built in the 1940s occupies the furnace site, according to the 2018 Lawrenceville Historic District nomination.",
     "story": null,
     "photos": [],
     "sources": [
       "https://hgl.harvard.edu/catalog/harvard-g3824-p6h1-1879-m3",
       "https://archive.org/details/sim_chiltons-iron-age_1879-05-08_23_19",
-      "https://curiosity.lib.harvard.edu/scanned-maps/catalog/44-990099657810203941"
+      "https://curiosity.lib.harvard.edu/scanned-maps/catalog/44-990099657810203941",
+      "https://npgallery.nps.gov/GetAsset/0d299656-9d7a-4b68-851c-d66b85e3ea8e"
     ],
     "journey": null,
     "camera": null
@@ -77,7 +79,7 @@
       40.4541
     ],
     "location_confidence": "approximate",
-    "opened": null,
+    "opened": 1865,
     "closed": null,
     "fate": null,
     "today_name": null,
@@ -105,7 +107,7 @@
       40.44875
     ],
     "location_confidence": "approximate",
-    "opened": null,
+    "opened": 1863,
     "closed": null,
     "fate": null,
     "today_name": null,
@@ -129,12 +131,12 @@
     "owner_1879": "Graff, Bennett & Co.",
     "later_names": [],
     "location": [
-      -80.0028,
-      40.4327
+      -80.0077,
+      40.4351
     ],
     "location_confidence": "approximate",
-    "opened": null,
-    "closed": null,
+    "opened": 1859,
+    "closed": 1927,
     "fate": null,
     "today_name": null,
     "today_summary": null,
@@ -143,7 +145,8 @@
     "sources": [
       "https://hgl.harvard.edu/catalog/harvard-g3824-p6h1-1879-m3",
       "https://archive.org/details/sim_chiltons-iron-age_1879-05-08_23_19",
-      "https://curiosity.lib.harvard.edu/scanned-maps/catalog/44-990099657810203941"
+      "https://curiosity.lib.harvard.edu/scanned-maps/catalog/44-990099657810203941",
+      "https://explorepahistory.com/hmarker.php?markerId=1-A-2B8"
     ],
     "journey": null,
     "camera": null
@@ -157,11 +160,11 @@
     "owner_1879": "Moorhead, McCleane & Co.",
     "later_names": [],
     "location": [
-      -79.9792,
-      40.43295
+      -79.9718,
+      40.4348
     ],
     "location_confidence": "approximate",
-    "opened": null,
+    "opened": 1872,
     "closed": null,
     "fate": null,
     "today_name": null,
@@ -185,21 +188,23 @@
     "owner_1879": "Laughlins & Co.",
     "later_names": [],
     "location": [
-      -79.96815,
-      40.4391
+      -79.9556,
+      40.4275
     ],
     "location_confidence": "approximate",
-    "opened": null,
+    "opened": 1861,
     "closed": null,
-    "fate": null,
-    "today_name": null,
-    "today_summary": null,
+    "fate": "redeveloped",
+    "today_name": "Pittsburgh Technology Center",
+    "today_summary": "The Pittsburgh Technology Center, an office and research park on Technology Drive, stands where the Eliza Furnaces stood beside the Monongahela.",
     "story": null,
     "photos": [],
     "sources": [
       "https://hgl.harvard.edu/catalog/harvard-g3824-p6h1-1879-m3",
       "https://archive.org/details/sim_chiltons-iron-age_1879-05-08_23_19",
-      "https://curiosity.lib.harvard.edu/scanned-maps/catalog/44-990099657810203941"
+      "https://curiosity.lib.harvard.edu/scanned-maps/catalog/44-990099657810203941",
+      "https://sah-archipedia.org/node/17019",
+      "https://artsandculture.google.com/story/DAXhhtiCJN4ZCA"
     ],
     "journey": null,
     "camera": null
@@ -217,7 +222,7 @@
       40.4471
     ],
     "location_confidence": "approximate",
-    "opened": null,
+    "opened": 1846,
     "closed": null,
     "fate": null,
     "today_name": null,
@@ -273,7 +278,7 @@
       40.4943
     ],
     "location_confidence": "approximate",
-    "opened": null,
+    "opened": 1828,
     "closed": null,
     "fate": null,
     "today_name": null,
@@ -301,7 +306,7 @@
       40.4353
     ],
     "location_confidence": "approximate",
-    "opened": null,
+    "opened": 1856,
     "closed": null,
     "fate": null,
     "today_name": null,
@@ -329,8 +334,8 @@
       40.45215
     ],
     "location_confidence": "approximate",
-    "opened": null,
-    "closed": null,
+    "opened": 1869,
+    "closed": 1925,
     "fate": null,
     "today_name": null,
     "today_summary": null,
@@ -339,7 +344,10 @@
     "sources": [
       "https://hgl.harvard.edu/catalog/harvard-g3824-p6h1-1879-m3",
       "https://archive.org/details/sim_chiltons-iron-age_1879-05-08_23_19",
-      "https://curiosity.lib.harvard.edu/scanned-maps/catalog/44-990099657810203941"
+      "https://curiosity.lib.harvard.edu/scanned-maps/catalog/44-990099657810203941",
+      "https://archive.org/details/directoryofirons2019unse",
+      "https://archive.org/details/directoryofirons1619unse",
+      "https://archive.org/details/directoryofirons1418unse"
     ],
     "journey": null,
     "camera": null
@@ -355,15 +363,15 @@
       "Carnegie Steel, Lawrenceville"
     ],
     "location": [
-      -79.9645,
-      40.4665
+      -79.9708,
+      40.4635
     ],
     "location_confidence": "approximate",
-    "opened": null,
+    "opened": 1862,
     "closed": null,
-    "fate": "redeveloped",
-    "today_name": "Lawrenceville riverfront",
-    "today_summary": "Residential and commercial blocks along the Allegheny in Lawrenceville.",
+    "fate": null,
+    "today_name": null,
+    "today_summary": null,
     "story": "Union Iron Mills, associated with Carnegie Brothers, is listed among rolling mills on the 1879 map along the Allegheny at Lawrenceville. Marker position is approximate from the sheet.",
     "photos": [],
     "sources": [
@@ -394,7 +402,7 @@
       40.4403
     ],
     "location_confidence": "approximate",
-    "opened": null,
+    "opened": 1862,
     "closed": null,
     "fate": null,
     "today_name": null,
@@ -422,7 +430,7 @@
       40.44275
     ],
     "location_confidence": "approximate",
-    "opened": null,
+    "opened": 1862,
     "closed": null,
     "fate": null,
     "today_name": null,
@@ -446,8 +454,8 @@
     "owner_1879": "Shoenberger & Co.",
     "later_names": [],
     "location": [
-      -80.0146,
-      40.4523
+      -79.9892,
+      40.4495
     ],
     "location_confidence": "approximate",
     "opened": null,
@@ -474,21 +482,22 @@
     "owner_1879": "Zug & Co.",
     "later_names": [],
     "location": [
-      -79.9759,
-      40.45015
+      -79.9919,
+      40.4481
     ],
     "location_confidence": "approximate",
-    "opened": null,
+    "opened": 1845,
     "closed": null,
     "fate": null,
-    "today_name": null,
-    "today_summary": null,
+    "today_name": "Veterans Bridge southern abutment, Strip District",
+    "today_summary": "A local-history account places the former Sable Iron Works site beneath the southern abutment of the Veterans Bridge in the Strip District.",
     "story": null,
     "photos": [],
     "sources": [
       "https://hgl.harvard.edu/catalog/harvard-g3824-p6h1-1879-m3",
       "https://archive.org/details/sim_chiltons-iron-age_1879-05-08_23_19",
-      "https://curiosity.lib.harvard.edu/scanned-maps/catalog/44-990099657810203941"
+      "https://curiosity.lib.harvard.edu/scanned-maps/catalog/44-990099657810203941",
+      "https://albrightpgh.com/2016/01/22/then-christopher-zugs-house-now-giant-eagle-market-district/"
     ],
     "journey": null,
     "camera": null
@@ -506,7 +515,7 @@
       40.44815
     ],
     "location_confidence": "approximate",
-    "opened": null,
+    "opened": 1829,
     "closed": null,
     "fate": null,
     "today_name": null,
@@ -534,7 +543,7 @@
       40.44985
     ],
     "location_confidence": "approximate",
-    "opened": null,
+    "opened": 1862,
     "closed": null,
     "fate": null,
     "today_name": null,
@@ -558,11 +567,11 @@
     "owner_1879": "Andrew Kloman",
     "later_names": [],
     "location": [
-      -80.0,
+      -80,
       40.44585
     ],
     "location_confidence": "approximate",
-    "opened": null,
+    "opened": 1865,
     "closed": null,
     "fate": null,
     "today_name": null,
@@ -590,7 +599,7 @@
       40.4489
     ],
     "location_confidence": "approximate",
-    "opened": null,
+    "opened": 1866,
     "closed": null,
     "fate": null,
     "today_name": null,
@@ -618,7 +627,7 @@
       40.4488
     ],
     "location_confidence": "approximate",
-    "opened": null,
+    "opened": 1864,
     "closed": null,
     "fate": null,
     "today_name": null,
@@ -646,7 +655,7 @@
       40.44605
     ],
     "location_confidence": "approximate",
-    "opened": null,
+    "opened": 1825,
     "closed": null,
     "fate": null,
     "today_name": null,
@@ -674,8 +683,8 @@
       40.44425
     ],
     "location_confidence": "approximate",
-    "opened": null,
-    "closed": null,
+    "opened": 1833,
+    "closed": 1925,
     "fate": null,
     "today_name": null,
     "today_summary": null,
@@ -684,7 +693,10 @@
     "sources": [
       "https://hgl.harvard.edu/catalog/harvard-g3824-p6h1-1879-m3",
       "https://archive.org/details/sim_chiltons-iron-age_1879-05-08_23_19",
-      "https://curiosity.lib.harvard.edu/scanned-maps/catalog/44-990099657810203941"
+      "https://curiosity.lib.harvard.edu/scanned-maps/catalog/44-990099657810203941",
+      "https://archive.org/details/directoryofirons2019unse",
+      "https://archive.org/details/directoryofirons1619unse",
+      "https://archive.org/details/directoryofirons1418unse"
     ],
     "journey": null,
     "camera": null
@@ -702,7 +714,7 @@
       40.43395
     ],
     "location_confidence": "approximate",
-    "opened": null,
+    "opened": 1845,
     "closed": null,
     "fate": null,
     "today_name": null,
@@ -726,11 +738,11 @@
     "owner_1879": "Phillips, Nimick & Co.",
     "later_names": [],
     "location": [
-      -80.0083,
-      40.4383
+      -80.0066,
+      40.4343
     ],
     "location_confidence": "approximate",
-    "opened": null,
+    "opened": 1825,
     "closed": null,
     "fate": null,
     "today_name": null,
@@ -758,7 +770,7 @@
       40.4194
     ],
     "location_confidence": "approximate",
-    "opened": null,
+    "opened": 1857,
     "closed": null,
     "fate": null,
     "today_name": null,
@@ -814,8 +826,8 @@
       40.4606
     ],
     "location_confidence": "approximate",
-    "opened": null,
-    "closed": null,
+    "opened": 1828,
+    "closed": 1898,
     "fate": null,
     "today_name": null,
     "today_summary": null,
@@ -824,7 +836,8 @@
     "sources": [
       "https://hgl.harvard.edu/catalog/harvard-g3824-p6h1-1879-m3",
       "https://archive.org/details/sim_chiltons-iron-age_1879-05-08_23_19",
-      "https://curiosity.lib.harvard.edu/scanned-maps/catalog/44-990099657810203941"
+      "https://curiosity.lib.harvard.edu/scanned-maps/catalog/44-990099657810203941",
+      "https://archive.org/download/directoryofirons1418unse/directoryofirons1418unse_djvu.txt"
     ],
     "journey": null,
     "camera": null
@@ -838,11 +851,11 @@
     "owner_1879": "Lewis, Oliver & Phillips",
     "later_names": [],
     "location": [
-      -79.9838,
-      40.42875
+      -79.988,
+      40.4304
     ],
     "location_confidence": "approximate",
-    "opened": null,
+    "opened": 1864,
     "closed": null,
     "fate": null,
     "today_name": null,
@@ -870,7 +883,7 @@
       40.4347
     ],
     "location_confidence": "approximate",
-    "opened": null,
+    "opened": 1844,
     "closed": null,
     "fate": null,
     "today_name": null,
@@ -894,11 +907,11 @@
     "owner_1879": "Lewis, Oliver & Phillips",
     "later_names": [],
     "location": [
-      -79.97895,
-      40.42575
+      -79.9835,
+      40.4312
     ],
     "location_confidence": "approximate",
-    "opened": null,
+    "opened": 1836,
     "closed": null,
     "fate": null,
     "today_name": null,
@@ -926,7 +939,7 @@
       40.4309
     ],
     "location_confidence": "approximate",
-    "opened": null,
+    "opened": 1837,
     "closed": null,
     "fate": null,
     "today_name": null,
@@ -954,7 +967,7 @@
       40.4311
     ],
     "location_confidence": "approximate",
-    "opened": null,
+    "opened": 1859,
     "closed": null,
     "fate": null,
     "today_name": null,
@@ -982,7 +995,7 @@
       40.42045
     ],
     "location_confidence": "approximate",
-    "opened": null,
+    "opened": 1863,
     "closed": null,
     "fate": null,
     "today_name": null,
@@ -1010,7 +1023,7 @@
       40.43925
     ],
     "location_confidence": "approximate",
-    "opened": null,
+    "opened": 1865,
     "closed": null,
     "fate": null,
     "today_name": null,
@@ -1037,22 +1050,24 @@
       "LTV South Side Works"
     ],
     "location": [
-      -79.9659,
-      40.4292
+      -79.9663,
+      40.4281
     ],
     "location_confidence": "approximate",
-    "opened": null,
-    "closed": 1985,
+    "opened": 1852,
+    "closed": null,
     "fate": "redeveloped",
     "today_name": "SouthSide Works",
-    "today_summary": "A mixed-use riverfront district on the former mill site.",
+    "today_summary": "A mixed-use riverfront development of offices, shops and housing on the 123-acre former LTV Steel mill site, bought by the Urban Redevelopment Authority in 1993.",
     "story": "Jones & Laughlins' American works appears on the 1879 sheet on the south bank of the Monongahela. After steelmaking ended, the site became SouthSide Works. Location on this map is approximate.",
     "photos": [],
     "sources": [
       "https://hgl.harvard.edu/catalog/harvard-g3824-p6h1-1879-m3",
       "https://archive.org/details/sim_chiltons-iron-age_1879-05-08_23_19",
       "https://curiosity.lib.harvard.edu/scanned-maps/catalog/44-990099657810203941",
-      "https://www.ura.org/pages/southside-works"
+      "https://www.ura.org/pages/southside-works",
+      "https://files.dep.state.pa.us/environmentalcleanupbrownfields/BrownfieldRedevelopment/BrownfieldRedevelopmentPortalFiles/success_stories/2022/Southside%20Works.pdf",
+      "https://www.hmdb.org/m.asp?m=174472"
     ],
     "journey": {
       "chapter": 2,
@@ -1077,7 +1092,7 @@
       40.43395
     ],
     "location_confidence": "approximate",
-    "opened": null,
+    "opened": 1864,
     "closed": null,
     "fate": null,
     "today_name": null,
@@ -1104,7 +1119,7 @@
       -79.9612,
       40.43075
     ],
-    "location_confidence": "approximate",
+    "location_confidence": "uncertain",
     "opened": null,
     "closed": null,
     "fate": null,
@@ -1132,18 +1147,21 @@
       -79.95605,
       40.42425
     ],
-    "location_confidence": "approximate",
-    "opened": null,
-    "closed": null,
-    "fate": null,
-    "today_name": null,
-    "today_summary": null,
+    "location_confidence": "uncertain",
+    "opened": 1879,
+    "closed": 1987,
+    "fate": "redeveloped",
+    "today_name": "RIDC Industrial Center of McKeesport",
+    "today_summary": "RIDC's Industrial Center of McKeesport, an industrial park of renovated mill buildings and newer facilities, occupies the former U.S. Steel National Works.",
     "story": null,
     "photos": [],
     "sources": [
       "https://hgl.harvard.edu/catalog/harvard-g3824-p6h1-1879-m3",
       "https://archive.org/details/sim_chiltons-iron-age_1879-05-08_23_19",
-      "https://curiosity.lib.harvard.edu/scanned-maps/catalog/44-990099657810203941"
+      "https://curiosity.lib.harvard.edu/scanned-maps/catalog/44-990099657810203941",
+      "https://publicsource.org/the-history-and-possible-futures-of-an-american-steel-town/",
+      "https://ridc.org/community-history/industrial-center-of-mckeesport-community-and-history/",
+      "https://www.cmu.edu/steinbrenner/brownfields/case-studies/pdf/mckeesport.pdf"
     ],
     "journey": null,
     "camera": null
@@ -1161,7 +1179,7 @@
       40.4444
     ],
     "location_confidence": "approximate",
-    "opened": null,
+    "opened": 1867,
     "closed": null,
     "fate": null,
     "today_name": null,
@@ -1189,7 +1207,7 @@
       40.4391
     ],
     "location_confidence": "approximate",
-    "opened": null,
+    "opened": 1862,
     "closed": null,
     "fate": null,
     "today_name": null,
@@ -1213,11 +1231,11 @@
     "owner_1879": "Park, Brother & Co.",
     "later_names": [],
     "location": [
-      -79.9808,
-      40.44715
+      -79.9744,
+      40.461
     ],
     "location_confidence": "approximate",
-    "opened": null,
+    "opened": 1862,
     "closed": null,
     "fate": null,
     "today_name": null,
@@ -1245,7 +1263,7 @@
       40.44425
     ],
     "location_confidence": "approximate",
-    "opened": null,
+    "opened": 1871,
     "closed": null,
     "fate": null,
     "today_name": null,
@@ -1273,7 +1291,7 @@
       40.4477
     ],
     "location_confidence": "approximate",
-    "opened": null,
+    "opened": 1875,
     "closed": null,
     "fate": null,
     "today_name": null,
@@ -1301,7 +1319,7 @@
       40.4458
     ],
     "location_confidence": "approximate",
-    "opened": null,
+    "opened": 1859,
     "closed": null,
     "fate": null,
     "today_name": null,
@@ -1329,7 +1347,7 @@
       40.452
     ],
     "location_confidence": "approximate",
-    "opened": null,
+    "opened": 1879,
     "closed": null,
     "fate": null,
     "today_name": null,
@@ -1357,7 +1375,7 @@
       40.4489
     ],
     "location_confidence": "approximate",
-    "opened": null,
+    "opened": 1829,
     "closed": null,
     "fate": null,
     "today_name": null,
@@ -1385,7 +1403,7 @@
       40.4429
     ],
     "location_confidence": "approximate",
-    "opened": null,
+    "opened": 1870,
     "closed": null,
     "fate": null,
     "today_name": null,
@@ -1413,7 +1431,7 @@
       40.4326
     ],
     "location_confidence": "approximate",
-    "opened": null,
+    "opened": 1863,
     "closed": null,
     "fate": null,
     "today_name": null,
@@ -1441,7 +1459,7 @@
       40.43
     ],
     "location_confidence": "approximate",
-    "opened": null,
+    "opened": 1848,
     "closed": null,
     "fate": null,
     "today_name": null,
@@ -1469,7 +1487,7 @@
       40.44045
     ],
     "location_confidence": "approximate",
-    "opened": null,
+    "opened": 1845,
     "closed": null,
     "fate": null,
     "today_name": null,
@@ -1497,7 +1515,7 @@
       40.438
     ],
     "location_confidence": "approximate",
-    "opened": null,
+    "opened": 1879,
     "closed": null,
     "fate": null,
     "today_name": null,
@@ -1513,19 +1531,19 @@
     "camera": null
   },
   {
-    "id": "blair-steel-works",
-    "name_1879": "Blair",
+    "id": "glenwood-steel-works",
+    "name_1879": "Glenwood",
     "list": "steel_works",
     "list_number": 13,
     "type": "steel_works",
-    "owner_1879": "Blair Iron & Steel Co.",
+    "owner_1879": "Glenwood Steel Co.",
     "later_names": [],
     "location": [
       -79.9506,
       40.40895
     ],
-    "location_confidence": "approximate",
-    "opened": null,
+    "location_confidence": "uncertain",
+    "opened": 1873,
     "closed": null,
     "fate": null,
     "today_name": null,
@@ -1552,8 +1570,8 @@
       -79.96425,
       40.4359
     ],
-    "location_confidence": "approximate",
-    "opened": null,
+    "location_confidence": "uncertain",
+    "opened": 1875,
     "closed": null,
     "fate": null,
     "today_name": null,

@@ -1,0 +1,51 @@
+{
+  "id": "kensington-rolling-mills",
+  "audited": "2026-12-13",
+  "fields": {
+    "closed": {
+      "status": "supported",
+      "value": 1898,
+      "sources": [
+        {
+          "url": "https://archive.org/download/directoryofirons1418unse/directoryofirons1418unse_djvu.txt",
+          "locator": "p. 196, list headed 'Rolling mills long inactive or which have recently been abandoned', Pennsylvania; entry 'Kensington Iron Works, H. Lloyd's Sons Company' (14th ed., corrected to April 1, 1898; scan: archive.org/details/directoryofirons1418unse)",
+          "quote": "Works on Second ave. Built in 1828; product, bars, flat rails, and 12 to 30-lb. T rails; abandoned and dismantled in 1898.",
+          "published": "1898",
+          "accessed": "2026-12-13"
+        }
+      ],
+      "checked": [],
+      "note": "The source dates the abandonment and dismantling, not the last day of rolling; the 1892 edition still lists the works as active under H. Lloyd's Sons Company. The 1894 and 1896 scans are incomplete for Allegheny County, so an idle period before 1898 cannot be ruled out."
+    },
+    "fate": {
+      "status": "unresolved",
+      "value": null,
+      "sources": [],
+      "checked": [
+        "https://archive.org/download/directoryofirons1418unse/directoryofirons1418unse_djvu.txt",
+        "https://archive.org/download/directorytoiron01assogoog/directorytoiron01assogoog_djvu.txt"
+      ],
+      "note": "The 1898 AISA directory gives the location only as 'Works on Second ave.' in Pittsburgh. No source opened ties that site to a present-day use or occupant."
+    },
+    "today_name": {
+      "status": "unresolved",
+      "value": null,
+      "sources": [],
+      "checked": [
+        "https://archive.org/download/directoryofirons1418unse/directoryofirons1418unse_djvu.txt",
+        "https://archive.org/download/directorytoiron01assogoog/directorytoiron01assogoog_djvu.txt"
+      ],
+      "note": "The 1898 AISA directory gives the location only as 'Works on Second ave.' in Pittsburgh. No source opened ties that site to a present-day use or occupant."
+    },
+    "today_summary": {
+      "status": "unresolved",
+      "value": null,
+      "sources": [],
+      "checked": [
+        "https://archive.org/download/directoryofirons1418unse/directoryofirons1418unse_djvu.txt",
+        "https://archive.org/download/directorytoiron01assogoog/directorytoiron01assogoog_djvu.txt"
+      ],
+      "note": "The 1898 AISA directory gives the location only as 'Works on Second ave.' in Pittsburgh. No source opened ties that site to a present-day use or occupant."
+    }
+  }
+}

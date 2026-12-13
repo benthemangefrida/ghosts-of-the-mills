@@ -1,0 +1,68 @@
+{
+  "id": "solar-rolling-mills",
+  "audited": "2026-12-13",
+  "fields": {
+    "closed": {
+      "status": "supported",
+      "value": 1925,
+      "sources": [
+        {
+          "url": "https://archive.org/details/directoryofirons2019unse",
+          "locator": "p. 89, Carnegie Steel Company entry, works list",
+          "quote": "Clark Mills, 35th Street, Pittsburgh, Pa. were abandoned in 1925, to be dismantled.",
+          "published": "1926",
+          "accessed": "2026-12-13"
+        },
+        {
+          "url": "https://archive.org/details/directoryofirons1619unse",
+          "locator": "p. 10, Carnegie Steel Company (of New Jersey), Clark Mill",
+          "quote": "Clark Mill, Thirty-fifth street, A. V. Railway, and Allegheny river, Pittsburgh, Pa. Built in 1869",
+          "published": "1904",
+          "accessed": "2026-12-13"
+        },
+        {
+          "url": "https://archive.org/details/directoryofirons1418unse",
+          "locator": "p. 127, Pennsylvania rolling mills, Allegheny County",
+          "quote": "Solar Steel Works, William Clark Sons Company, Pittsburgh. Works, Thirty-fifth st., A. V. R. R., and Allegheny river. Built in 1869",
+          "published": "1898",
+          "accessed": "2026-12-13"
+        }
+      ],
+      "checked": [],
+      "note": "The Solar works became the Clark Mill: same address and building year in the 1898 and 1904 editions; the 1904 entry adds 'Works formerly operated by the American Steel Hoop Company', then Carnegie Steel. The 1926 edition prints the abandonment year. Thurston 1888 (p. 150) gives the founding: Lewis, Clark & Co., 1869, later Wm. Clark & Co."
+    },
+    "fate": {
+      "status": "unresolved",
+      "value": null,
+      "sources": [],
+      "checked": [
+        "https://archive.org/details/directoryofirons2019unse",
+        "https://archive.org/details/directoryofirons1619unse",
+        "https://archive.org/details/alleghenycountys00thur"
+      ],
+      "note": "No source read ties the Thirty-fifth Street works site (between the Allegheny Valley Railroad and the Allegheny river) to a present-day occupant or use. The 1926 directory says only that the mills were abandoned in 1925 'to be dismantled'."
+    },
+    "today_name": {
+      "status": "unresolved",
+      "value": null,
+      "sources": [],
+      "checked": [
+        "https://archive.org/details/directoryofirons2019unse",
+        "https://archive.org/details/directoryofirons1619unse",
+        "https://archive.org/details/alleghenycountys00thur"
+      ],
+      "note": "No source read ties the Thirty-fifth Street works site (between the Allegheny Valley Railroad and the Allegheny river) to a present-day occupant or use. The 1926 directory says only that the mills were abandoned in 1925 'to be dismantled'."
+    },
+    "today_summary": {
+      "status": "unresolved",
+      "value": null,
+      "sources": [],
+      "checked": [
+        "https://archive.org/details/directoryofirons2019unse",
+        "https://archive.org/details/directoryofirons1619unse",
+        "https://archive.org/details/alleghenycountys00thur"
+      ],
+      "note": "No source read ties the Thirty-fifth Street works site (between the Allegheny Valley Railroad and the Allegheny river) to a present-day occupant or use. The 1926 directory says only that the mills were abandoned in 1925 'to be dismantled'."
+    }
+  }
+}

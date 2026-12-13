@@ -1,0 +1,51 @@
+{
+  "id": "shoenberger-furnaces",
+  "audited": "2026-12-13",
+  "fields": {
+    "closed": {
+      "status": "unresolved",
+      "value": null,
+      "sources": [],
+      "checked": [
+        "https://archive.org/details/directoryofirons1619unse",
+        "https://archive.org/details/directoryofirons1910unse",
+        "https://archive.org/details/directoryofirons2019unse",
+        "https://archive.org/details/directoryofirons1418unse"
+      ],
+      "note": "AISA/AISI Directory of Iron and Steel Works 1904 (p. 42) lists 'Shoenberger Furnaces, Pittsburgh', two stacks 'built in 1865 and rebuilt in 1890', American Steel and Wire Co., 'Active in 1903'. The 1926 edition has no Shoenberger furnace entry and says only that the adjoining Shoenberger Works was 'dismantled July 1, 1925'. No source read gives the year the furnaces were blown out or abandoned."
+    },
+    "fate": {
+      "status": "unresolved",
+      "value": null,
+      "sources": [],
+      "checked": [
+        "https://archive.org/details/directoryofirons2019unse",
+        "https://npgallery.nps.gov/GetAsset/e19ba24d-6b24-4b6b-a296-baafd27b7486",
+        "https://www.sia-web.org/wordpress/wp-content/uploads/2025/02/SIAPittsburghGuideBook1993.pdf"
+      ],
+      "note": "No source read ties the furnace site to a present-day occupant or use. The directories give no street for the furnaces; the Strip Historic District nomination and the 1993 SIA guidebook do not mention them."
+    },
+    "today_name": {
+      "status": "unresolved",
+      "value": null,
+      "sources": [],
+      "checked": [
+        "https://archive.org/details/directoryofirons2019unse",
+        "https://npgallery.nps.gov/GetAsset/e19ba24d-6b24-4b6b-a296-baafd27b7486",
+        "https://www.sia-web.org/wordpress/wp-content/uploads/2025/02/SIAPittsburghGuideBook1993.pdf"
+      ],
+      "note": "No source read ties the furnace site to a present-day occupant or use. The directories give no street for the furnaces; the Strip Historic District nomination and the 1993 SIA guidebook do not mention them."
+    },
+    "today_summary": {
+      "status": "unresolved",
+      "value": null,
+      "sources": [],
+      "checked": [
+        "https://archive.org/details/directoryofirons2019unse",
+        "https://npgallery.nps.gov/GetAsset/e19ba24d-6b24-4b6b-a296-baafd27b7486",
+        "https://www.sia-web.org/wordpress/wp-content/uploads/2025/02/SIAPittsburghGuideBook1993.pdf"
+      ],
+      "note": "No source read ties the furnace site to a present-day occupant or use. The directories give no street for the furnaces; the Strip Historic District nomination and the 1993 SIA guidebook do not mention them."
+    }
+  }
+}

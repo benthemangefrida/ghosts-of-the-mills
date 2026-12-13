@@ -1,0 +1,53 @@
+{
+  "id": "wayne-rolling-mills",
+  "audited": "2026-12-13",
+  "fields": {
+    "closed": {
+      "status": "unresolved",
+      "value": null,
+      "sources": [],
+      "checked": [
+        "https://archive.org/details/ironworksofunite00ameriala",
+        "https://archive.org/details/directoryofirons1418unse",
+        "https://archive.org/details/directoryofirons1619unse",
+        "https://archive.org/details/directoryofirons1910unse",
+        "https://archive.org/details/directoryofirons2019unse",
+        "https://archive.org/details/alleghenycountys00thur"
+      ],
+      "note": "AISA/AISI Directory of Iron and Steel Works 1898 (p. 129): 'Wayne Iron and Steel Works, Brown & Co., Incorporated, Pittsburgh. Works, cor. Tenth st. and Duquesne Way.' The 1904 edition (p. 257) repeats the address ('Built in 1829. Decline to give a detailed description of their works.') and the 1910 supplement still lists the works making muck bars and crucible steel. It is absent from the 1926 edition. The works therefore ended between 1910 and 1926; no source giving the year was found (two web searches returned nothing usable). Thurston 1888 (p. 144) gives the same site and the 1829 founding."
+    },
+    "fate": {
+      "status": "unresolved",
+      "value": null,
+      "sources": [],
+      "checked": [
+        "https://archive.org/details/directoryofirons1418unse",
+        "https://archive.org/details/directoryofirons2019unse",
+        "https://archive.org/details/alleghenycountys00thur"
+      ],
+      "note": "No source read ties the works site at Tenth Street and Duquesne Way to a present-day occupant or use. Web searches returned pages about the convention center near Tenth Street, none of which names the iron works or its owner, so nothing can be claimed from them."
+    },
+    "today_name": {
+      "status": "unresolved",
+      "value": null,
+      "sources": [],
+      "checked": [
+        "https://archive.org/details/directoryofirons1418unse",
+        "https://archive.org/details/directoryofirons2019unse",
+        "https://archive.org/details/alleghenycountys00thur"
+      ],
+      "note": "No source read ties the works site at Tenth Street and Duquesne Way to a present-day occupant or use. Web searches returned pages about the convention center near Tenth Street, none of which names the iron works or its owner, so nothing can be claimed from them."
+    },
+    "today_summary": {
+      "status": "unresolved",
+      "value": null,
+      "sources": [],
+      "checked": [
+        "https://archive.org/details/directoryofirons1418unse",
+        "https://archive.org/details/directoryofirons2019unse",
+        "https://archive.org/details/alleghenycountys00thur"
+      ],
+      "note": "No source read ties the works site at Tenth Street and Duquesne Way to a present-day occupant or use. Web searches returned pages about the convention center near Tenth Street, none of which names the iron works or its owner, so nothing can be claimed from them."
+    }
+  }
+}

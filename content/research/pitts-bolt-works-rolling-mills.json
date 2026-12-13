@@ -1,0 +1,53 @@
+{
+  "id": "pitts-bolt-works-rolling-mills",
+  "audited": "2026-12-13",
+  "fields": {
+    "closed": {
+      "status": "unresolved",
+      "value": null,
+      "sources": [],
+      "checked": [
+        "https://archive.org/download/directoryironan00instgoog/directoryironan00instgoog_djvu.txt",
+        "https://archive.org/download/directoryironan06instgoog/directoryironan06instgoog_djvu.txt",
+        "https://archive.org/download/directoryofirons1418unse/directoryofirons1418unse_djvu.txt",
+        "https://archive.org/download/directoryofirons1619unse/directoryofirons1619unse_djvu.txt",
+        "https://archive.org/download/directoryofirons2019unse/directoryofirons2019unse_djvu.txt",
+        "https://towns-and-nature.blogspot.com/2025/04/pittsburgh-pa-national-tube-co.html"
+      ],
+      "note": "Not closed within the period the directories cover. The 1882 AISA directory (p. 117) lists 'Elba Iron and Bolt Company Limited ... Works at Elba Station, Baltimore and Ohio Railroad. Built in 1862 ... Formerly called Pittsburgh Bolt Works'. It became Elba Iron Works under lessee H. Darlington (1890), a department of the Oil Well Supply Company (1892-98), then 'Elba Rolling Mills, (Continental Department,)' of National Tube Company (1904, p. 35). The 1926 edition (p. 255-256) still lists 'Continental Department, Second Ave., Pittsburgh: blt. 1862' with puddling furnaces and skelp mills. No source opened gives the final closure."
+    },
+    "fate": {
+      "status": "unresolved",
+      "value": null,
+      "sources": [],
+      "checked": [
+        "https://archive.org/download/directoryofirons1418unse/directoryofirons1418unse_djvu.txt",
+        "https://archive.org/download/directoryofirons2019unse/directoryofirons2019unse_djvu.txt",
+        "https://towns-and-nature.blogspot.com/2025/04/pittsburgh-pa-national-tube-co.html"
+      ],
+      "note": "AISA directories give the site as Elba Station, later Laughlin's Station, on the Baltimore and Ohio Railroad (1882-1890) and 'Second ave., twenty-third ward' (1892-98); in 1926 it was National Tube Company's Continental Department, Second Ave. An unsourced blog says the Continental works was later absorbed into J&L's plant; that is a lead, not evidence. No reliable source opened ties the site to a present-day use."
+    },
+    "today_name": {
+      "status": "unresolved",
+      "value": null,
+      "sources": [],
+      "checked": [
+        "https://archive.org/download/directoryofirons1418unse/directoryofirons1418unse_djvu.txt",
+        "https://archive.org/download/directoryofirons2019unse/directoryofirons2019unse_djvu.txt",
+        "https://towns-and-nature.blogspot.com/2025/04/pittsburgh-pa-national-tube-co.html"
+      ],
+      "note": "AISA directories give the site as Elba Station, later Laughlin's Station, on the Baltimore and Ohio Railroad (1882-1890) and 'Second ave., twenty-third ward' (1892-98); in 1926 it was National Tube Company's Continental Department, Second Ave. An unsourced blog says the Continental works was later absorbed into J&L's plant; that is a lead, not evidence. No reliable source opened ties the site to a present-day use."
+    },
+    "today_summary": {
+      "status": "unresolved",
+      "value": null,
+      "sources": [],
+      "checked": [
+        "https://archive.org/download/directoryofirons1418unse/directoryofirons1418unse_djvu.txt",
+        "https://archive.org/download/directoryofirons2019unse/directoryofirons2019unse_djvu.txt",
+        "https://towns-and-nature.blogspot.com/2025/04/pittsburgh-pa-national-tube-co.html"
+      ],
+      "note": "AISA directories give the site as Elba Station, later Laughlin's Station, on the Baltimore and Ohio Railroad (1882-1890) and 'Second ave., twenty-third ward' (1892-98); in 1926 it was National Tube Company's Continental Department, Second Ave. An unsourced blog says the Continental works was later absorbed into J&L's plant; that is a lead, not evidence. No reliable source opened ties the site to a present-day use."
+    }
+  }
+}

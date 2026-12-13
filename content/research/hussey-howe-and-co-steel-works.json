@@ -1,0 +1,52 @@
+{
+  "id": "hussey-howe-and-co-steel-works",
+  "audited": "2026-12-13",
+  "fields": {
+    "closed": {
+      "status": "unresolved",
+      "value": null,
+      "sources": [],
+      "checked": [
+        "https://archive.org/details/directoryofirons1619unse",
+        "https://archive.org/details/directoryofirons1910unse",
+        "https://archive.org/details/directoryofirons2019unse",
+        "https://npgallery.nps.gov/GetAsset/e19ba24d-6b24-4b6b-a296-baafd27b7486",
+        "https://archive.org/details/alleghenycountys00thur"
+      ],
+      "note": "Became Howe, Brown & Co. (Thurston 1888) and then a Crucible Steel works. AISA/AISI Directory of Iron and Steel Works 1904 (p. 145-6): 'Howe, Brown & Co. Works, Penn ave. and Seventeenth st., Pittsburgh, Pa. Established in 1859'. 1910 supplement (p. 10): the Howe, Brown & Co. Works 'are idle and not likely to be again operated'. The works is absent from the 1926 edition. Strip Historic District nomination (Section 8, p. 19): 'The company closed at this location in the early twentieth century.' No exact year found."
+    },
+    "fate": {
+      "status": "unresolved",
+      "value": null,
+      "sources": [],
+      "checked": [
+        "https://npgallery.nps.gov/GetAsset/e19ba24d-6b24-4b6b-a296-baafd27b7486",
+        "https://archive.org/details/directoryofirons2019unse",
+        "https://www.sia-web.org/wordpress/wp-content/uploads/2025/02/SIAPittsburghGuideBook1993.pdf"
+      ],
+      "note": "The Strip Historic District nomination (Section 8, p. 19) places Hussey, Wells and Company 'at 17th Street between Smallman Street and Penn Avenue' and says 'None of these industrial resources exist today', but does not say what occupies the works site now. No other source tying the site to a present use was found."
+    },
+    "today_name": {
+      "status": "unresolved",
+      "value": null,
+      "sources": [],
+      "checked": [
+        "https://npgallery.nps.gov/GetAsset/e19ba24d-6b24-4b6b-a296-baafd27b7486",
+        "https://archive.org/details/directoryofirons2019unse",
+        "https://www.sia-web.org/wordpress/wp-content/uploads/2025/02/SIAPittsburghGuideBook1993.pdf"
+      ],
+      "note": "The Strip Historic District nomination (Section 8, p. 19) places Hussey, Wells and Company 'at 17th Street between Smallman Street and Penn Avenue' and says 'None of these industrial resources exist today', but does not say what occupies the works site now. No other source tying the site to a present use was found."
+    },
+    "today_summary": {
+      "status": "unresolved",
+      "value": null,
+      "sources": [],
+      "checked": [
+        "https://npgallery.nps.gov/GetAsset/e19ba24d-6b24-4b6b-a296-baafd27b7486",
+        "https://archive.org/details/directoryofirons2019unse",
+        "https://www.sia-web.org/wordpress/wp-content/uploads/2025/02/SIAPittsburghGuideBook1993.pdf"
+      ],
+      "note": "The Strip Historic District nomination (Section 8, p. 19) places Hussey, Wells and Company 'at 17th Street between Smallman Street and Penn Avenue' and says 'None of these industrial resources exist today', but does not say what occupies the works site now. No other source tying the site to a present use was found."
+    }
+  }
+}

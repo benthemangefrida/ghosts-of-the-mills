@@ -1,0 +1,90 @@
+{
+  "id": "american-iron-works",
+  "audited": "2026-12-13",
+  "fields": {
+    "closed": {
+      "status": "conflicting",
+      "value": null,
+      "sources": [],
+      "checked": [
+        "https://www.hmdb.org/m.asp?m=174472",
+        "https://files.dep.state.pa.us/environmentalcleanupbrownfields/BrownfieldRedevelopment/BrownfieldRedevelopmentPortalFiles/success_stories/2022/Southside%20Works.pdf",
+        "https://www.ura.org/pages/southside-works"
+      ],
+      "note": "The Rivers of Steel marker on the site dates the mill's 'demise' to 1984 (and says the coke plant across the river ran under LTV until 1998). The Pennsylvania DEP fact sheet says LTV closed the plant in 1985. The URA page gives no closing year. Neither source says which departments stopped when, so no single year is recorded."
+    },
+    "fate": {
+      "status": "supported",
+      "value": "redeveloped",
+      "sources": [
+        {
+          "url": "https://files.dep.state.pa.us/environmentalcleanupbrownfields/BrownfieldRedevelopment/BrownfieldRedevelopmentPortalFiles/success_stories/2022/Southside%20Works.pdf",
+          "locator": "Pennsylvania DEP Land Recycling Program fact sheet \"South Side Works\", first paragraph",
+          "quote": "This 123-acre site – once a sprawling LTV Steel plant – is now home to a model of urban brownfield redevelopment.",
+          "published": "2025-11",
+          "accessed": "2026-12-13"
+        },
+        {
+          "url": "https://www.ura.org/pages/southside-works",
+          "locator": "\"Background\" section",
+          "quote": "The URA purchased the 123-acre site, formerly the LTV Steel Co. steel mill, in 1993.",
+          "published": "undated",
+          "accessed": "2026-12-13"
+        },
+        {
+          "url": "https://www.hmdb.org/m.asp?m=174472",
+          "locator": "Inscription of the Rivers of Steel marker \"Jones & Laughlin Steel Company, 1853-1984\", first paragraph (marker stands on the Three Rivers Heritage Trail, South Side Flats)",
+          "quote": "The plant was located on this stretch of land and on a tract directly across the river.",
+          "published": "page revised 2023-02-02",
+          "accessed": "2026-12-13"
+        }
+      ],
+      "checked": [],
+      "note": "Identity chain: the 1879 sheet lists the American works under Jones & Laughlins; the on-site marker places the J&L plant on this stretch of the South Side riverfront and says LTV bought J&L; URA and DEP describe the redevelopment of the LTV mill site."
+    },
+    "today_name": {
+      "status": "supported",
+      "value": "SouthSide Works",
+      "sources": [
+        {
+          "url": "https://www.ura.org/pages/southside-works",
+          "locator": "Page heading \"SouthSide Works\", opening paragraph",
+          "quote": "SouthSide Works is a 123-acre riverfront brownfield redevelopment situated along the Monongahela River on the former site of a closed steel mill.",
+          "published": "undated",
+          "accessed": "2026-12-13"
+        },
+        {
+          "url": "https://www.hmdb.org/m.asp?m=174472",
+          "locator": "Inscription of the Rivers of Steel marker \"Jones & Laughlin Steel Company, 1853-1984\", first paragraph (marker stands on the Three Rivers Heritage Trail, South Side Flats)",
+          "quote": "The plant was located on this stretch of land and on a tract directly across the river.",
+          "published": "page revised 2023-02-02",
+          "accessed": "2026-12-13"
+        }
+      ],
+      "checked": [],
+      "note": "Spelling follows the URA page. The DEP fact sheet writes 'South Side Works'."
+    },
+    "today_summary": {
+      "status": "supported",
+      "value": "A mixed-use riverfront development of offices, shops and housing on the 123-acre former LTV Steel mill site, bought by the Urban Redevelopment Authority in 1993.",
+      "sources": [
+        {
+          "url": "https://www.ura.org/pages/southside-works",
+          "locator": "\"Background\" section",
+          "quote": "The URA purchased the 123-acre site, formerly the LTV Steel Co. steel mill, in 1993.",
+          "published": "undated",
+          "accessed": "2026-12-13"
+        },
+        {
+          "url": "https://files.dep.state.pa.us/environmentalcleanupbrownfields/BrownfieldRedevelopment/BrownfieldRedevelopmentPortalFiles/success_stories/2022/Southside%20Works.pdf",
+          "locator": "Pennsylvania DEP Land Recycling Program fact sheet \"South Side Works\", third paragraph",
+          "quote": "a mix of office, medical, recreational, and retail uses, along with over 800 housing units",
+          "published": "2025-11",
+          "accessed": "2026-12-13"
+        }
+      ],
+      "checked": [],
+      "note": ""
+    }
+  }
+}

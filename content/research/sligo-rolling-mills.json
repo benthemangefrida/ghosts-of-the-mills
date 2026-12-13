@@ -1,0 +1,57 @@
+{
+  "id": "sligo-rolling-mills",
+  "audited": "2026-12-13",
+  "fields": {
+    "closed": {
+      "status": "unresolved",
+      "value": null,
+      "sources": [],
+      "checked": [
+        "https://archive.org/download/directoryofirons1619unse/directoryofirons1619unse_djvu.txt"
+      ],
+      "note": "AISA directory, 16th edition (1904), p. 364, list of long inactive, abandoned or dismantled works: 'Dismantled in 1903 and machinery removed to Connellsville, Fayette county, Pennsylvania.' The same edition, p. 271, says the Connellsville mill was 'first put in operation on September 30, 1903, to continue the business of the Sligo Rolling Mills, formerly located at Pittsburgh'. The mill was a working plant in the 1898 edition. 1903 is the year it was dismantled; the year it last rolled iron is not stated, so the closing year stays open (1903 at the latest)."
+    },
+    "fate": {
+      "status": "unresolved",
+      "value": null,
+      "sources": [],
+      "checked": [
+        "https://archive.org/download/directoryofirons1619unse/directoryofirons1619unse_djvu.txt",
+        "https://archive.org/download/directoryofirons1418unse/directoryofirons1418unse_djvu.txt",
+        "https://artsandculture.google.com/story/owWhHqDsPdbhSw",
+        "https://www.sia-web.org/wordpress/wp-content/uploads/2025/02/SIAPittsburghGuideBook1993.pdf",
+        "https://stationsquare.com/history",
+        "https://www.cmu.edu/steinbrenner/brownfields/case-studies/pdf/station%20square1.pdf"
+      ],
+      "note": "No source opened ties the mill site to a present-day use. The 1898 and 1904 directories place the works \"on the South Side, below the Monongahela bridge\". A Heinz History Center story names Lyon, Shorb & Company as \"also known as the Sligo Iron Works\" but says nothing of the site today. The 1993 SIA guidebook and the Station Square pages opened do not mention the Sligo mill."
+    },
+    "today_name": {
+      "status": "unresolved",
+      "value": null,
+      "sources": [],
+      "checked": [
+        "https://archive.org/download/directoryofirons1619unse/directoryofirons1619unse_djvu.txt",
+        "https://archive.org/download/directoryofirons1418unse/directoryofirons1418unse_djvu.txt",
+        "https://artsandculture.google.com/story/owWhHqDsPdbhSw",
+        "https://www.sia-web.org/wordpress/wp-content/uploads/2025/02/SIAPittsburghGuideBook1993.pdf",
+        "https://stationsquare.com/history",
+        "https://www.cmu.edu/steinbrenner/brownfields/case-studies/pdf/station%20square1.pdf"
+      ],
+      "note": "No source opened ties the mill site to a present-day use. The 1898 and 1904 directories place the works \"on the South Side, below the Monongahela bridge\". A Heinz History Center story names Lyon, Shorb & Company as \"also known as the Sligo Iron Works\" but says nothing of the site today. The 1993 SIA guidebook and the Station Square pages opened do not mention the Sligo mill."
+    },
+    "today_summary": {
+      "status": "unresolved",
+      "value": null,
+      "sources": [],
+      "checked": [
+        "https://archive.org/download/directoryofirons1619unse/directoryofirons1619unse_djvu.txt",
+        "https://archive.org/download/directoryofirons1418unse/directoryofirons1418unse_djvu.txt",
+        "https://artsandculture.google.com/story/owWhHqDsPdbhSw",
+        "https://www.sia-web.org/wordpress/wp-content/uploads/2025/02/SIAPittsburghGuideBook1993.pdf",
+        "https://stationsquare.com/history",
+        "https://www.cmu.edu/steinbrenner/brownfields/case-studies/pdf/station%20square1.pdf"
+      ],
+      "note": "No source opened ties the mill site to a present-day use. The 1898 and 1904 directories place the works \"on the South Side, below the Monongahela bridge\". A Heinz History Center story names Lyon, Shorb & Company as \"also known as the Sligo Iron Works\" but says nothing of the site today. The 1993 SIA guidebook and the Station Square pages opened do not mention the Sligo mill."
+    }
+  }
+}

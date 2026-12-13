@@ -1,0 +1,54 @@
+{
+  "id": "u-s-i-and-t-p-wks-rolling-mills",
+  "audited": "2026-12-13",
+  "fields": {
+    "closed": {
+      "status": "unresolved",
+      "value": null,
+      "sources": [],
+      "checked": [
+        "https://archive.org/download/directoryironan00instgoog/directoryironan00instgoog_djvu.txt",
+        "https://archive.org/download/directoryironan05instgoog/directoryironan05instgoog_djvu.txt",
+        "https://archive.org/download/directoryofirons1418unse/directoryofirons1418unse_djvu.txt",
+        "https://archive.org/download/directoryofirons1619unse/directoryofirons1619unse_djvu.txt",
+        "https://archive.org/download/directoryofirons1910unse/directoryofirons1910unse_djvu.txt",
+        "https://archive.org/download/directoryofirons2019unse/directoryofirons2019unse_djvu.txt",
+        "https://exhibit.library.pitt.edu/labor_legacy/McKeesportTechChrono.htm"
+      ],
+      "note": "No closure year found. The 1882 AISA directory (p. 122) lists 'United States Iron and Tin Plate Works ... Works at Demmler Station, McKeesport', and the 1884-1898 editions give 'Built in 1873-4; burned and rebuilt in 1883'. By 1904 (p. 60) it was the 'United States Works, Demmler, (eighth ward, McKeesport,)' of the American Sheet and Tin Plate Company, and the 1910 supplement (p. 157) still lists it making tin and terne plates. It is absent from the 1926 edition, where Demmler appears only as a Firth-Sterling Steel works. The end falls between 1910 and 1926, undated."
+    },
+    "fate": {
+      "status": "unresolved",
+      "value": null,
+      "sources": [],
+      "checked": [
+        "https://archive.org/download/directoryofirons1619unse/directoryofirons1619unse_djvu.txt",
+        "https://archive.org/download/directoryofirons2019unse/directoryofirons2019unse_djvu.txt",
+        "https://exhibit.library.pitt.edu/labor_legacy/McKeesportTechChrono.htm"
+      ],
+      "note": "AISA directories place the works at Demmler Station, in the eighth ward of McKeesport, not in Pittsburgh. No source opened says what occupies the Demmler site now; the Pitt McKeesport chronology has no entry for this works."
+    },
+    "today_name": {
+      "status": "unresolved",
+      "value": null,
+      "sources": [],
+      "checked": [
+        "https://archive.org/download/directoryofirons1619unse/directoryofirons1619unse_djvu.txt",
+        "https://archive.org/download/directoryofirons2019unse/directoryofirons2019unse_djvu.txt",
+        "https://exhibit.library.pitt.edu/labor_legacy/McKeesportTechChrono.htm"
+      ],
+      "note": "AISA directories place the works at Demmler Station, in the eighth ward of McKeesport, not in Pittsburgh. No source opened says what occupies the Demmler site now; the Pitt McKeesport chronology has no entry for this works."
+    },
+    "today_summary": {
+      "status": "unresolved",
+      "value": null,
+      "sources": [],
+      "checked": [
+        "https://archive.org/download/directoryofirons1619unse/directoryofirons1619unse_djvu.txt",
+        "https://archive.org/download/directoryofirons2019unse/directoryofirons2019unse_djvu.txt",
+        "https://exhibit.library.pitt.edu/labor_legacy/McKeesportTechChrono.htm"
+      ],
+      "note": "AISA directories place the works at Demmler Station, in the eighth ward of McKeesport, not in Pittsburgh. No source opened says what occupies the Demmler site now; the Pitt McKeesport chronology has no entry for this works."
+    }
+  }
+}

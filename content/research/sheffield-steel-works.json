@@ -1,0 +1,52 @@
+{
+  "id": "sheffield-steel-works",
+  "audited": "2026-12-13",
+  "fields": {
+    "closed": {
+      "status": "unresolved",
+      "value": null,
+      "sources": [],
+      "checked": [
+        "https://archive.org/details/ironworksofunite00ameriala",
+        "https://archive.org/details/directoryofirons1619unse",
+        "https://archive.org/details/directoryofirons1910unse",
+        "https://archive.org/details/directoryofirons2019unse",
+        "https://www.crucible.com/history.aspx?c=20"
+      ],
+      "note": "AISA/AISI Directory of Iron and Steel Works 1876: 'Sheffield Steel Works, Singer, Nimick & Co., Pittsburgh. Built in 1848.' 1904 (p. 147): 'Singer, Nimick & Co. Works, in the thirty-fourth ward, Pittsburgh', Crucible Steel Company of America. The 1910 supplement lists it as working. 1926 edition (p. C 124): 'Singer-Nimick Works, West Carson St., Pittsburgh, Pa. (idle).' Idle is not closed, and no source giving the last year of operation or of abandonment was found."
+    },
+    "fate": {
+      "status": "unresolved",
+      "value": null,
+      "sources": [],
+      "checked": [
+        "https://archive.org/details/directoryofirons2019unse",
+        "https://www.sia-web.org/wordpress/wp-content/uploads/2025/02/SIAPittsburghGuideBook1993.pdf",
+        "https://npgallery.nps.gov/NRHP/GetAsset/NRHP/64500532_text"
+      ],
+      "note": "No source read ties the West Carson Street works site to a present-day occupant or use; web searches returned nothing on the site."
+    },
+    "today_name": {
+      "status": "unresolved",
+      "value": null,
+      "sources": [],
+      "checked": [
+        "https://archive.org/details/directoryofirons2019unse",
+        "https://www.sia-web.org/wordpress/wp-content/uploads/2025/02/SIAPittsburghGuideBook1993.pdf",
+        "https://npgallery.nps.gov/NRHP/GetAsset/NRHP/64500532_text"
+      ],
+      "note": "No source read ties the West Carson Street works site to a present-day occupant or use; web searches returned nothing on the site."
+    },
+    "today_summary": {
+      "status": "unresolved",
+      "value": null,
+      "sources": [],
+      "checked": [
+        "https://archive.org/details/directoryofirons2019unse",
+        "https://www.sia-web.org/wordpress/wp-content/uploads/2025/02/SIAPittsburghGuideBook1993.pdf",
+        "https://npgallery.nps.gov/NRHP/GetAsset/NRHP/64500532_text"
+      ],
+      "note": "No source read ties the West Carson Street works site to a present-day occupant or use; web searches returned nothing on the site."
+    }
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "id": "star-rolling-mills",
+  "audited": "2026-12-13",
+  "fields": {
+    "closed": {
+      "status": "unresolved",
+      "value": null,
+      "sources": [],
+      "checked": [
+        "https://archive.org/details/ironworksofunite00ameriala",
+        "https://archive.org/details/directoryofirons1418unse",
+        "https://archive.org/details/directoryofirons1619unse",
+        "https://archive.org/details/directoryofirons2019unse",
+        "https://archive.org/details/alleghenycountys00thur"
+      ],
+      "note": "Still working in the last directory read; no later source found. AISA/AISI Directory of Iron and Steel Works 1898 (p. 128): 'Star Iron and Steel Works, Lindsay & McCutcheon, Allegheny. Office and works, 88 Rebecca st. ... Built in 1862'. 1904 (p. 13): 'McCutcheon Mill, 88 Rebecca st., Allegheny, Pa. Built in 1862 ... Brands, \"Star\" for horseshoe bars ... (Formerly operated by the American Steel Hoop Company.)', then Carnegie Steel. 1926 (p. 93): 'McCutcheon Mills, North Side, Pittsburgh, Pa.: blt. 1862', listed with working furnaces and trains. The changes of owner and name are not closures. One web search for the later history of the McCutcheon Mills returned nothing usable."
+    },
+    "fate": {
+      "status": "unresolved",
+      "value": null,
+      "sources": [],
+      "checked": [
+        "https://archive.org/details/directoryofirons1619unse",
+        "https://archive.org/details/directoryofirons2019unse"
+      ],
+      "note": "No source read ties the works site at 88 Rebecca Street, Allegheny (North Side), to a present-day occupant or use."
+    },
+    "today_name": {
+      "status": "unresolved",
+      "value": null,
+      "sources": [],
+      "checked": [
+        "https://archive.org/details/directoryofirons1619unse",
+        "https://archive.org/details/directoryofirons2019unse"
+      ],
+      "note": "No source read ties the works site at 88 Rebecca Street, Allegheny (North Side), to a present-day occupant or use."
+    },
+    "today_summary": {
+      "status": "unresolved",
+      "value": null,
+      "sources": [],
+      "checked": [
+        "https://archive.org/details/directoryofirons1619unse",
+        "https://archive.org/details/directoryofirons2019unse"
+      ],
+      "note": "No source read ties the works site at 88 Rebecca Street, Allegheny (North Side), to a present-day occupant or use."
+    }
+  }
+}
