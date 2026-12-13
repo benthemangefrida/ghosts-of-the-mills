@@ -26,3 +26,26 @@ Do not mark the Linear stage issue Done until the review report’s **verdict** 
 - No backend, CMS, accounts, or paid API keys
 - Every shipped fact and photo needs sources / credit / rights
 - Prefer high-level map motion quality and honest location confidence
+
+## Token-light navigation (graphify)
+
+A project knowledge graph lives in `graphify-out/` (~**11× fewer tokens** per question vs reading the corpus naively).
+
+**Before bulk-reading source or the end-state spec**, prefer:
+
+```bash
+graphify query "<question>" --budget 1500
+graphify explain "<node label>"
+graphify path "<A>" "<B>"
+```
+
+Open `graphify-out/graph.html` for a visual map; skim `graphify-out/GRAPH_REPORT.md` for god nodes and bridges.
+
+After meaningful code/doc changes:
+
+```bash
+/graphify --update          # or: graphify extract + rebuild
+# code-only: AST path needs no LLM
+```
+
+Do not re-ingest the whole tree on every turn. Query first; open files only for the cited `source_location`s.

@@ -1,0 +1,158 @@
+{
+  "/Users/bmangefr/mill_ghosts/.vscode/extensions.json": {
+    "mtime": 1797177866.7720244,
+    "seen": 1797178815.816422,
+    "ast_hash": "200d2e103f19aa20cbc8eb59dd6079b1",
+    "semantic_hash": "200d2e103f19aa20cbc8eb59dd6079b1"
+  },
+  "/Users/bmangefr/mill_ghosts/content/sites.json": {
+    "mtime": 1797177902.902771,
+    "seen": 1797178815.816424,
+    "ast_hash": "58e0494c51d30eb3494f7c9198986bb9",
+    "semantic_hash": "58e0494c51d30eb3494f7c9198986bb9"
+  },
+  "/Users/bmangefr/mill_ghosts/package.json": {
+    "mtime": 1797178591.1765456,
+    "seen": 1797178815.816426,
+    "ast_hash": "f30e3b255b71defb2d68dd4714c63cdc",
+    "semantic_hash": "f30e3b255b71defb2d68dd4714c63cdc"
+  },
+  "/Users/bmangefr/mill_ghosts/pipeline/download-hgl-map.mjs": {
+    "mtime": 1797178502.1505919,
+    "seen": 1797178815.816427,
+    "ast_hash": "b209196370d8cf1a832a0e7a57e216da",
+    "semantic_hash": "b209196370d8cf1a832a0e7a57e216da"
+  },
+  "/Users/bmangefr/mill_ghosts/pipeline/milestone-review.mjs": {
+    "mtime": 1797178591.174291,
+    "seen": 1797178815.816427,
+    "ast_hash": "4c5bf223b415819282bdf1e6481a7e01",
+    "semantic_hash": "4c5bf223b415819282bdf1e6481a7e01"
+  },
+  "/Users/bmangefr/mill_ghosts/pipeline/tile-historic-map.py": {
+    "mtime": 1797177902.9858298,
+    "seen": 1797178815.816428,
+    "ast_hash": "27c20ad61240848fbd3ef2ebff3ffc75",
+    "semantic_hash": "27c20ad61240848fbd3ef2ebff3ffc75"
+  },
+  "/Users/bmangefr/mill_ghosts/pipeline/validate-sites.mjs": {
+    "mtime": 1797177902.9611354,
+    "seen": 1797178815.816428,
+    "ast_hash": "42620b019cc501c6874f576ebd4191de",
+    "semantic_hash": "42620b019cc501c6874f576ebd4191de"
+  },
+  "/Users/bmangefr/mill_ghosts/src/App.svelte": {
+    "mtime": 1797177926.3340888,
+    "seen": 1797178815.8164291,
+    "ast_hash": "f117834e75f9f7c6ea9cd624d66905d1",
+    "semantic_hash": "f117834e75f9f7c6ea9cd624d66905d1"
+  },
+  "/Users/bmangefr/mill_ghosts/src/main.ts": {
+    "mtime": 1797177866.772737,
+    "seen": 1797178815.81643,
+    "ast_hash": "6754eb730810f7dd7273f4aea2c86474",
+    "semantic_hash": "6754eb730810f7dd7273f4aea2c86474"
+  },
+  "/Users/bmangefr/mill_ghosts/svelte.config.js": {
+    "mtime": 1797177866.7673213,
+    "seen": 1797178815.81643,
+    "ast_hash": "c75647575a823f80e9d2e5e8bfb8c8bc",
+    "semantic_hash": "c75647575a823f80e9d2e5e8bfb8c8bc"
+  },
+  "/Users/bmangefr/mill_ghosts/tsconfig.app.json": {
+    "mtime": 1797177866.7684622,
+    "seen": 1797178815.81643,
+    "ast_hash": "2361dacf68c6c20276a699fb3e4139f8",
+    "semantic_hash": "2361dacf68c6c20276a699fb3e4139f8"
+  },
+  "/Users/bmangefr/mill_ghosts/tsconfig.json": {
+    "mtime": 1797177866.7710364,
+    "seen": 1797178815.816431,
+    "ast_hash": "a3d39fa780ebff65444de257f291ce6c",
+    "semantic_hash": "a3d39fa780ebff65444de257f291ce6c"
+  },
+  "/Users/bmangefr/mill_ghosts/tsconfig.node.json": {
+    "mtime": 1797177866.7677426,
+    "seen": 1797178815.8164322,
+    "ast_hash": "f9cb81ddcea69ffdab672fc8c48dca66",
+    "semantic_hash": "f9cb81ddcea69ffdab672fc8c48dca66"
+  },
+  "/Users/bmangefr/mill_ghosts/vite.config.ts": {
+    "mtime": 1797177866.7713706,
+    "seen": 1797178815.8164322,
+    "ast_hash": "e4d450f1f0aced05af60955348c9a190",
+    "semantic_hash": "e4d450f1f0aced05af60955348c9a190"
+  },
+  "/Users/bmangefr/mill_ghosts/AGENTS.md": {
+    "mtime": 1797178591.1665707,
+    "seen": 1797178815.816433,
+    "ast_hash": "7006d78ab81d27c17190c7fe882481ee",
+    "semantic_hash": "7006d78ab81d27c17190c7fe882481ee"
+  },
+  "/Users/bmangefr/mill_ghosts/README.md": {
+    "mtime": 1797178591.176514,
+    "seen": 1797178815.816433,
+    "ast_hash": "b3b787194fb155e0ab45377b1f775ede",
+    "semantic_hash": "b3b787194fb155e0ab45377b1f775ede"
+  },
+  "/Users/bmangefr/mill_ghosts/content/README.md": {
+    "mtime": 1797177902.928206,
+    "seen": 1797178815.816434,
+    "ast_hash": "7c07d0411a87e61c966c142d2d41e1e9",
+    "semantic_hash": "7c07d0411a87e61c966c142d2d41e1e9"
+  },
+  "/Users/bmangefr/mill_ghosts/docs/agents/milestone-review-loop.md": {
+    "mtime": 1797178591.1674635,
+    "seen": 1797178815.816434,
+    "ast_hash": "dc76e6f14099f95a942b8d5b3a421b6d",
+    "semantic_hash": "dc76e6f14099f95a942b8d5b3a421b6d"
+  },
+  "/Users/bmangefr/mill_ghosts/docs/agents/prompts/milestone-review.md": {
+    "mtime": 1797178591.168599,
+    "seen": 1797178815.8164349,
+    "ast_hash": "bed0f6c5dba70b82caf6a2056147e6cf",
+    "semantic_hash": "bed0f6c5dba70b82caf6a2056147e6cf"
+  },
+  "/Users/bmangefr/mill_ghosts/docs/reviews/README.md": {
+    "mtime": 1797178591.1755595,
+    "seen": 1797178815.8164349,
+    "ast_hash": "99dec338504cbb00f31104a74e157c76",
+    "semantic_hash": "99dec338504cbb00f31104a74e157c76"
+  },
+  "/Users/bmangefr/mill_ghosts/index.html": {
+    "mtime": 1797177926.3343282,
+    "seen": 1797178815.816436,
+    "ast_hash": "b140adc1a633636c272365003d7ee681",
+    "semantic_hash": "b140adc1a633636c272365003d7ee681"
+  },
+  "/Users/bmangefr/mill_ghosts/pipeline/README.md": {
+    "mtime": 1797178591.1764696,
+    "seen": 1797178815.816436,
+    "ast_hash": "963c8527bd95040beb9970cce306eb16",
+    "semantic_hash": "963c8527bd95040beb9970cce306eb16"
+  },
+  "/Users/bmangefr/mill_ghosts/specs/Ghosts of the Mills end-state spec.md": {
+    "mtime": 1797177112.1912344,
+    "seen": 1797178815.816437,
+    "ast_hash": "d3230efd605893d58e05cabc467f7bb8",
+    "semantic_hash": "d3230efd605893d58e05cabc467f7bb8"
+  },
+  "/Users/bmangefr/mill_ghosts/tests/README.md": {
+    "mtime": 1797177903.0019503,
+    "seen": 1797178815.816437,
+    "ast_hash": "f8d12b2d02796cad25ad72e09c79fce1",
+    "semantic_hash": "f8d12b2d02796cad25ad72e09c79fce1"
+  },
+  "/Users/bmangefr/mill_ghosts/public/favicon.svg": {
+    "mtime": 1797177866.7699482,
+    "seen": 1797178815.816438,
+    "ast_hash": "7e840862161341271697daa99a40d76b",
+    "semantic_hash": "7e840862161341271697daa99a40d76b"
+  },
+  "/Users/bmangefr/mill_ghosts/public/icons.svg": {
+    "mtime": 1797177866.769532,
+    "seen": 1797178815.816438,
+    "ast_hash": "3b4fcfcf393eca4d264dca4a4663bc37",
+    "semantic_hash": "3b4fcfcf393eca4d264dca4a4663bc37"
+  }
+}
