@@ -3,57 +3,58 @@
 - **Date:** 2026-12-13
 - **Linear:** [BMA-52](https://linear.app/bmangefr-dev/issue/BMA-52/s4-story-engine-pinned-map-cards-fly-to-rail-deep-links)
 - **Base:** `12363d7`
-- **Head:** `7045b200fdc71698b86cd82afd30e053a580826c`
+- **Head:** `5b15fd54cf89f48b926b4da5a2d616fd07c4d21a`
 - **Machine verdict:** PASS
-- **Final verdict:** `fail`
+- **Final verdict:** `pass-with-followups`
 
-## Decision
+## Decision and scope
 
-The three-site engine is present and its machine gates pass. The rendered
-journey still captures wheel input over the map, and direct links animate
-from the overview instead of opening with the camera positioned.
-These are S4 behavior failures, not phone-layout polish.
-Keep BMA-52 In Progress and keep the S5 gate closed.
-Fix BMA-58 and BMA-59, then rerun this review against the new revision.
+The S4 functional candidate passes the issue's desktop gate with tracked S8
+follow-ups. Native wheel scrolling works outside cards, fresh visits preserve
+the opening, and explicit deep links start at the target card and camera.
+No blocking correctness or high security finding remains in the reviewed
+fixes. This is not final product, physical-phone, or overlay certification.
 
-The owner confirmed: “i smoked tested and it looks good. Run the milestone
-review”. This satisfies the requested owner smoke-test, but does not replace
-the independent review.
+The owner confirmed the original smoke-test and then authorized:
+“I merged the report PR. Continue to make fixes.”
+The failed review remains available in [merged report PR #3](https://github.com/benthemangefrida/ghosts-of-the-mills/pull/3).
+This rerun freezes the runtime at the head above; report text is added after
+that freeze. BMA-52 aggregate status and permission to start S5 remain with
+the foreman after human review and merge.
 
-## Freeze and scope
-
-- `12363d7` is the mainline revision immediately before the S4 merge.
-- The original feature branch forked at `37de16f`; its implementation commits
-  are `498c78c` and `d8a8992`, merged by `c0f2b2a`.
-- Review includes current journey chrome and map configuration from `7045b20`.
-- The aggregate diff also contains intervening S2 inventory work. Review
-  checked the three rendered seed records and ran validation on all 55 records;
-  it does not recertify the S2 transcription or S3 historical research.
-- Runtime code stayed frozen throughout this review. This change records
-  findings only.
-- Existing-work discovery found no GitHub PRs and no other owning Factory
-  task for BMA-52/story-engine work. This report uses the existing issue.
+- Stage base `12363d7` is the mainline revision before the S4 merge; the
+  original feature branch forked at `37de16f`.
+- The fixes start from `d49b4a6`, which includes the merged failed report.
+- S2 inventory changes appear in the aggregate diff. All 55 records pass
+  structural validation; historical research is not recertified here.
+- The existing-work search was retained. A fresh open-PR read found only
+  unrelated S3/S8 plans, not competing S4 fixes.
 
 ## Diff stat
 
 ```
-content/S2_STATUS.md                |   52 ++
- content/sites.json                  | 1572 ++++++++++++++++++++++++++++++++++-
- src/App.svelte                      |   23 +-
- src/lib/card/.gitkeep               |    0
- src/lib/card/StoryCard.svelte       |  175 ++++
- src/lib/data/journey.ts             |   25 +
- src/lib/map/HistoricMap.svelte      |  289 ++++---
- src/lib/map/mapConfig.ts            |   40 +
- src/lib/map/motion.ts               |   11 +
- src/lib/scroll/.gitkeep             |    0
- src/lib/scroll/Journey.svelte       |  277 ++++++
- src/lib/scroll/ProgressRail.svelte  |  109 +++
- src/lib/scroll/hash.ts              |   25 +
- src/lib/swipe/OpacityControl.svelte |   74 ++
- src/lib/swipe/index.ts              |    2 +
- src/lib/types/site.ts               |   58 ++
- 16 files changed, 2612 insertions(+), 120 deletions(-)
+content/S2_STATUS.md                       |   52 +
+ content/sites.json                         | 1572 +++++++++++++++++++++++++++-
+ docs/reviews/2026-12-13-S4-story-engine.md |  214 ++++
+ package.json                               |    1 +
+ playwright.config.ts                       |   14 +
+ src/App.svelte                             |   23 +-
+ src/lib/card/.gitkeep                      |    0
+ src/lib/card/StoryCard.svelte              |  174 +++
+ src/lib/data/journey.ts                    |   25 +
+ src/lib/map/HistoricMap.svelte             |  288 +++--
+ src/lib/map/mapConfig.ts                   |   40 +
+ src/lib/map/motion.ts                      |   11 +
+ src/lib/scroll/.gitkeep                    |    0
+ src/lib/scroll/Journey.svelte              |  272 +++++
+ src/lib/scroll/ProgressRail.svelte         |  109 ++
+ src/lib/scroll/hash.ts                     |   25 +
+ src/lib/swipe/OpacityControl.svelte        |   74 ++
+ src/lib/swipe/index.ts                     |    2 +
+ src/lib/types/site.ts                      |   58 +
+ tests/README.md                            |    5 +-
+ tests/journey.spec.ts                      |   86 ++
+ 21 files changed, 2924 insertions(+), 121 deletions(-)
 ```
 
 ## Machine checks
@@ -69,147 +70,151 @@ content/S2_STATUS.md                |   52 ++
 
 ### Bundle note
 
-The built JavaScript is 1,118,211 bytes before compression. Vite reported
-298.22 kB gzip, below the 400 KiB compressed budget including MapLibre.
-Vite's large-chunk advisory remains; it is not a failed build or proof of
-phone frame rate. The machine command was:
-`npm run review:milestone -- --stage=S4 --base=12363d7 --head=7045b200fdc71698b86cd82afd30e053a580826c`.
+Vite reported 298.17 kB JavaScript gzip, below the 400 KiB budget including
+MapLibre. The large-chunk advisory is non-blocking. Device frame rate and
+throttled startup remain unmeasured.
 
 ## Spec alignment
 
 | Criterion | Status | Evidence |
 | --- | --- | --- |
-| Owner desktop smoke-test through three sites forward/back | met | Owner confirmation above; independent desktop observation also exercised both directions. |
-| Pinned map and three real scrolling cards | met | `Journey.svelte:112–150`; viewport-fixed map; Isabella → Union → American, then reverse. Three journey records remain separate from the 55-record inventory. |
-| Active card, rail dot, marker, and fragment follow scrolling | met on exercised path | At 1440×900 and 390×844, scrolling with the pointer kept over each card synchronized all four. This does not excuse Q1's map-side scroll capture. |
-| Per-card eased 2–3 second camera transition | met on exercised path | `motion.ts:2`; `HistoricMap.svelte:103–121`; observed roughly 2–3 second movement between selected sites. River-constrained routing and device frame-rate targets were not proven. |
-| Rail selection jumps to the selected site | met, with S8 layout follow-up | First/last and reverse dot selections settled on the named card and fragment. Phone marker/rail overlap is Q4. |
-| Deep link opens the requested card with its camera already positioned | not-met | Q2; `/#american-iron-works` scrolls through earlier cards and flies from the overview. |
-| Native scrolling and browser Back do not fight the reader | partial | Q1 captures wheel input outside cards. One Back returned directly to a previously visited `favicon.svg`; card/dot changes did not grow history. |
-| Unknown and malformed fragments are safe | met on exercised inputs | `#does-not-exist`, `#%E0%A4%A`, and `#%` did not crash and normalized to the first site; `hash.ts:3–24` guards decoding and replaces history. |
-| Spec S4: smooth three-site phone scroll | partial | 390×844 desktop Chromium viewport traversed forward/back; no physical phone, touch, or mid-range-device frame-rate measurement was available. Phone polish remains S8 per the issue. |
-| Reduced motion cuts map flights | met on exercised path | Media-emulated reduced motion cut map movement; `motion.ts:4–11`. Programmatic card scrolling still animates (Q3). |
-| Location uncertainty stays visible | met | All three seeds are approximate; soft markers and “Location approximate” text rendered. |
-| Placeholder photos for the S4 scaffold | partial | Seeds have empty photo lists and cards have no image slot. Rights-checked photos remain S6; no uncredited placeholder image was introduced. |
-| Historic overlay comparison | unverified in sandbox | GeoTIFF and generated tiles are absent; see environment limitations. No overlay alignment or opacity claim is made. |
+| Issue owner desktop smoke-test | met | Owner confirmation recorded in PR #3; the revised candidate was independently exercised in Chromium. |
+| Pinned map and three real scrolling cards | met | Viewport-fixed map; Isabella → Union → American and reverse; three journey stops and 55 inventory records remain unchanged. |
+| Native scroll over title, map, and cards | met | BMA-58: `scrollZoom: false` leaves wheel input to the document; stationary-pointer GUI and regression both traverse the journey. Drag pan and zoom buttons still respond. |
+| Card, rail, marker, and fragment stay synchronized | met on exercised paths | Forward/back GUI and the wheel regression check each site. Progress-dot navigation remains smooth and recenters a manually panned map. |
+| Per-site eased fly-to | met on exercised paths | Ordinary card transitions retain the existing 2500 ms motion policy; initial deep links do not enter that flight path. River-routing and device-FPS targets remain unproven. |
+| Fresh URL without a fragment preserves the opening | met | At `/`, scrollY=0, hash empty, no active dot/card, overview camera; opening regression and fresh GUI capture. |
+| Fresh site fragment positions card and camera without startup travel | met | Map construction receives the validated initial site's camera, before asynchronous style readiness. Card uses instant centered positioning; native fragment IDs no longer trigger a second browser scroll. |
+| Slow map readiness retains the initial target | met | Held-style regression checks card position before readiness and marker position immediately after release, without waiting for a flight to finish. |
+| Reader can scroll immediately after a deep-link landing | met | Instant initialization does not suppress the observer; the held-style regression and fresh GUI pass reverse immediately from American to Union without a snap-back. |
+| Unknown/malformed fragments and browser Back remain safe | met on exercised inputs | Fresh unknown/malformed links clear to the opening; in-page invalid fragments do not crash; Back leaves the page without traversing scroll history. |
+| Spec S4 three-site phone scroll | met in narrow Chromium viewport only | At 390×844, map-side wheel scroll advances the document; physical touch, iOS/Android, and device performance were not tested. The issue explicitly defers phone polish to S8. |
+| Location honesty | met | Approximate seeds retain soft markers and visible confidence notes. |
+| S4 placeholder photos | deferred | No image slot or placeholder photo ships. Rights-checked card images remain S6; no uncredited substitute was added. |
+| Historic imagery/alignment | unverified in sandbox | Original GeoTIFF and generated tiles are absent; see limitations. |
 
-Content fill, the 12–16-site owner-approved journey, epilogue, scroll
-cross-fade, swipe divider, explore mode, keyboard completion, and final
-deployment checks remain in their existing S3/S5–S8 stages.
+S3 journey approval, S5 cross-fade/swipe, S6 content/epilogue, S7 explore,
+and S8 keyboard, phone layout, cross-browser/device performance and deployment
+remain outside these fixes.
 
-## Quality findings
+## Quality review
 
 | ID | Severity | Finding | Evidence |
 | --- | --- | --- | --- |
-| Q1 | blocker / important | MapLibre consumes wheel events over the map and the pointer-transparent opening. The reader cannot reliably advance the journey from most of the viewport. Disable scroll-zoom during the guided journey while retaining explicit map controls, then test wheel input over the opening, map, and cards. | `HistoricMap.svelte:128–135`; `Journey.svelte:170–212`; observed at 1440×900 and 390×844; [BMA-58](https://linear.app/bmangefr-dev/issue/BMA-58/s4-let-story-scrolling-pass-through-the-pinned-map). |
-| Q2 | high / important | Bootstrap requests an instant camera move before map readiness and drops the request; the later active-site effect uses the ordinary flight. Direct links animate through the page and from the overview, and a fresh base URL bypassed the opening. Separate ordinary startup from explicit fragments, retain the target until ready, and position both card and camera without startup animation. | `Journey.svelte:23–43,80–91`; `HistoricMap.svelte:103–121,142–149,184–190`; [BMA-59](https://linear.app/bmangefr-dev/issue/BMA-59/s4-preserve-the-opening-and-initialize-deep-links-without-a-flight). |
-| Q3 | medium / important; S8 | A dot click still smooth-scrolls under reduced motion because `scrollIntoView` explicitly requests `smooth`. Honor the active motion preference in programmatic scrolling. | `Journey.svelte:32` versus `App.svelte:25–28`; about 0.7 seconds of scrolling with the media preference enabled; [BMA-60](https://linear.app/bmangefr-dev/issue/BMA-60/s8-honor-reduced-motion-for-progress-dot-scrolling). |
-| Q4 | medium / important; S8 | At 390×844, rail dots overlap the card edge and the dot-selected card hides the active marker; dot hit targets are only 12–15 pixels. Implement the planned phone bottom-sheet layout, preserve marker visibility, and enlarge/separate controls. | Card x=20–355, rail x=334–357; centered marker behind card; [BMA-61](https://linear.app/bmangefr-dev/issue/BMA-61/s8-keep-phone-journey-cards-clear-of-markers-and-controls). |
-
-Q1 and Q2 block the S4 verdict. Q3 and Q4 are tracked S8 work under the
-issue's explicit phone-polish/reduced-motion staging; they still block final
-product acceptance. All four findings have unambiguous corrections. No
-product decision is needed to record or reproduce them.
+| Q1 | resolved | BMA-58 map-side wheel capture is fixed without disabling drag or explicit zoom controls. | `HistoricMap.svelte`; red-to-green wheel regression and real GUI input. |
+| Q2 | resolved | BMA-59 no longer discards an instant request before readiness: it initializes the camera at construction and keeps ordinary startup separate from explicit fragments. | `Journey.svelte`, `HistoricMap.svelte`, `StoryCard.svelte`; opening and held-style regressions; fresh direct-link GUI checks. |
+| Q3 | medium; deferred S8 | Progress-dot navigation still smooth-scrolls under reduced motion. | Existing [BMA-60](https://linear.app/bmangefr-dev/issue/BMA-60/s8-honor-reduced-motion-for-progress-dot-scrolling); this path is deliberately unchanged. Map flights retain reduced-motion cuts. |
+| Q4 | medium; deferred S8 | Phone cards still overlap rail controls and hide the centered marker on a dot/deep-link landing. | Fresh 390×844 proof; existing [BMA-61](https://linear.app/bmangefr-dev/issue/BMA-61/s8-keep-phone-journey-cards-clear-of-markers-and-controls). |
 
 ### Standard coverage
 
-- **Correctness:** Q1–Q4 above. Back navigation and malformed fragments passed
-  the exercised paths. A fresh no-fragment visit also skipped the opening,
-  recorded with the related bootstrap failure in Q2.
-- **Standards and types:** `npm run check` passed with zero errors/warnings.
-  No added `any` escape hatch was found. The JSON-to-`Site[]` cast trusts the
-  content pipeline; the validator does not fully validate camera/journey
-  shapes, a future content-tooling hardening opportunity.
-- **Complexity:** Small map, card, rail, data, hash, and motion modules.
-  Observers, the hash listener, markers, and map are cleaned up. No material
-  complexity blocker beyond the initialization coordination in Q2.
-- **Naming:** No material naming defect found in the reviewed runtime paths.
-- **Comments:** No material misleading-comment issue requires a separate fix.
-  The new report adds no code comments.
-- **Tests:** Validation covers all 55 records; the three journey paths were
-  exercised in the interface. There are no automated journey regressions:
-  `tests/README.md` explicitly stages end-to-end assertions for S8. The two
-  S4 fixes require targeted regression checks; this review adds no test seams
-  or throwaway tests.
-- **Performance:** Compressed JS budget passes. Device FPS, throttled-4G
-  startup, and physical-phone scrolling remain unmeasured, not passed.
+- **Correctness:** Q1/Q2 resolved; no new blocking finding. Scrolling back
+  above the first card retains the last active site rather than restoring
+  the overview; this existing behavior is not the fresh-visit contract.
+- **Standards/types:** Svelte/TypeScript checks pass with zero diagnostics;
+  browser tests/config also pass standalone TypeScript checking.
+- **Complexity:** The unused imperative camera/readiness API and component
+  binding are removed. Initial camera state no longer needs a pending retry
+  channel or a production test seam. Observer/listener/map cleanup remains.
+- **Naming:** No material defect found; `initialSite` and `instantScroll`
+  distinguish startup from ordinary navigation.
+- **Comments:** The only new code comment explains the network isolation of
+  browser regressions; no review history or ticket narrative was added to code.
+- **Tests:** Three distinct regressions cover the opening, forward/reverse
+  map-side wheel transitions, and a valid fragment before style readiness
+  followed by immediate reader scrolling.
+  No redundant flag-off cases, wrappers, injected production state, or
+  assertion-only helpers were added.
+- **Performance:** Compressed JS remains below budget; no extra dependency
+  or production network service was introduced.
 
 ## Security review
 
 | ID | Severity | Finding | Evidence |
 | --- | --- | --- | --- |
-| S1 | info | No secret-pattern match in the scanned tree and no paid-map SDK dependency. | Machine gate; basemap requests use keyless OpenFreeMap. This is not a full repository-history secret audit. |
-| S2 | info | No content-to-HTML or fragment-to-executable-code path found. | Svelte interpolation escapes card content; marker titles use DOM properties; fragment IDs are checked against known sites and CSS-escaped for selection. |
-| S3 | info | No unexpected dependency or lockfile change in the S4 runtime work. | Dependency manifests retain the existing stack; no backend, account, analytics, or new paid-key service was introduced. No vulnerability-database audit was run. |
-| S4 | info | Rendered seeds have source URLs, approximate confidence, and no displayed photos. | Current three journey records; validation passes. This is a structural check, not S3 verification that each present-day claim is supported by its cited source. |
-| S5 | info | No new pipeline command-injection or raw-GIS publication path in the S4 code. | Runtime does not execute commands or read user-provided paths; GeoTIFF/work files are outside the public root and ignored. Existing optional PMTiles tooling is outside S4. |
-| S6 | info | No blocker/high security finding. Historic-map rights attribution remains configured, but overlay rendering cannot be checked here. | `mapConfig.ts:25–26`; missing local raster assets noted below. |
+| S1 | info | No secret-pattern match or paid-map SDK dependency; no new runtime dependency or lockfile change. | Required machine gate and frozen diff. This is not a full history or vulnerability-database audit. |
+| S2 | info | Fragment values are decoded defensively and selected only from known sites; card text remains escaped. | Existing `hash.ts`, validated `initialSite`, CSS-escaped lookup, Svelte interpolation. No HTML execution path was introduced. |
+| S3 | info | Source/rights structure remains valid; no uncredited photo is displayed. | 55-site validation; unchanged content and map attribution. Historical fact checking remains S3/S6. |
+| S4 | info | No backend, accounts, analytics, new pipeline execution, or raw-GIS publication path. | Runtime diff only changes scroll/camera initialization; regression imagery is confined to tests. |
 
-## Improvements
+No blocker/high security finding remains in this review.
+
+## Improvements and tracked follow-ups
 
 | ID | When | Suggestion | Why |
 | --- | --- | --- | --- |
-| I1 | now | Fix map-side wheel capture (BMA-58). | The main story interaction must work without pointer tracking. |
-| I2 | now | Correct opening/deep-link initialization (BMA-59). | Shared links must arrive at the requested card and camera without startup travel. |
-| I3 | later: S8 | Honor reduced-motion navigation (BMA-60) and separate phone cards/controls (BMA-61). | Existing final a11y and phone-layout scope; not silent exceptions to final acceptance. |
-| I4 | later: S8 | Add full journey regression coverage and measure real-device motion/performance through BMA-56. | The machine gate alone cannot detect interaction regressions. |
-| I5 | later | Revisit opening typography, river-shaped rail/flight paths, and stricter camera/journey data validation. | These improve readability, motion fidelity, and content safety without adding infrastructure. |
+| I1 | later: S8 | Complete BMA-60 reduced-motion navigation and BMA-61 phone layout/control work. | Existing final accessibility and phone-polish scope, not exceptions to final acceptance. |
+| I2 | later: S8 | Measure actual mobile touch/FPS, throttled first screen, and cross-browser journey through BMA-56. | A desktop viewport does not certify physical devices. |
+| I3 | later | Improve opening contrast/layout, revisit returning to the overview, river-shaped rail/flight routing, and stricter camera/journey data validation. | Known polish/content-tooling opportunities without expanding the S4 blocker fixes. |
 
-## Tracked follow-ups
+No new follow-up issue is required: BMA-60/BMA-61 already track the deferred
+defects, and BMA-56 owns final acceptance coverage. BMA-58/BMA-59 stay open
+until the foreman confirms the fixes have merged; this report does not close
+their parent stage.
 
-- [BMA-58](https://linear.app/bmangefr-dev/issue/BMA-58/s4-let-story-scrolling-pass-through-the-pinned-map):
-  S4 Bug, High, Todo, child of BMA-52.
-- [BMA-59](https://linear.app/bmangefr-dev/issue/BMA-59/s4-preserve-the-opening-and-initialize-deep-links-without-a-flight):
-  S4 Bug, High, Todo, child of BMA-52.
-- [BMA-60](https://linear.app/bmangefr-dev/issue/BMA-60/s8-honor-reduced-motion-for-progress-dot-scrolling):
-  S8 Bug, Medium, Backlog, child of BMA-56.
-- [BMA-61](https://linear.app/bmangefr-dev/issue/BMA-61/s8-keep-phone-journey-cards-clear-of-markers-and-controls):
-  S8 Bug, Medium, Backlog, child of BMA-56.
+## Regression evidence
 
-The project issue list had no existing matching bugs before these were
-created. No aggregate stage status was changed.
+The tests exercise real Svelte components and MapLibre camera/gesture
+handling with a deterministic empty basemap; historic tile requests are
+aborted only in the test fixture. Real-network GUI proof below is separate.
 
-## Visual evidence and environment limitations
+- Before the fixes, the opening assertion observed scrollY=155 instead of
+  0; the deep-link card center was about 2698 px from the viewport center.
+- The corrected map-side wheel regression failed before the fix: expected
+  document movement greater than 300 px, observed 234 px as startup scrolling
+  settled while the map consumed wheel input.
+- The extended deep-link regression also failed before the final correction:
+  an immediate reverse wheel left Union inactive because startup suppressed
+  observer updates for 600 ms. The correction suppresses only smooth travel.
+- After the fixes: **3 tests passed (2.7 seconds)**.
+- Command: `npm test -- --config=/tmp/gotm-playwright.config.ts --workers=1 --reporter=line`.
+- This sandbox lacks Playwright's downloaded Chromium. The temporary,
+  uncommitted config uses installed `/usr/bin/chromium`, the repository's
+  real settings and tests, absolute test directory, and repository server
+  cwd. No assertion was weakened for this setup.
+- Repository command elsewhere: `npm test`, after installing the documented
+  Playwright Chromium prerequisite.
+- Test/config typecheck:
+  `npx --no-install tsc --ignoreConfig --noEmit --target es2024 --module esnext --moduleResolution bundler --types node --skipLibCheck tests/journey.spec.ts playwright.config.ts`.
+- Required frozen machine rerun:
+  `npm run review:milestone -- --stage=S4 --base=12363d7 --head=5b15fd54cf89f48b926b4da5a2d616fd07c4d21a`.
 
-- Platform: Linux x86_64, headed Chromium, desktop 1440×900 and narrow
-  390×844 viewport. Narrow-viewport checks are not physical iOS/Android or
-  touch verification; no claim covers Safari or Firefox.
-- [Completed interaction recording](https://platform.warp.dev/artifacts/01a270b5-a0ac-7a81-8b1f-39fda3ae84da):
-  real wheel input over a card and progress-dot navigation, including
-  first-to-last selection. It does not independently document every test.
-- [Desktop card/rail state](https://platform.warp.dev/artifacts/01a270ac-be3d-7559-a3cf-cf04a8ea470d).
-- [Phone card/rail/marker overlap](https://platform.warp.dev/artifacts/01a270b2-260d-7666-8859-ffeb25cb8bfb).
-- [Fresh base-URL state](https://platform.warp.dev/artifacts/01a270b3-76d8-7a4e-a8b3-126882d86dbd).
-- [Back reached the prior page](https://platform.warp.dev/artifacts/01a270b0-3da4-7166-8de2-bc874fc03a97).
-- An earlier long recording exceeded the capture limit. It is not used as
-  complete proof; startup and reduced-motion results above are live review
-  observations rather than a claimed clean recording of those flows.
-- OpenFreeMap rendered. `public/tiles/1879/` and the original GeoTIFF are absent
-  from this checkout. Vite answered tile paths with HTML, producing
-  “The source image could not be decoded.” No substitute tiles were created.
-  Restore the existing authorized raster/tile assets and rerun overlay
-  verification; this is an environment limitation, not evidence that S1's
-  previously reviewed alignment regressed.
-- No uncaught page exception occurred on the exercised routes. Console
-  errors from unavailable historic imagery and WebGL warnings prevent a
-  claim of an error-free map session.
+## Current visual evidence and limitations
+
+- [Complete revised-flow recording](https://platform.warp.dev/artifacts/01a270d1-9b99-75b9-8d86-f474ec576167):
+  bare opening, stationary-pointer map-side wheel scrolling through three
+  sites forward/back, fresh direct-link landing with immediate reverse
+  scrolling, and progress-dot navigation.
+- [Desktop opening](https://platform.warp.dev/artifacts/01a270cf-458a-7ca1-8eba-bb526ab68dc2).
+- [Immediate scroll after direct link](https://platform.warp.dev/artifacts/01a270d1-3ad7-7d2d-8613-2cd593bfc618).
+- [Narrow-viewport scrolling](https://platform.warp.dev/artifacts/01a270c8-ddba-7cc2-9491-02286ff9f3d0).
+- Platform: Linux x86_64 Chromium, 1440×900 and 390×844 desktop-browser
+  viewport sizes; not physical iOS/Android, Safari, Firefox, or touch proof.
+- The independent real-network pass exercised title/map/card wheel input,
+  dot navigation, zoom buttons, drag pan, fresh Union/American links,
+  malformed/unknown fragments, and browser Back. GUI screenshots alone
+  cannot prove sub-frame camera readiness; the held-style regression covers it.
+- OpenFreeMap renders. `public/tiles/1879/` and the original GeoTIFF are
+  absent, so the dev server returns HTML for missing tiles and the map shows
+  “The source image could not be decoded.” Restore the authorized assets to
+  verify the overlay; no imagery, error, or CSS was fabricated or hidden.
+- That environment limitation prevents claims about overlay alignment,
+  opacity comparison, or an error-free map console. S1 alignment was not
+  re-certified.
+- The failed revision's media remains historical evidence in merged PR #3,
+  not proof of this revised candidate.
 
 ## Reviewer notes
 
-The report follows the required fresh spec/quality/security pass over the
-frozen implementation. Graphify was attempted during discovery but is not
-installed; targeted source and diff reads substituted. The repository has
-no additional directory-scoped agent guidance, review specialization, PR
-template, lint script, or formatter configuration.
-
-The owner smoke-test and machine PASS are recorded without overriding the
-observed failures. A report-only PR must not be read as stage completion or
-authorization to start S5. Runtime fixes are outside this review request.
+The implementation was frozen before this fresh spec/quality/security pass.
+No new scope or product choice was introduced. The full diff, repeated
+camera/hash call sites, and every retained regression case were reviewed.
+There is no repository lint script or formatter configuration. Graphify is
+unavailable in the sandbox; the knowledge graph was not regenerated.
 
 ## Sign-off
 
-- Reviewer: Warp milestone review, separate frozen-code pass in the persistent
-  worker conversation.
-- Builder/foreman notified of the failed verdict and exact follow-ups.
-- Linear recording and aggregate issue-status changes belong to the foreman;
-  relay this report and its review artifact without marking BMA-52 Done.
+- Reviewer: Warp, frozen-code milestone pass in the persistent worker
+  conversation, followed by the factory's adversarial PR review.
+- Foreman owns user-facing delivery, durable Linear review recording, and
+  aggregate stage status. The reviewed candidate still needs human merge.

@@ -98,42 +98,41 @@
     }
   }
 
-  /** Fly (or cut) to a site camera. Returns false if map not ready / unknown. */
-  export function flyToSite(site: Site, opts?: { instant?: boolean }): boolean {
-    if (!map || !ready) return false;
+  function flyToSite(site: Site) {
+    if (!map || !ready) return;
     const cam = site.camera ?? DEFAULT_CAMERA;
-    const duration = opts?.instant ? 0 : flyDurationMs();
     map.flyTo({
       center: site.location,
       zoom: cam.zoom,
       bearing: cam.bearing,
       pitch: cam.pitch,
-      duration,
+      duration: flyDurationMs(),
       essential: true,
       curve: 1.2,
       speed: 0.8,
       easing: (t) => 1 - Math.pow(1 - t, 3),
     });
     lastFlownId = site.id;
-    return true;
-  }
-
-  export function isReady(): boolean {
-    return ready;
   }
 
   onMount(() => {
     try {
+      const initialSite = sites.find((site) => site.id === activeId);
+      const camera = initialSite?.camera ?? DEFAULT_CAMERA;
       map = new maplibregl.Map({
         container,
         style: BASEMAP_STYLE_URL,
-        center: DEFAULT_CENTER,
-        zoom: DEFAULT_OVERVIEW_ZOOM,
+        center: initialSite?.location ?? DEFAULT_CENTER,
+        zoom: initialSite ? camera.zoom : DEFAULT_OVERVIEW_ZOOM,
+        bearing: initialSite ? camera.bearing : 0,
+        pitch: initialSite ? camera.pitch : 0,
         maxBounds: MAP_MAX_BOUNDS,
+        scrollZoom: false,
       });
+      lastFlownId = initialSite?.id ?? null;
 
       map.addControl(new maplibregl.NavigationControl({ visualizePitch: false }), 'top-right');
-      map.fitBounds(SHEET_BOUNDS, { padding: 48, duration: 0 });
+      if (!initialSite) map.fitBounds(SHEET_BOUNDS, { padding: 48, duration: 0 });
 
       map.on('load', () => {
         if (!map) return;
