@@ -53,7 +53,7 @@ try {
   execFileSync('curl', ['-fL', '--retry', '3', '-o', ARCHIVE, URL], { stdio: 'inherit' });
 } catch {
   console.error(
-    '\nDownload failed. Check that github.com and objects.githubusercontent.com are reachable,\n' +
+    '\nDownload failed. Check that github.com and release-assets.githubusercontent.com are reachable,\n' +
       'or build tiles from the GeoTIFF with `npm run tiles` (see pipeline/raw/SOURCES.md).',
   );
   process.exit(1);
