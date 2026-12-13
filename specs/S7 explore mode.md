@@ -1,6 +1,6 @@
 # S7: Explore mode
 
-Status: proposed for approval. No implementation is authorized by this document until the owner approves this revision.
+Status: approved by the owner on PR #8 on 2026-12-13.
 
 Issue: [BMA-55](https://linear.app/bmangefr-dev/issue/BMA-55/s7-explore-mode-filters-search-summary-list-view).
 

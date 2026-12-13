@@ -1,6 +1,7 @@
 <script lang="ts">
-  import { onDestroy, onMount, untrack } from 'svelte';
+  import { onDestroy, onMount, tick, untrack } from 'svelte';
   import maplibregl from 'maplibre-gl';
+  import type { FeatureCollection, Point } from 'geojson';
   import 'maplibre-gl/dist/maplibre-gl.css';
   import type { Site } from '../types/site';
   import { flyDurationMs } from './motion';
@@ -24,12 +25,20 @@
     activeId?: string | null;
     /** Historic raster opacity 0–1 (S5 scroll/swipe can drive this). */
     historicOpacity?: number;
+    interactive?: boolean;
+    clustered?: boolean;
+    overviewSites?: Site[];
+    onselect?: (id: string) => void;
   }
 
   let {
     sites = [],
     activeId = null,
     historicOpacity = DEFAULT_HISTORIC_OPACITY,
+    interactive = false,
+    clustered = false,
+    overviewSites = [],
+    onselect,
   }: Props = $props();
 
   let container: HTMLDivElement;
@@ -37,6 +46,14 @@
   let ready = $state(false);
   let error = $state<string | null>(null);
   let lastFlownId: string | null = null;
+  let lastCameraMode: boolean | null = null;
+  let explored = false;
+  let members = $state<Site[]>([]);
+  let memberHeading = $state<HTMLHeadingElement>();
+  let markerRevision = 0;
+  const navigation = new maplibregl.NavigationControl({ visualizePitch: false });
+  let navigationAdded = false;
+  const CLUSTER_MAX_ZOOM = 16;
   const markers = new Map<string, maplibregl.Marker>();
 
   function setHistoricOpacity(value: number) {
@@ -73,22 +90,128 @@
     markers.clear();
   }
 
-  function syncMarkers(list: Site[]) {
+  function addSiteMarker(site: Site, selectable: boolean) {
     if (!map) return;
-    clearMarkers();
-    for (const site of list) {
-      const el = document.createElement('div');
-      el.className = 'site-marker';
-      if (site.location_confidence !== 'exact') {
-        el.classList.add('site-marker--soft');
-      }
-      el.title = site.name_1879;
-      el.setAttribute('data-site-id', site.id);
-      const marker = new maplibregl.Marker({ element: el, anchor: 'center' })
-        .setLngLat(site.location)
-        .addTo(map);
-      markers.set(site.id, marker);
+    const el = document.createElement(selectable ? 'button' : 'div');
+    if (el instanceof HTMLButtonElement) {
+      el.type = 'button';
+      el.setAttribute('aria-label', `${site.name_1879} — location ${site.location_confidence}`);
+      el.addEventListener('click', () => {
+        members = [];
+        onselect?.(site.id);
+      });
     }
+    el.className = 'site-marker';
+    el.classList.toggle('site-marker--selectable', selectable);
+    el.classList.toggle('site-marker--soft', site.location_confidence !== 'exact');
+    el.title = site.name_1879;
+    el.setAttribute('data-site-id', site.id);
+    el.appendChild(Object.assign(document.createElement('span'), { className: 'marker-dot' }));
+    const marker = new maplibregl.Marker({ element: el, anchor: 'center' })
+      .setLngLat(site.location)
+      .addTo(map);
+    if (!selectable) {
+      el.setAttribute('role', 'presentation');
+      el.removeAttribute('tabindex');
+    }
+    markers.set(site.id, marker);
+  }
+
+  async function expandCluster(clusterId: number, count: number, center: [number, number]) {
+    const source = map?.getSource<maplibregl.GeoJSONSource>('explore-sites');
+    if (!source || !map) return;
+    const revision = markerRevision;
+    try {
+      const zoom = await source.getClusterExpansionZoom(clusterId);
+      if (!map || revision !== markerRevision || source !== map.getSource('explore-sites')) return;
+      if (zoom > CLUSTER_MAX_ZOOM || zoom <= map.getZoom()) {
+        const leaves = await source.getClusterLeaves(clusterId, count, 0);
+        if (revision !== markerRevision || source !== map?.getSource('explore-sites')) return;
+        const ids = new Set(leaves.map((leaf) => leaf.properties?.id));
+        members = sites.filter((site) => ids.has(site.id));
+        await tick();
+        memberHeading?.focus({ preventScroll: true });
+      } else {
+        map.easeTo({ center, zoom, duration: flyDurationMs() });
+      }
+    } catch {
+      if (revision === markerRevision) error = 'Could not expand this cluster. Open List view to read its works.';
+    }
+  }
+
+  function renderClusters() {
+    if (!map || !clustered || !map.getSource('explore-sites') || !map.isSourceLoaded('explore-sites')) return;
+    clearMarkers();
+    const seen = new Set<string>();
+    for (const feature of map.querySourceFeatures('explore-sites')) {
+      if (feature.geometry.type !== 'Point') continue;
+      const props = feature.properties;
+      const key = props.cluster ? `cluster-${props.cluster_id}` : String(props.id);
+      if (seen.has(key)) continue;
+      seen.add(key);
+      if (!props.cluster) {
+        const site = sites.find((item) => item.id === props.id);
+        if (site) addSiteMarker(site, true);
+        continue;
+      }
+      const center = feature.geometry.coordinates.slice(0, 2) as [number, number];
+      const el = document.createElement('button');
+      el.type = 'button';
+      el.className = 'cluster-marker';
+      el.textContent = String(props.point_count);
+      el.setAttribute('aria-label', `Explore cluster of ${props.point_count} works`);
+      el.addEventListener('click', () => void expandCluster(props.cluster_id, props.point_count, center));
+      markers.set(key, new maplibregl.Marker({ element: el }).setLngLat(center).addTo(map));
+    }
+    markActive(activeId);
+  }
+
+  function syncMarkers(list: Site[], useClusters: boolean, selectable: boolean) {
+    if (!map) return;
+    markerRevision += 1;
+    clearMarkers();
+    members = [];
+    if (useClusters) {
+      const data: FeatureCollection<Point> = {
+        type: 'FeatureCollection',
+        features: list.map((site) => ({
+          type: 'Feature',
+          properties: { id: site.id },
+          geometry: { type: 'Point', coordinates: site.location },
+        })),
+      };
+      const source = map.getSource<maplibregl.GeoJSONSource>('explore-sites');
+      if (source) {
+        source.setData(data);
+      } else {
+        map.addSource('explore-sites', {
+          type: 'geojson', data, cluster: true, clusterRadius: 45, clusterMaxZoom: CLUSTER_MAX_ZOOM,
+        });
+        map.addLayer({
+          id: 'explore-source', type: 'circle', source: 'explore-sites',
+          paint: { 'circle-opacity': 0, 'circle-radius': 0 },
+        });
+      }
+    } else {
+      if (map.getLayer('explore-source')) map.removeLayer('explore-source');
+      if (map.getSource('explore-sites')) map.removeSource('explore-sites');
+      for (const site of list) addSiteMarker(site, selectable);
+    }
+  }
+
+  function syncInteraction(enabled: boolean) {
+    if (!map) return;
+    const handlers = [
+      map.dragPan, map.dragRotate, map.scrollZoom, map.boxZoom,
+      map.doubleClickZoom, map.touchZoomRotate, map.touchPitch, map.keyboard,
+    ];
+    for (const handler of handlers) {
+      if (enabled) handler.enable();
+      else handler.disable();
+    }
+    if (enabled && !navigationAdded) map.addControl(navigation, 'top-right');
+    else if (!enabled && navigationAdded) map.removeControl(navigation);
+    navigationAdded = enabled;
   }
 
   function markActive(id: string | null) {
@@ -130,16 +253,17 @@
         scrollZoom: false,
       });
       lastFlownId = initialSite?.id ?? null;
+      lastCameraMode = interactive;
 
-      map.addControl(new maplibregl.NavigationControl({ visualizePitch: false }), 'top-right');
+      syncInteraction(interactive);
       if (!initialSite) map.fitBounds(SHEET_BOUNDS, { padding: 48, duration: 0 });
+      map.on('sourcedata', renderClusters);
+      map.on('moveend', renderClusters);
 
       map.on('load', () => {
         if (!map) return;
         addHistoricOverlay(map);
-        syncMarkers(sites);
         ready = true;
-        markActive(activeId);
       });
       map.on('error', (e) => {
         console.error(e);
@@ -161,12 +285,25 @@
   });
 
   $effect(() => {
+    if (!ready) return;
+    syncInteraction(interactive);
+    if (interactive && !explored) {
+      explored = true;
+      if (!activeId && overviewSites.length) {
+        const bounds = new maplibregl.LngLatBounds();
+        for (const site of overviewSites) bounds.extend(site.location);
+        map?.fitBounds(bounds, { padding: 64, duration: 0, bearing: 0, pitch: 0 });
+      }
+    }
+  });
+
+  $effect(() => {
     setHistoricOpacity(historicOpacity);
   });
 
   $effect(() => {
     if (!ready) return;
-    syncMarkers(sites);
+    syncMarkers(sites, clustered, interactive);
     // Re-apply active class after rebuild without depending on activeId here.
     untrack(() => markActive(activeId));
   });
@@ -177,15 +314,33 @@
   });
 
   $effect(() => {
-    if (!ready || !activeId) return;
-    if (activeId === lastFlownId) return;
+    if (!ready) return;
+    if (!activeId) {
+      lastFlownId = null;
+      return;
+    }
+    if (activeId === lastFlownId && interactive === lastCameraMode) return;
     const site = sites.find((s) => s.id === activeId);
-    if (site) flyToSite(site);
+    if (site) {
+      flyToSite(site);
+      lastCameraMode = interactive;
+    }
   });
 </script>
 
 <div class="map-root">
   <div class="map" bind:this={container}></div>
+  {#if members.length}
+    <section class="cluster-members" aria-labelledby="cluster-members-title">
+      <h2 id="cluster-members-title" tabindex="-1" bind:this={memberHeading}>Works at this location</h2>
+      <button type="button" onclick={() => { members = []; }}>Close locations</button>
+      <ul>
+        {#each members as site (site.id)}
+          <li><button type="button" onclick={() => { members = []; onselect?.(site.id); }}>{site.name_1879}</button></li>
+        {/each}
+      </ul>
+    </section>
+  {/if}
   {#if error}
     <p class="err" role="alert">{error}</p>
   {/if}
@@ -207,8 +362,8 @@
   .err {
     position: absolute;
     z-index: 2;
-    left: 1rem;
-    bottom: 2.5rem;
+    right: 4.5rem;
+    top: 4.5rem;
     margin: 0;
     max-width: 20rem;
     padding: 0.5rem 0.75rem;
@@ -220,6 +375,24 @@
   }
 
   :global(.site-marker) {
+    padding: 0;
+    min-height: 0;
+    width: 22px;
+    height: 22px;
+    display: grid;
+    place-items: center;
+    background: transparent;
+    border: 0;
+  }
+
+  :global(.site-marker--selectable) {
+    min-height: 44px;
+    width: 44px;
+    height: 44px;
+    cursor: pointer;
+  }
+
+  :global(.site-marker .marker-dot) {
     width: 14px;
     height: 14px;
     border-radius: 50%;
@@ -232,7 +405,7 @@
       box-shadow 0.2s ease;
   }
 
-  :global(.site-marker--soft) {
+  :global(.site-marker--soft .marker-dot) {
     width: 22px;
     height: 22px;
     background: rgba(196, 163, 90, 0.35);
@@ -240,14 +413,14 @@
     box-shadow: none;
   }
 
-  :global(.site-marker.is-active) {
+  :global(.site-marker.is-active .marker-dot) {
     background: #2ee6d6;
     border-color: #0a2a28;
     box-shadow: 0 0 0 3px rgba(46, 230, 214, 0.45);
     transform: scale(1.15);
   }
 
-  :global(.site-marker--soft.is-active) {
+  :global(.site-marker--soft.is-active .marker-dot) {
     background: rgba(46, 230, 214, 0.4);
     border-color: #2ee6d6;
   }
@@ -257,7 +430,18 @@
   }
 
   :global(.maplibregl-ctrl-top-right) {
-    top: 0.5rem;
+    top: 4.25rem;
     right: 0.5rem;
+  }
+
+  :global(.site-marker--selectable:hover) { background: transparent; }
+  :global(.cluster-marker) { width: 44px; height: 44px; padding: 0; border-radius: 50%; background: #c4a35a; color: #1a1a18; border: 2px solid #1a1a18; font-weight: 700; }
+  .cluster-members { position: absolute; z-index: 6; top: 4.5rem; right: 4.5rem; max-height: 65dvh; overflow: auto; width: min(22rem, calc(100vw - 2rem)); background: #1a1a18; padding: 1rem; border: 1px solid #c4a35a; border-radius: 12px; }
+  .cluster-members h2 { font-size: 1rem; }
+  .cluster-members ul { list-style: none; padding: 0; }
+  .cluster-members li { margin-top: 0.5rem; }
+  .cluster-members li button { width: 100%; text-align: left; }
+  @media (max-width: 640px) {
+    .cluster-members { top: auto; bottom: 4.5rem; right: 0.6rem; max-height: 40dvh; }
   }
 </style>

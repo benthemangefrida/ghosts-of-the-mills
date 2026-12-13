@@ -26,7 +26,7 @@
           aria-current={site.id === activeId ? 'step' : undefined}
           title={site.name_1879}
           onclick={() => onselect(site.id)}
-        ></button>
+        ><span aria-hidden="true"></span></button>
       </li>
     {/each}
   </ol>
@@ -43,6 +43,8 @@
     align-items: center;
     padding: 0.75rem 0.35rem;
     pointer-events: auto;
+    max-height: calc(100dvh - 10rem);
+    overflow-y: auto;
   }
 
   .line {
@@ -68,24 +70,33 @@
     padding: 0;
     display: flex;
     flex-direction: column;
-    gap: 1.15rem;
+    gap: 0;
   }
 
   .dot {
+    width: 44px;
+    height: 44px;
+    padding: 0;
+    display: grid;
+    place-items: center;
+    border: 0;
+    background: transparent;
+    cursor: pointer;
+  }
+
+  .dot span {
     width: 12px;
     height: 12px;
-    padding: 0;
     border-radius: 50%;
     border: 2px solid rgba(232, 226, 214, 0.45);
     background: rgba(26, 26, 24, 0.9);
-    cursor: pointer;
     transition:
       transform 0.2s ease,
       background 0.2s ease,
       border-color 0.2s ease;
   }
 
-  .dot:hover {
+  .dot:hover span {
     border-color: #e8e2d6;
     transform: scale(1.15);
   }
@@ -95,15 +106,19 @@
     outline-offset: 3px;
   }
 
-  .dot.is-past {
+  .dot.is-past span {
     background: rgba(196, 163, 90, 0.7);
     border-color: rgba(196, 163, 90, 0.9);
   }
 
-  .dot.is-active {
+  .dot.is-active span {
     background: #2ee6d6;
     border-color: #0a2a28;
     transform: scale(1.25);
     box-shadow: 0 0 0 3px rgba(46, 230, 214, 0.35);
+  }
+
+  @media (max-width: 640px) {
+    .rail { right: 0.2rem; }
   }
 </style>
