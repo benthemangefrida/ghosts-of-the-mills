@@ -3,7 +3,7 @@
 - **Date:** 2026-12-13
 - **Linear:** [BMA-52](https://linear.app/bmangefr-dev/issue/BMA-52/s4-story-engine-pinned-map-cards-fly-to-rail-deep-links)
 - **Base:** `12363d7`
-- **Head:** `82ba4c6c6d19c65c34bc7129f5da5ea57878b2ed`
+- **Head:** `5b15fd54cf89f48b926b4da5a2d616fd07c4d21a`
 - **Machine verdict:** PASS
 - **Final verdict:** `pass-with-followups`
 
@@ -35,7 +35,7 @@ the foreman after human review and merge.
 ```
 content/S2_STATUS.md                       |   52 +
  content/sites.json                         | 1572 +++++++++++++++++++++++++++-
- docs/reviews/2026-12-13-S4-story-engine.md |  215 ++++
+ docs/reviews/2026-12-13-S4-story-engine.md |  214 ++++
  package.json                               |    1 +
  playwright.config.ts                       |   14 +
  src/App.svelte                             |   23 +-
@@ -46,15 +46,15 @@ content/S2_STATUS.md                       |   52 +
  src/lib/map/mapConfig.ts                   |   40 +
  src/lib/map/motion.ts                      |   11 +
  src/lib/scroll/.gitkeep                    |    0
- src/lib/scroll/Journey.svelte              |  270 +++++
+ src/lib/scroll/Journey.svelte              |  272 +++++
  src/lib/scroll/ProgressRail.svelte         |  109 ++
  src/lib/scroll/hash.ts                     |   25 +
  src/lib/swipe/OpacityControl.svelte        |   74 ++
  src/lib/swipe/index.ts                     |    2 +
  src/lib/types/site.ts                      |   58 +
  tests/README.md                            |    5 +-
- tests/journey.spec.ts                      |   81 ++
- 21 files changed, 2918 insertions(+), 121 deletions(-)
+ tests/journey.spec.ts                      |   86 ++
+ 21 files changed, 2924 insertions(+), 121 deletions(-)
 ```
 
 ## Machine checks
@@ -70,7 +70,7 @@ content/S2_STATUS.md                       |   52 +
 
 ### Bundle note
 
-Vite reported 298.16 kB JavaScript gzip, below the 400 KiB budget including
+Vite reported 298.17 kB JavaScript gzip, below the 400 KiB budget including
 MapLibre. The large-chunk advisory is non-blocking. Device frame rate and
 throttled startup remain unmeasured.
 
@@ -86,6 +86,7 @@ throttled startup remain unmeasured.
 | Fresh URL without a fragment preserves the opening | met | At `/`, scrollY=0, hash empty, no active dot/card, overview camera; opening regression and fresh GUI capture. |
 | Fresh site fragment positions card and camera without startup travel | met | Map construction receives the validated initial site's camera, before asynchronous style readiness. Card uses instant centered positioning; native fragment IDs no longer trigger a second browser scroll. |
 | Slow map readiness retains the initial target | met | Held-style regression checks card position before readiness and marker position immediately after release, without waiting for a flight to finish. |
+| Reader can scroll immediately after a deep-link landing | met | Instant initialization does not suppress the observer; the held-style regression and fresh GUI pass reverse immediately from American to Union without a snap-back. |
 | Unknown/malformed fragments and browser Back remain safe | met on exercised inputs | Fresh unknown/malformed links clear to the opening; in-page invalid fragments do not crash; Back leaves the page without traversing scroll history. |
 | Spec S4 three-site phone scroll | met in narrow Chromium viewport only | At 390×844, map-side wheel scroll advances the document; physical touch, iOS/Android, and device performance were not tested. The issue explicitly defers phone polish to S8. |
 | Location honesty | met | Approximate seeds retain soft markers and visible confidence notes. |
@@ -120,7 +121,8 @@ remain outside these fixes.
 - **Comments:** The only new code comment explains the network isolation of
   browser regressions; no review history or ticket narrative was added to code.
 - **Tests:** Three distinct regressions cover the opening, forward/reverse
-  map-side wheel transitions, and a valid fragment before style readiness.
+  map-side wheel transitions, and a valid fragment before style readiness
+  followed by immediate reader scrolling.
   No redundant flag-off cases, wrappers, injected production state, or
   assertion-only helpers were added.
 - **Performance:** Compressed JS remains below budget; no extra dependency
@@ -161,7 +163,10 @@ aborted only in the test fixture. Real-network GUI proof below is separate.
 - The corrected map-side wheel regression failed before the fix: expected
   document movement greater than 300 px, observed 234 px as startup scrolling
   settled while the map consumed wheel input.
-- After the fixes: **3 tests passed (2.5 seconds)**.
+- The extended deep-link regression also failed before the final correction:
+  an immediate reverse wheel left Union inactive because startup suppressed
+  observer updates for 600 ms. The correction suppresses only smooth travel.
+- After the fixes: **3 tests passed (2.7 seconds)**.
 - Command: `npm test -- --config=/tmp/gotm-playwright.config.ts --workers=1 --reporter=line`.
 - This sandbox lacks Playwright's downloaded Chromium. The temporary,
   uncommitted config uses installed `/usr/bin/chromium`, the repository's
@@ -172,15 +177,16 @@ aborted only in the test fixture. Real-network GUI proof below is separate.
 - Test/config typecheck:
   `npx --no-install tsc --ignoreConfig --noEmit --target es2024 --module esnext --moduleResolution bundler --types node --skipLibCheck tests/journey.spec.ts playwright.config.ts`.
 - Required frozen machine rerun:
-  `npm run review:milestone -- --stage=S4 --base=12363d7 --head=82ba4c6c6d19c65c34bc7129f5da5ea57878b2ed`.
+  `npm run review:milestone -- --stage=S4 --base=12363d7 --head=5b15fd54cf89f48b926b4da5a2d616fd07c4d21a`.
 
 ## Current visual evidence and limitations
 
-- [Complete revised-flow recording](https://platform.warp.dev/artifacts/01a270c6-7dd8-7563-9a40-1a1c2a89302e):
+- [Complete revised-flow recording](https://platform.warp.dev/artifacts/01a270d1-9b99-75b9-8d86-f474ec576167):
   bare opening, stationary-pointer map-side wheel scrolling through three
-  sites forward/back, and fresh direct-link landing.
-- [Desktop opening](https://platform.warp.dev/artifacts/01a270c6-d2e8-7d2d-92f2-656abd9a815f).
-- [Desktop direct link](https://platform.warp.dev/artifacts/01a270c6-a368-7524-8e20-56e6b46f6f36).
+  sites forward/back, fresh direct-link landing with immediate reverse
+  scrolling, and progress-dot navigation.
+- [Desktop opening](https://platform.warp.dev/artifacts/01a270cf-458a-7ca1-8eba-bb526ab68dc2).
+- [Immediate scroll after direct link](https://platform.warp.dev/artifacts/01a270d1-3ad7-7d2d-8613-2cd593bfc618).
 - [Narrow-viewport scrolling](https://platform.warp.dev/artifacts/01a270c8-ddba-7cc2-9491-02286ff9f3d0).
 - Platform: Linux x86_64 Chromium, 1440×900 and 390×844 desktop-browser
   viewport sizes; not physical iOS/Android, Safari, Firefox, or touch proof.
