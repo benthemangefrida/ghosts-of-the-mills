@@ -32,7 +32,10 @@ npm run dev
 npm run build    # static files in dist/
 npm run check    # typecheck
 npm run validate # content validation (Stage 2+)
+npm run review:milestone -- --stage=S1  # post-milestone agentic review gate
 ```
+
+After every stage S1–S8, run the [milestone review loop](docs/agents/milestone-review-loop.md) before starting the next stage. Agent entrypoint: [`AGENTS.md`](AGENTS.md).
 
 ## Hosting
 
