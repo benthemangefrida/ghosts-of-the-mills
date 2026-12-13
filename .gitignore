@@ -25,7 +25,9 @@ dist-ssr
 
 # GIS working files (source GeoTIFF can be large; tiles may be generated)
 pipeline/raw/
+!pipeline/raw/SOURCES.md
 pipeline/work/
+public/tiles/
 *.tif
 *.tiff
 
