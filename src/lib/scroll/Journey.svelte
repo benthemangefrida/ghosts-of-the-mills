@@ -13,16 +13,56 @@
     restoreY: number | null;
     onactive: (id: string) => void;
     oncomplete: (explicit: boolean) => void;
+    onopacity: (value: number) => void;
   }
-  let { sites, inventoryCount, activeId, enabled, restoreY, onactive, oncomplete }: Props = $props();
+  let { sites, inventoryCount, activeId, enabled, restoreY, onactive, oncomplete, onopacity }: Props = $props();
   let scroller: HTMLElement | undefined;
   let outro: HTMLElement;
+  let progressFrame: number | undefined;
+
+  function updateScrollOpacity() {
+    progressFrame = undefined;
+    const card = activeId
+      ? scroller?.querySelector<HTMLElement>(`[data-site-id="${CSS.escape(activeId)}"]`)
+      : undefined;
+    if (!card) {
+      onopacity(1);
+      return;
+    }
+    const bounds = card.getBoundingClientRect();
+    const height = window.innerHeight;
+    const center = bounds.top + bounds.height / 2;
+    const progress = Math.max(0, Math.min(1, (0.65 * height - center) / (0.3 * height)));
+    onopacity(1 - progress);
+  }
+
+  function scheduleProgress() {
+    if (progressFrame === undefined) progressFrame = requestAnimationFrame(updateScrollOpacity);
+  }
 
   function onRailSelect(id: string) {
     onactive(id);
     scroller?.querySelector<HTMLElement>(`[data-site-id="${CSS.escape(id)}"]`)
       ?.scrollIntoView({ behavior: prefersReducedMotion() ? 'instant' : 'smooth', block: 'center' });
   }
+
+  $effect(() => {
+    if (!enabled) return;
+    activeId;
+    scheduleProgress();
+  });
+
+  $effect(() => {
+    if (!enabled) return;
+    window.addEventListener('scroll', scheduleProgress, { passive: true });
+    window.addEventListener('resize', scheduleProgress);
+    return () => {
+      window.removeEventListener('scroll', scheduleProgress);
+      window.removeEventListener('resize', scheduleProgress);
+      if (progressFrame !== undefined) cancelAnimationFrame(progressFrame);
+      progressFrame = undefined;
+    };
+  });
 
   $effect(() => {
     if (!enabled) return;

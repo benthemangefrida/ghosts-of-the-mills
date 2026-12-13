@@ -23,8 +23,9 @@
   interface Props {
     sites?: Site[];
     activeId?: string | null;
-    /** Historic raster opacity 0–1 (S5 scroll/swipe can drive this). */
+    /** Historic overlay opacity 0–1. */
     historicOpacity?: number;
+    comparisonPosition?: number | null;
     interactive?: boolean;
     clustered?: boolean;
     overviewSites?: Site[];
@@ -35,14 +36,19 @@
     sites = [],
     activeId = null,
     historicOpacity = DEFAULT_HISTORIC_OPACITY,
+    comparisonPosition = null,
     interactive = false,
     clustered = false,
     overviewSites = [],
     onselect,
   }: Props = $props();
 
+  let root: HTMLDivElement;
   let container: HTMLDivElement;
+  let historicContainer: HTMLDivElement;
   let map: maplibregl.Map | undefined;
+  let historicMap: maplibregl.Map | undefined;
+  let resizeObserver: ResizeObserver | undefined;
   let ready = $state(false);
   let error = $state<string | null>(null);
   let lastFlownId: string | null = null;
@@ -56,33 +62,24 @@
   const CLUSTER_MAX_ZOOM = 16;
   const markers = new Map<string, maplibregl.Marker>();
 
-  function setHistoricOpacity(value: number) {
-    if (!map?.getLayer('historic-1879')) return;
-    map.setPaintProperty('historic-1879', 'raster-opacity', value);
+  function syncHistoricCamera() {
+    if (!map || !historicMap) return;
+    historicMap.jumpTo({
+      center: map.getCenter(),
+      zoom: map.getZoom(),
+      bearing: map.getBearing(),
+      pitch: map.getPitch(),
+      padding: map.getPadding(),
+    });
+    // Paint this camera now rather than one animation frame behind the primary map.
+    historicMap.redraw();
   }
 
-  function addHistoricOverlay(m: maplibregl.Map) {
-    if (m.getSource('historic')) return;
-
-    m.addSource('historic', {
-      type: 'raster',
-      tiles: [HISTORIC_TILE_URL],
-      tileSize: 256,
-      minzoom: HISTORIC_MIN_ZOOM,
-      maxzoom: HISTORIC_MAX_ZOOM,
-      bounds: HISTORIC_SOURCE_BOUNDS,
-      attribution: HISTORIC_ATTRIBUTION,
-    });
-
-    m.addLayer({
-      id: 'historic-1879',
-      type: 'raster',
-      source: 'historic',
-      paint: {
-        'raster-opacity': historicOpacity,
-        'raster-fade-duration': 0,
-      },
-    });
+  function onMapError(event: { error?: Error }) {
+    console.error(event);
+    // Tile 404s are expected until `npm run tiles`; don't surface every miss.
+    const message = event.error?.message ?? '';
+    if (message && !/ajax|failed to fetch|404/i.test(message)) error = message;
   }
 
   function clearMarkers() {
@@ -251,6 +248,7 @@
         pitch: initialSite ? camera.pitch : 0,
         maxBounds: MAP_MAX_BOUNDS,
         scrollZoom: false,
+        attributionControl: { customAttribution: HISTORIC_ATTRIBUTION },
       });
       lastFlownId = initialSite?.id ?? null;
       lastCameraMode = interactive;
@@ -260,26 +258,61 @@
       map.on('sourcedata', renderClusters);
       map.on('moveend', renderClusters);
 
+      historicMap = new maplibregl.Map({
+        container: historicContainer,
+        interactive: false,
+        attributionControl: false,
+        center: map.getCenter(),
+        zoom: map.getZoom(),
+        bearing: map.getBearing(),
+        pitch: map.getPitch(),
+        style: {
+          version: 8,
+          sources: {
+            historic: {
+              type: 'raster',
+              tiles: [HISTORIC_TILE_URL],
+              tileSize: 256,
+              minzoom: HISTORIC_MIN_ZOOM,
+              maxzoom: HISTORIC_MAX_ZOOM,
+              bounds: HISTORIC_SOURCE_BOUNDS,
+              attribution: HISTORIC_ATTRIBUTION,
+            },
+          },
+          layers: [{
+            id: 'historic-1879', type: 'raster', source: 'historic',
+            paint: { 'raster-opacity': 1, 'raster-fade-duration': 0 },
+          }],
+        },
+      });
+      historicMap.getCanvas().tabIndex = -1;
+      historicMap.on('load', syncHistoricCamera);
+      historicMap.on('error', onMapError);
+      map.on('move', syncHistoricCamera);
+      syncHistoricCamera();
+      resizeObserver = new ResizeObserver(() => {
+        map?.resize();
+        historicMap?.resize();
+        syncHistoricCamera();
+      });
+      resizeObserver.observe(root);
+
       map.on('load', () => {
         if (!map) return;
-        addHistoricOverlay(map);
         ready = true;
       });
-      map.on('error', (e) => {
-        console.error(e);
-        // Tile 404s are expected until `npm run tiles`; don't surface every miss.
-        const msg = e.error?.message ?? '';
-        if (msg && !/ajax|failed to fetch|404/i.test(msg)) {
-          error = msg;
-        }
-      });
+      map.on('error', onMapError);
     } catch (e) {
       error = e instanceof Error ? e.message : String(e);
     }
   });
 
   onDestroy(() => {
+    resizeObserver?.disconnect();
     clearMarkers();
+    map?.off('move', syncHistoricCamera);
+    historicMap?.remove();
+    historicMap = undefined;
     map?.remove();
     map = undefined;
   });
@@ -295,10 +328,6 @@
         map?.fitBounds(bounds, { padding: 64, duration: 0, bearing: 0, pitch: 0 });
       }
     }
-  });
-
-  $effect(() => {
-    setHistoricOpacity(historicOpacity);
   });
 
   $effect(() => {
@@ -328,8 +357,18 @@
   });
 </script>
 
-<div class="map-root">
+<div class="map-root" bind:this={root}>
   <div class="map" bind:this={container}></div>
+  <div
+    class="historic-viewport"
+    aria-hidden="true"
+    style:opacity={historicOpacity}
+    style:clip-path={comparisonPosition === null
+      ? 'none'
+      : `inset(0 ${100 * (1 - comparisonPosition)}% 0 0)`}
+  >
+    <div class="map" bind:this={historicContainer}></div>
+  </div>
   {#if members.length}
     <section class="cluster-members" aria-labelledby="cluster-members-title">
       <h2 id="cluster-members-title" tabindex="-1" bind:this={memberHeading}>Works at this location</h2>
@@ -359,6 +398,13 @@
     inset: 0;
   }
 
+  .historic-viewport {
+    position: absolute;
+    inset: 0;
+    z-index: 1;
+    pointer-events: none;
+  }
+
   .err {
     position: absolute;
     z-index: 2;
@@ -375,6 +421,7 @@
   }
 
   :global(.site-marker) {
+    z-index: 2;
     padding: 0;
     min-height: 0;
     width: 22px;
@@ -435,7 +482,7 @@
   }
 
   :global(.site-marker--selectable:hover) { background: transparent; }
-  :global(.cluster-marker) { width: 44px; height: 44px; padding: 0; border-radius: 50%; background: #c4a35a; color: #1a1a18; border: 2px solid #1a1a18; font-weight: 700; }
+  :global(.cluster-marker) { z-index: 2; width: 44px; height: 44px; padding: 0; border-radius: 50%; background: #c4a35a; color: #1a1a18; border: 2px solid #1a1a18; font-weight: 700; }
   .cluster-members { position: absolute; z-index: 6; top: 4.5rem; right: 4.5rem; max-height: 65dvh; overflow: auto; width: min(22rem, calc(100vw - 2rem)); background: #1a1a18; padding: 1rem; border: 1px solid #c4a35a; border-radius: 12px; }
   .cluster-members h2 { font-size: 1rem; }
   .cluster-members ul { list-style: none; padding: 0; }

@@ -103,6 +103,14 @@ The owner answered **"follow your recommendations."** to the six scoping questio
 
 ## Decisions and alternatives
 
+### Upstream integration
+
+Main gained S3 research and S5 comparison controls while this spec waited for approval and implementation completed.
+The final integration preserves the 13 approved journey stops and computed 4 redeveloped / 51 unknown counts without changing content.
+The persistent map component retains S5's primary map and synchronized passive historic renderer.
+Comparison position and era state live at the shared coordinator; journey-only scroll progress continues to drive the story fade.
+Explore provides immediate Then/Now toggles and the existing manual comparison controls because its map does not scroll with story cards.
+
 - **One persistent map over separate pages/maps:** Keeps opacity, selection, and camera state, and avoids repeated map loads. Appending the entire list to the journey would leave competing observer and selection paths; separate pages would duplicate map setup.
 - **Current catalog over content expansion:** Makes every existing record reachable now without inventing facts. S2 omissions, S3 research, journey activation, and S6 epilogue/content remain separately owned.
 - **Unknown bucket over dropping null fates:** Preserves 52 reachable records and makes the summary reconcile with its total.

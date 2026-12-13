@@ -52,6 +52,8 @@ npm run review:milestone -- --stage=S1  # post-milestone agentic review gate
 
 After every stage S1–S8, run the [milestone review loop](docs/agents/milestone-review-loop.md) before starting the next stage. Agent entrypoint: [`AGENTS.md`](AGENTS.md).
 
+For a findings-only review of current main in the Claude desktop application, use the [local review guide](docs/agents/claude-desktop-review.md). [`CLAUDE.md`](CLAUDE.md) imports the shared agent instructions.
+
 ## Hosting
 
 Private repo for now. Ship later via GitHub Pages or Cloudflare Pages (static only, no paid map keys).

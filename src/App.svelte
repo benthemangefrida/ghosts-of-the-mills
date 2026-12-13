@@ -7,8 +7,7 @@
   import { allSites, journeySites } from './lib/data/journey';
   import { filterSites, shouldCluster, type CatalogFilters } from './lib/explore/catalog';
   import { readSiteHash, replaceSiteHash } from './lib/scroll/hash';
-  import { OpacityControl } from './lib/swipe';
-  import { DEFAULT_HISTORIC_OPACITY } from './lib/map/mapConfig';
+  import { ComparisonControls, SwipeDivider } from './lib/swipe';
 
   type View = 'journey' | 'explore' | 'list';
   const sites = allSites();
@@ -20,7 +19,14 @@
   let journeyY = $state<number | null>(null);
   let listReturnView = $state<'journey' | 'explore'>('journey');
   let filters = $state<CatalogFilters>({ type: '', fate: '', query: '' });
-  let historicOpacity = $state(DEFAULT_HISTORIC_OPACITY);
+  let comparing = $state(false);
+  let dividerPosition = $state(0.5);
+  let scrollOpacity = $state(1);
+  let reducedMotion = $state(false);
+  let showThen = $state(true);
+  const historicOpacity = $derived(
+    comparing ? 1 : reducedMotion || view !== 'journey' ? (showThen ? 1 : 0) : scrollOpacity,
+  );
   let explore = $state<Explore>();
   let listLink: HTMLAnchorElement;
   const matches = $derived(filterSites(sites, filters));
@@ -34,6 +40,7 @@
 
   async function enterExplore(explicit = true) {
     if (view === 'journey') {
+      if (!reducedMotion && !comparing) showThen = scrollOpacity >= 0.5;
       const card = document.querySelector<HTMLElement>('.journey .card.is-active');
       journeyY = card ? window.scrollY + card.getBoundingClientRect().top
         + card.offsetHeight / 2 - window.innerHeight / 2 : 0;
@@ -121,8 +128,20 @@
 
   onMount(() => {
     if (!initialSite) replaceSiteHash(null);
+    const preference = window.matchMedia('(prefers-reduced-motion: reduce)');
+    function updatePreference() {
+      if (preference.matches && !reducedMotion && !comparing && view === 'journey') {
+        showThen = scrollOpacity >= 0.5;
+      }
+      reducedMotion = preference.matches;
+    }
+    updatePreference();
     window.addEventListener('hashchange', routeHash);
-    return () => window.removeEventListener('hashchange', routeHash);
+    preference.addEventListener('change', updatePreference);
+    return () => {
+      window.removeEventListener('hashchange', routeHash);
+      preference.removeEventListener('change', updatePreference);
+    };
   });
 </script>
 
@@ -143,6 +162,7 @@
       sites={mapView === 'journey' ? stops : matches}
       activeId={mapView === 'journey' ? journeyId : selectedId}
       {historicOpacity}
+      comparisonPosition={comparing ? dividerPosition : null}
       interactive={mapView === 'explore'}
       clustered={mapView === 'explore' && shouldCluster(sites.length)}
       overviewSites={sites}
@@ -157,14 +177,29 @@
     restoreY={journeyY}
     onactive={setJourneyActive}
     oncomplete={enterExplore}
+    onopacity={(value) => (scrollOpacity = value)}
   />
+  {#if comparing && view !== 'list'}
+    <div class="comparison-layer" class:exploring={view === 'explore'} class:has-selection={!!selected}>
+      <SwipeDivider value={dividerPosition} onchange={(value) => (dividerPosition = value)} />
+    </div>
+  {/if}
   {#if view === 'explore'}
     <Explore {sites} {matches} {filters} {selected} onchange={updateFilters} onselect={selectSite} onclose={closeCard} bind:this={explore} />
   {:else if view === 'list'}
     <SiteList {sites} {matches} {filters} onchange={updateFilters} onselect={selectSite} />
   {/if}
   {#if view !== 'list'}
-    <div class="chrome"><OpacityControl bind:value={historicOpacity} /></div>
+    <div class="chrome">
+      <ComparisonControls
+        {comparing}
+        reducedMotion={reducedMotion || view === 'explore'}
+        {showThen}
+        oncompare={() => (comparing = true)}
+        onresume={() => (comparing = false)}
+        ontoggle={(value) => (showThen = value)}
+      />
+    </div>
   {/if}
 </main>
 
@@ -202,6 +237,7 @@
   .map-layer { position: fixed; inset: 0; }
   .covered { opacity: 0; pointer-events: none; }
   .chrome { position: fixed; z-index: 5; bottom: 1.5rem; left: 1.1rem; }
+  .comparison-layer { position: fixed; inset: 0; z-index: 2; pointer-events: none; }
   :global(body) { font-family: system-ui, sans-serif; }
   :global(*), :global(*::before), :global(*::after) { box-sizing: border-box; }
   :global(button), :global(input), :global(select) { font: inherit; color: #e8e2d6; background: #282823; border: 1px solid #716650; border-radius: 6px; padding: 0.6rem; min-height: 44px; }
@@ -214,5 +250,7 @@
     nav button { padding: 0.4rem; }
     .header-year { display: none; }
     .chrome { bottom: 6rem; left: 0.6rem; }
+    .comparison-layer :global(.handle) { bottom: 11rem; }
+    .comparison-layer.exploring.has-selection :global(.handle) { top: calc(4.25rem + 30dvh + 0.5rem); bottom: auto; }
   }
 </style>
