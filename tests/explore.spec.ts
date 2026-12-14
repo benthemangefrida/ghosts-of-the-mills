@@ -40,11 +40,12 @@ test('focusing the closing action does not change mode before keyboard activatio
 });
 
 test('journey completion unlocks the persistent map and return restores the last card', async ({ page }) => {
+  await page.emulateMedia({ reducedMotion: 'no-preference' });
   await page.goto(`/#${lastStop.id}`);
   await expect(page.locator('.site-marker')).toHaveCount(journey.length);
   const canvas = await page.locator('.maplibregl-canvas').first().elementHandle();
   await expect(page.getByRole('button', { name: 'Zoom in', exact: true })).toHaveCount(0);
-  await page.locator('.outro').scrollIntoViewIfNeeded();
+  await page.keyboard.press('End');
   await expect(page.getByRole('heading', { name: 'Explore the works' })).toBeVisible();
   await expect(page.locator('.site-marker--selectable')).toHaveCount(sites.length);
   await expect(page.getByRole('button', { name: 'Zoom in', exact: true })).toBeVisible();
