@@ -82,6 +82,7 @@ test('every record is reachable by name, marker and plain-list card', async ({ p
     await page.getByRole('list', { name: 'Name search results' })
       .getByRole('button', { name: site.name_1879, exact: true }).nth(duplicateIndex).click();
     await expect(page.locator('.selection-panel .card')).toHaveAttribute('data-site-id', site.id);
+    await page.getByRole('button', { name: 'Close card' }).click();
     const marker = page.locator(`button.site-marker[data-site-id="${site.id}"]`);
     await marker.focus();
     await marker.press('Enter');
