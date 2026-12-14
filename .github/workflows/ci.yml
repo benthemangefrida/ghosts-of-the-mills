@@ -1,0 +1,44 @@
+name: CI
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.event.pull_request.number || github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  checks:
+    name: Tests, types, content, and build
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v6
+        with:
+          node-version: 24
+          cache: npm
+      - run: npm ci
+      - name: Install Chromium and system dependencies
+        run: npx playwright install --with-deps chromium
+      - name: Unit and browser regressions
+        run: npm test -- --workers=1
+      - name: Application types
+        run: npm run check
+      - name: Browser test types
+        run: >-
+          npx --no-install tsc --ignoreConfig --noEmit --target ES2022
+          --module ESNext --moduleResolution bundler --lib ES2024,DOM
+          --types node --skipLibCheck tests/journey.spec.ts playwright.config.ts
+      - name: Content and research validation
+        run: npm run validate
+      - name: Production build
+        run: npm run build
