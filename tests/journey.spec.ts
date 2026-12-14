@@ -243,15 +243,22 @@ test.describe('touch comparison', () => {
       type: 'touchStart',
       touchPoints: [{ x: 195, y }],
     });
-    await session.send('Input.dispatchTouchEvent', {
-      type: 'touchMove',
-      touchPoints: [{ x: 0, y }],
-    });
+    async function dragTo(from: number, to: number) {
+      // Slow near each endpoint so releasing the synthetic drag does not launch a fling.
+      for (let step = 1; step <= 12; step++) {
+        await page.evaluate(
+          () => new Promise<void>((resolve) => requestAnimationFrame(() => resolve())),
+        );
+        const progress = 1 - (1 - step / 12) ** 3;
+        await session.send('Input.dispatchTouchEvent', {
+          type: 'touchMove',
+          touchPoints: [{ x: from + (to - from) * progress, y }],
+        });
+      }
+    }
+    await dragTo(195, 0);
     await expect(divider).toHaveAttribute('aria-valuenow', '0');
-    await session.send('Input.dispatchTouchEvent', {
-      type: 'touchMove',
-      touchPoints: [{ x: 390, y }],
-    });
+    await dragTo(0, 390);
     await expect(divider).toHaveAttribute('aria-valuenow', '100');
     await session.send('Input.dispatchTouchEvent', { type: 'touchEnd', touchPoints: [] });
     expect(await page.evaluate(() => window.scrollY)).toBe(0);
