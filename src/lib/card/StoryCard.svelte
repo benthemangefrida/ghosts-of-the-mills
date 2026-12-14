@@ -5,8 +5,8 @@
   interface Props {
     site: Site;
     active?: boolean;
-    index: number;
-    total: number;
+    index?: number;
+    total?: number;
   }
 
   let { site, active = false, index, total }: Props = $props();
@@ -41,7 +41,9 @@
       <span class="type">{TYPE_LABEL[site.type]}</span>
       <span class="sep" aria-hidden="true">·</span>
       <span class="years">{yearLine}</span>
-      <span class="pos">{index + 1} / {total}</span>
+      {#if index != null && total != null}
+        <span class="pos">{index + 1} / {total}</span>
+      {/if}
     </p>
     <h2 class="name">{site.name_1879}</h2>
     {#if site.owner_1879}

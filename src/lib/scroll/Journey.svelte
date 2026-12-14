@@ -1,33 +1,24 @@
 <script lang="ts">
-  import { onDestroy, onMount, tick } from 'svelte';
-  import HistoricMap from '../map/HistoricMap.svelte';
+  import { tick, untrack } from 'svelte';
   import StoryCard from '../card/StoryCard.svelte';
   import ProgressRail from './ProgressRail.svelte';
-  import { ComparisonControls, SwipeDivider } from '../swipe';
-  import { journeySites, allSites } from '../data/journey';
-  import { readSiteHash, replaceSiteHash } from './hash';
+  import { prefersReducedMotion } from '../map/motion';
   import type { Site } from '../types/site';
 
-  const sites: Site[] = journeySites();
-  const inventoryCount = allSites().length;
-  const initialHash = readSiteHash();
-  const initialSite = sites.find((site) => site.id === initialHash);
-
-  let activeId = $state<string | null>(initialSite?.id ?? null);
-  let comparing = $state(false);
-  let dividerPosition = $state(0.5);
-  let scrollOpacity = $state(1);
-  let reducedMotion = $state(false);
-  let showThen = $state(true);
-  const historicOpacity = $derived(
-    comparing ? 1 : reducedMotion ? (showThen ? 1 : 0) : scrollOpacity,
-  );
+  interface Props {
+    sites: Site[];
+    inventoryCount: number;
+    activeId: string | null;
+    enabled: boolean;
+    restoreY: number | null;
+    onactive: (id: string) => void;
+    oncomplete: (explicit: boolean) => void;
+    onopacity: (value: number) => void;
+  }
+  let { sites, inventoryCount, activeId, enabled, restoreY, onactive, oncomplete, onopacity }: Props = $props();
   let scroller: HTMLElement | undefined;
-  let observer: IntersectionObserver | undefined;
+  let outro: HTMLElement;
   let progressFrame: number | undefined;
-  /** Skip observer-driven hash thrash while programmatically scrolling. */
-  let suppressObserver = false;
-  let bootstrapped = false;
 
   function updateScrollOpacity() {
     progressFrame = undefined;
@@ -35,150 +26,94 @@
       ? scroller?.querySelector<HTMLElement>(`[data-site-id="${CSS.escape(activeId)}"]`)
       : undefined;
     if (!card) {
-      scrollOpacity = 1;
+      onopacity(1);
       return;
     }
     const bounds = card.getBoundingClientRect();
     const height = window.innerHeight;
     const center = bounds.top + bounds.height / 2;
     const progress = Math.max(0, Math.min(1, (0.65 * height - center) / (0.3 * height)));
-    scrollOpacity = 1 - progress;
+    onopacity(1 - progress);
   }
 
   function scheduleProgress() {
-    if (progressFrame === undefined) {
-      progressFrame = window.requestAnimationFrame(updateScrollOpacity);
-    }
-  }
-
-  function setActive(id: string, opts?: { scroll?: boolean; instantScroll?: boolean }) {
-    if (!sites.some((s) => s.id === id)) return;
-    activeId = id;
-    replaceSiteHash(id);
-
-    if (opts?.scroll && scroller) {
-      const el = scroller.querySelector<HTMLElement>(`[data-site-id="${CSS.escape(id)}"]`);
-      if (el) {
-        if (!opts?.instantScroll) {
-          suppressObserver = true;
-          window.setTimeout(() => {
-            suppressObserver = false;
-          }, 600);
-        }
-        el.scrollIntoView({ behavior: opts?.instantScroll ? 'instant' : 'smooth', block: 'center' });
-      }
-    }
+    if (progressFrame === undefined) progressFrame = requestAnimationFrame(updateScrollOpacity);
   }
 
   function onRailSelect(id: string) {
-    setActive(id, { scroll: true });
+    onactive(id);
+    scroller?.querySelector<HTMLElement>(`[data-site-id="${CSS.escape(id)}"]`)
+      ?.scrollIntoView({ behavior: prefersReducedMotion() ? 'instant' : 'smooth', block: 'center' });
   }
-
-  function bindObserver() {
-    observer?.disconnect();
-    if (!scroller) return;
-
-    observer = new IntersectionObserver(
-      (entries) => {
-        if (suppressObserver) return;
-        const visible = entries
-          .filter((e) => e.isIntersecting)
-          .sort((a, b) => b.intersectionRatio - a.intersectionRatio);
-        const top = visible[0];
-        if (!top) return;
-        const id = (top.target as HTMLElement).dataset.siteId;
-        if (id && id !== activeId) {
-          activeId = id;
-          replaceSiteHash(id);
-        }
-      },
-      {
-        root: null,
-        // Prefer the card nearest viewport center.
-        rootMargin: '-35% 0px -35% 0px',
-        threshold: [0.1, 0.25, 0.5, 0.75],
-      },
-    );
-
-    const cards = scroller.querySelectorAll<HTMLElement>('[data-site-id]');
-    for (const card of cards) observer.observe(card);
-  }
-
-  async function bootstrapFromHash() {
-    await tick();
-    if (initialSite) {
-      setActive(initialSite.id, { scroll: true, instantScroll: true });
-    } else if (initialHash) {
-      replaceSiteHash(null);
-    }
-    bindObserver();
-    bootstrapped = true;
-    scheduleProgress();
-  }
-
-  function onHashChange() {
-    if (!bootstrapped) return;
-    const hashId = readSiteHash();
-    if (hashId && hashId !== activeId && sites.some((s) => s.id === hashId)) {
-      setActive(hashId, { scroll: true });
-    }
-  }
-
-  onMount(() => {
-    const preference = window.matchMedia('(prefers-reduced-motion: reduce)');
-    function updatePreference() {
-      if (preference.matches && !reducedMotion && !comparing) {
-        showThen = scrollOpacity >= 0.5;
-      }
-      reducedMotion = preference.matches;
-      scheduleProgress();
-    }
-    updatePreference();
-    void bootstrapFromHash();
-    window.addEventListener('hashchange', onHashChange);
-    window.addEventListener('scroll', scheduleProgress, { passive: true });
-    window.addEventListener('resize', scheduleProgress);
-    preference.addEventListener('change', updatePreference);
-
-    return () => {
-      window.removeEventListener('scroll', scheduleProgress);
-      window.removeEventListener('resize', scheduleProgress);
-      preference.removeEventListener('change', updatePreference);
-    };
-  });
-
-  onDestroy(() => {
-    observer?.disconnect();
-    window.removeEventListener('hashchange', onHashChange);
-    if (progressFrame !== undefined) window.cancelAnimationFrame(progressFrame);
-  });
 
   $effect(() => {
+    if (!enabled) return;
     activeId;
     scheduleProgress();
   });
+
+  $effect(() => {
+    if (!enabled) return;
+    window.addEventListener('scroll', scheduleProgress, { passive: true });
+    window.addEventListener('resize', scheduleProgress);
+    return () => {
+      window.removeEventListener('scroll', scheduleProgress);
+      window.removeEventListener('resize', scheduleProgress);
+      if (progressFrame !== undefined) cancelAnimationFrame(progressFrame);
+      progressFrame = undefined;
+    };
+  });
+
+  $effect(() => {
+    if (!enabled) return;
+    let canceled = false;
+    let observer: IntersectionObserver | undefined;
+    let completion: IntersectionObserver | undefined;
+    let frame = 0;
+    untrack(async () => {
+      await tick();
+      if (canceled) return;
+      if (restoreY != null) {
+        window.scrollTo({ top: restoreY, behavior: 'instant' });
+      } else if (activeId) {
+        scroller?.querySelector<HTMLElement>(`[data-site-id="${CSS.escape(activeId)}"]`)
+          ?.scrollIntoView({ behavior: 'instant', block: 'center' });
+      } else {
+        window.scrollTo({ top: 0, behavior: 'instant' });
+      }
+      frame = requestAnimationFrame(() => {
+        if (canceled || !scroller) return;
+        observer = new IntersectionObserver((entries) => {
+          if (canceled) return;
+          const top = entries.filter((entry) => entry.isIntersecting)
+            .sort((a, b) => b.intersectionRatio - a.intersectionRatio)[0];
+          const id = (top?.target as HTMLElement | undefined)?.dataset.siteId;
+          if (id && id !== activeId) onactive(id);
+        }, { rootMargin: '-35% 0px -35% 0px', threshold: [0.1, 0.25, 0.5, 0.75] });
+        for (const card of scroller.querySelectorAll('[data-site-id]')) observer.observe(card);
+        completion = new IntersectionObserver((entries) => {
+          const usingControl = document.activeElement?.matches('a, button, input, select, textarea');
+          if (!canceled && !usingControl && entries.some((entry) => entry.isIntersecting)) oncomplete(false);
+        }, { rootMargin: '-45% 0px -45% 0px' });
+        completion.observe(outro);
+      });
+    });
+    return () => {
+      canceled = true;
+      cancelAnimationFrame(frame);
+      observer?.disconnect();
+      completion?.disconnect();
+    };
+  });
 </script>
 
-<div class="journey">
-  <div class="map-layer" aria-hidden="false">
-    <HistoricMap
-      {sites}
-      {activeId}
-      {historicOpacity}
-      comparisonPosition={comparing ? dividerPosition : null}
-    />
-  </div>
-
+<div class="journey" hidden={!enabled}>
   <div class="scrim" aria-hidden="true"></div>
-
-  {#if comparing}
-    <SwipeDivider value={dividerPosition} onchange={(value) => (dividerPosition = value)} />
-  {/if}
 
   <div class="scroller" bind:this={scroller}>
     <header class="intro">
       <p class="eyebrow">Pittsburgh · 1879</p>
-      <h1>Ghosts of the Mills</h1>
+      <h1 id="journey-title" tabindex="-1">Ghosts of the Mills</h1>
       <p>
         A scroll through iron and steel works on the 1879 Iron Age map. The camera follows each card
         along the rivers — then fades toward the city that replaced them.
@@ -194,30 +129,17 @@
       </section>
     {/each}
 
-    <footer class="outro">
-      <p>
-        End of the seed journey ({sites.length} stops). {inventoryCount} works from the 1879 printed
-        lists are in the inventory; stories and explore mode come next.
-      </p>
+    <footer class="outro" bind:this={outro}>
+      <div>
+        <p>
+          Beyond the journey: explore all {inventoryCount} works in the current 1879 inventory.
+        </p>
+        <button type="button" onclick={() => oncomplete(true)}>Explore all works</button>
+      </div>
     </footer>
   </div>
 
-  <div class="chrome">
-    <ComparisonControls
-      {comparing}
-      {reducedMotion}
-      {showThen}
-      oncompare={() => (comparing = true)}
-      onresume={() => {
-        if (progressFrame !== undefined) window.cancelAnimationFrame(progressFrame);
-        updateScrollOpacity();
-        comparing = false;
-      }}
-      ontoggle={(value) => (showThen = value)}
-    />
-  </div>
-
-  {#if sites.length > 0}
+  {#if enabled && sites.length > 0}
     <ProgressRail {sites} {activeId} onselect={onRailSelect} />
   {/if}
 </div>
@@ -227,15 +149,6 @@
     position: relative;
     width: 100%;
     min-height: 100%;
-  }
-
-  .map-layer {
-    position: fixed;
-    inset: 0;
-    z-index: 0;
-    width: 100%;
-    height: 100%;
-    pointer-events: auto;
   }
 
   .scrim {
@@ -271,11 +184,13 @@
 
   .intro,
   .outro {
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: center;
     pointer-events: none;
   }
 
   .step {
-    /* Cards receive pointer events; empty map side stays pannable underneath. */
     pointer-events: none;
   }
 
@@ -321,26 +236,15 @@
   }
 
   .outro {
-    min-height: 55vh;
+    min-height: 100dvh;
   }
 
-  .chrome {
-    position: fixed;
-    z-index: 4;
-    left: 1.1rem;
-    bottom: 1.1rem;
-    pointer-events: none;
-  }
-
-  .chrome :global(.comparison-controls) {
+  .outro button {
+    margin-top: 1rem;
     pointer-events: auto;
   }
 
   @media (max-width: 640px) {
-    .chrome {
-      left: 50%;
-      transform: translateX(-50%);
-      bottom: 0.85rem;
-    }
+    .step :global(.card) { width: calc(100vw - 5.25rem); }
   }
 </style>
